@@ -20,6 +20,11 @@
 * [[Pogoplug|http://www.pogoplug.com/home-en.html]] : idem mais avec un design plus sexy.
 * [[Quadaxis|http://www.briefingwire.com/pr/quadaxis-launches-plug-computers]] : idem mais peu de choses sont visibles.
 
+## Application tirant profit de nos données personnelles
+
+* [[http://mypoyozo.com/﻿]] Pour organiser ses donnée enregistrées sur divers réseaux sociaux.
+* [[Atomate|http://atomate.me/]] Outil automatisant certaines actions en fonction de nos habitudes déduites de nos données enregistrées sur divers réseaux sociaux.
+
 ## Plug computers
 
 * [[Le plugwiki|http://plugcomputer.org/plugwiki/index.php/Main_Page]] : plein d’infos pour ceux que ça intéressent.
