@@ -24,7 +24,7 @@ Prononciation : néouèb ou néouébi au choix !
 
 [[Roadmap]]
 
-## Technologies
+## Technique
 
 [[Choix matériéls|Choix-materiels]]
 
