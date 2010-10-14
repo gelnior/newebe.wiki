@@ -1,10 +1,10 @@
-
+# Pourquoi un réseau décentralisé (version longue) ?
 
 Depuis un petit moment déjà, les débats sur les réseaux sociaux et notamment sur Facebook animent les discussions. Le point numéro un de litige porte sur la confidentialité des données personnelles. En effet utiliser pareil outil implique de fournir une très grande quantité d’informations à un acteur tiers dont les intentions sont inconnues. Toutefois les avantages qu’offrent les réseaux sociaux sont tels qu’il serait dommage d’y passer à côté.
 
-L’objet de ce post est de discuter d’une solution qui permet de partager ses données sans en perdre l’autorité : j’ai nommé les réseaux sociaux à serveur décentralisé. Mais d’abord revenons sur les intérets qu’offrent ces réseaux.
+L’objet de ce post est de discuter d’une solution qui permet de partager ses données sans en perdre l’autorité : j’ai nommé les réseaux sociaux à serveur décentralisé. Mais d’abord revenons sur les intérêts qu’offrent ces réseaux.
 
-Un réseau social à quoi ça sert ?
+## Un réseau social à quoi ça sert ?
 
 La plupart des gens aiment garder contact avec leurs connaissances, que ce soit par nostalgie, amitié ou raison professionnelle. Jusqu’à il y a peu, ce réseau ne pouvait être atteint que par des modes de communication directs comme la rencontre, le téléphone, voir le mail. Il était donc courant de perdre de vue quelqu’un. Notamment les personnes issues de rencontres brèves.
 Puis sont arrivés les outils comme les weblogs qui permettait de communiquer efficacement avec un grand nombre de contacts. Mais le blog étant plus destiné à la promotion et la diffusion d’idées ou de créations pour des personnes connues ou inconnues n’est pas vraiment adapté pour communiquer avec des personnes identifiées. Certes il permet d’atteindre l’ensemble de son réseau mais d’une par les signaux transmis n’attendent pas toujours de réponses et d’autres part seuls les contacts très attentifs les perçoivent. Ces moyens peuvent toutefois permettre d’ étendre son réseau mais ne sont pas adaptés pour le faire vivre.
@@ -14,7 +14,7 @@ Résumons cela par un graphique arbitraire :
 
 L’avantage d’un tel outil est non négligeable pour qui sait s’en servir, il offre partage et accès rapide aux informations de son entourage et de ses connaissances. Mais diffuser des informations personnelles implique aussi un certain exhibitionnisme parfois dangereux surtout lorsque celles-ci sont captées par un tiers inconnu.
 
-Topologie du réseau social et données personnels
+## Topologie du réseau social et données personnels
 
 Si on regarde la topologie d’un réseau social, on remarque que c’est un graphe où tous les noeuds possèdent une quantité variables de connexions avec les autres noeuds, quantité allant de un à plusieurs milliers. On obtient donc un graphe assez complexe mais assez facile à visualiser.
 
@@ -23,9 +23,9 @@ Comparons cette topologie à celle fournie par les outils actuels. Aujourd’hui
 
 Inversement la topologie d’un réseau pair à pair correspond parfaitement à celle d’un reseau social. Les informations ne sont plus centralisées, et sont contrôlées pour qui sait bien les manipuler. Chaque noeud a plusieurs voisins dont le nombre peut être très grand. L’information ne circule qu’auprès de gens de « confiance ».
 
-Les principales critiques ne sont désormais plus justifiées dans le cas du reseau pair a pair. Le défaut principal est désormais tout autre : ces réseaux créent une sorte d’elitisme. Ceux qui ont une vie remplie et savent quelles informations sont transmissibles exercent une sorte de pression sociale sur ceux qui ont une vie plus simple ou qui communiquent des choses inappropriées. Mais là nous rentrons dans un autre débat qui n’est pas l’objet de ce post.
+Les principales critiques ne sont désormais plus justifiées dans le cas du reseau pair a pair. Le défaut principal est désormais tout autre : ces réseaux créent une sorte d’élitisme. Ceux qui ont une vie remplie et savent quelles informations sont transmissibles exercent une sorte de pression sociale sur ceux qui ont une vie plus simple ou qui communiquent des choses inappropriées. Mais là nous rentrons dans un autre débat qui n’est pas l’objet de ce post.
 
-Mise en oeuvre technique
+## Mise en oeuvre technique
 
 La mise en place d’un système de serveur personnel communiquant via un mode pair à pair est compliquée mais pas insurmontable. D’une part tout les fournisseurs d’accès proposent une box avec chaque connexion. Ces machines sont de véritables ordinateurs et donc pourrait faire office de serveur personnalisé (idem pour les téléphones portables d’ici peu). De plus de nombreux mini-ordinateurs à très faible consommation émergent sur le marché.
 
@@ -45,11 +45,12 @@ Application unique ou multpiples
 
 Je ne compte pas ici faire un pour contre exhaustif. Je penche franchement pour le principe d’application multiples.Tout d’abord cela laisse plus de libertés aux gens qui souhaiteraient développer sur cette plateforme et n’empêche en rien la création de mash-ups regroupant plusieurs types de données. Enfin, ceci facilite la personnalisation du serveur : on n’installe que les applications désirées.
 
-En résumé
+## En résumé
 
 Les réseaux sociaux sont de formidables outils mais leur mode de fonctionnement actuel les rend dangereux car nous pousse à s’exhiber auprès d’acteurs tiers inconnus. Les nouveautés apportées et l’aspect viral de ces réseaux les ont rendus incontournables, il n’est donc plus possible de faire machine arrière. Heureusement, aujourd’hui rien n’empêche l’émergence de réseaux sociaux décentralisés qui constitue une solution solide au problème évoqué. Certains projets libres se sont même montés pour remédier à l’inexistence de tels outils. Il ne reste plus qu’à espérer que ces projets aboutissent et/ou qu’apparaisse une fondation comme celle de Mozilla pour porter les développements.
 
 Ainsi nous pourrons reprendre le contrôle de nos données personnelles tout en continuant à profiter de l’objectif permier du net : le partage.
+
 Bibliographie
 
 http://www.framablog.org/index.php/post/2010/04/11/moglen-freedom-cloud
