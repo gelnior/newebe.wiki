@@ -41,11 +41,11 @@ Côté applicatif, désormais les techniques de développements permettent de r�
 Les applications ainsi déployées auraient deux fonctions : la première en tant que diffuseur d’informations j’enregistre mes données sur mon serveur et indique lesquelles seront publiques. le deuxième en tant que collecteur de données : je consulte les informations des gens auxquels j’ai souscrit. Ceci implique que plusieurs formalismes devront être adoptés afin de garantir une facilité d’échange.
 
 Les verrous technologiques sont donc :
-    * Un serveur adapté ;
-    * Un système de déploiement automatique (je ne l’ai pas abordé mais effectivement il faut que les installations et mis-à-jours se fassent très simplement sinon peu abandonneront les sites tiers) ;
-    * Un protocole de communication pair à pair bien décrit ;
-    * Un standard de format de données ;
-    * Une IHM évoluée (pas abordé non plus mais n’oublions pas qu’ici c’est M. tout le monde qui est visé, les logiciels doivent pouvoir être utilisés simplement).
+* Un serveur adapté ;
+* Un système de déploiement automatique (je ne l’ai pas abordé mais effectivement il faut que les installations et mis-à-jours se fassent très simplement sinon peu abandonneront les sites tiers) ;
+* Un protocole de communication pair à pair bien décrit ;
+* Un standard de format de données ;
+* Une IHM évoluée (pas abordé non plus mais n’oublions pas qu’ici c’est M. tout le monde qui est visé, les logiciels doivent pouvoir être utilisés simplement).
 
 ## Application unique ou multpiples
 
