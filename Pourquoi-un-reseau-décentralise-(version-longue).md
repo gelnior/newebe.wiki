@@ -59,8 +59,6 @@ Ainsi nous pourrons reprendre le contrôle de nos données personnelles tout en 
 
 Bibliographie
 
-http://www.framablog.org/index.php/post/2010/04/11/moglen-freedom-cloud
-
-http://www.ecrans.fr/Tout-le-monde-a-interet-a,5762.html
-
-http://www.biologeek.com/avenir,web/internet-minitel-cloud-gratuite-et-liberte/
+* [[http://www.framablog.org/index.php/post/2010/04/11/moglen-freedom-cloud]]
+* [[http://www.ecrans.fr/Tout-le-monde-a-interet-a,5762.html]]
+* [[http://www.biologeek.com/avenir,web/internet-minitel-cloud-gratuite-et-liberte/]]
