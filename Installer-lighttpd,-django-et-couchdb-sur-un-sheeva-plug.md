@@ -58,80 +58,80 @@ Vous pouvez vérifier que tout a bien fonctionné en vous connectant sur votre a
 
 L’installation de Django se fait tout aussi facilement :
 
-apt-get install python-django
+    apt-get install python-django
 
 Nous allons adjoindre un gestionnaire de bases de données : SQLite en premier lieu :
 
-apt-get install sqlite
-apt-get install python-sqlite
+    apt-get install sqlite
+    apt-get install python-sqlite
 
 Création d’une application django
 
 On crée tout d’abord un utilisateur spécial pour cette application :
 
-adduser newebe
+    adduser newebe
 
 Puis on prend sa peau :
 
-su newebe
-cd
+    su newebe
+    cd
 
 Et on crée notre appli :
 
-django-admin startproject newebe
+    django-admin startproject newebe
 
 Puis on remplit le fichier de configuration (settings.py). Voici les zones à changer :
 
-DATABASES = {
-  'default': {
-    'ENGINE': 'sqlite3',
-    'NAME': '/home/newebe/newebe/newebe.db',
-    'USER': '',
-    'PASSWORD': '',
-    'HOST': '',
-    'PORT': '',
-  }
-}
-
-MEDIA_ROOT = '/home/newebe/media/'
-TEMPLATE_DIRS = (
-  '/home/newebe/newebe/templates/'
-)
-
-INSTALLED_APPS = (
-  'django.contrib.auth',
-  'django.contrib.contenttypes',
-  'django.contrib.sessions',
-  'django.contrib.sites',
-  'django.contrib.messages',
-  'django.contrib.admin',
-  'couchdbkit.ext.django',
-  'newebe.main',
-)
+    DATABASES = {
+      'default': {
+        'ENGINE': 'sqlite3',
+        'NAME': '/home/newebe/newebe/newebe.db',
+        'USER': '',
+        'PASSWORD': '',
+        'HOST': '',
+        'PORT': '',
+      }
+    }
+    
+    MEDIA_ROOT = '/home/newebe/media/'
+    TEMPLATE_DIRS = (
+      '/home/newebe/newebe/templates/'
+    )
+    
+    INSTALLED_APPS = (
+      'django.contrib.auth',
+      'django.contrib.contenttypes',
+      'django.contrib.sessions',
+      'django.contrib.sites',
+      'django.contrib.messages',
+      'django.contrib.admin',
+      'couchdbkit.ext.django',
+      'newebe.main',
+    )
 
 On crée ensuite les répertoires correspondants :
 
-mkdir /home/newebe/media/
-mkdir /home/newebe/newebe/templates/
+    mkdir /home/newebe/media/
+    mkdir /home/newebe/newebe/templates/
 
 On demande de générer l’appli main :
 
-django-manage.py startapp main
+    django-manage.py startapp main
 
 On indique que la racine de l’URL du serveur renverra le contenu du template greetings.html (fichier ~ /newebe/main/urls.py) :
 
-urlpatterns = patterns('django.views.generic.simple',
-     (r'^$', 'direct_to_template', {'template': 'greetings.html'}),
-)
+    urlpatterns = patterns('django.views.generic.simple',
+         (r'^$', 'direct_to_template', {'template': 'greetings.html'}),
+    )
 
 On redirige les urls de la racine vers le main (~ /newebe/urls.py) :
 
-urlpatterns = patterns('',
-  (r'^', include('main.urls')),
-)
+    urlpatterns = patterns('',
+      (r'^', include('main.urls')),
+    )
 
 On remplit le template en question (~ /newebe/templates/greetings.html)  :
-```html
+
 <html>
   <body>
 Hello, it is the Gelnior's Django-Sheeva Plug.
