@@ -11,7 +11,7 @@ Tout d’abord vous devez connaitre l’adresse IP de votre plug computer. Pour 
 S’en suit une série d’instructions. Ce qui nous intéresse est la partie suivante :
 
     eth0      Link encap:Ethernet  HWaddr 00:24:8c:43:63:1f
-          inet adr:192.168.1.15  Bcast:192.168.1.255  Masque:255.255.255.0
+                inet adr:192.168.1.15  Bcast:192.168.1.255  Masque:255.255.255.0
 
 Les quatres chiffres derrière inet adr représentent l’adresse IP recherchée. La série de chiffres derrière HWaddr correspond à la mac adress du Sheeva plug.  Via votre espace Freebox, vous pouvez forcer l’allocation d’adresse IP en associant la mac adress du Sheeva plug à une IP que vous choisissez.
 
