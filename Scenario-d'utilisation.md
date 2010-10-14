@@ -3,14 +3,14 @@ A la suite de mes posts précédents sur les réseaux décentralisés, je me per
 
 Par commodité on appelera le logiciel utilisé Newebe (new web + newbe).
 
-## Résumé en étapes
+**Résumé en étapes**
 
    1. Installation
    2. Paramétrages
    3. Ajout de contact
    4. Partage et consultation
 
-## Prérequis
+**Prérequis**
 
     * Connexion haut debit permanente ;
     * Ordinateur basse consommation ;
@@ -19,14 +19,14 @@ Par commodité on appelera le logiciel utilisé Newebe (new web + newbe).
 NB : L’ordinateur utilisé pour ce scénario sera le Sheeva Plug.
 
 
-## 1. Installation (hardware)
+**1. Installation (hardware)**
 L’installation hardware est simple mais onéreuse. Elle consiste à commander un ordinateur de type Sheeva plug, de le brancher et de lui raccorder un cable réseau.
 On lui branche un écran pour l’installation du logiciel. L’écran n’aura plus d’utilité après.
 
-## 1 bis. Installation (software)
+**1 bis. Installation (software)**
 L’utilisateur télécharge l’application depuis le Sheeva Plug puis lance le script d’installation. Il attend ensuite que l’application soit téléchargée puis installée.
 
-## 2. Installation (paramétrages)
+**2. Installation (paramétrages)**
 Le script d’installation termine par deux étapes :
 
     * Paramétrage des identifiants pour le compte d’administration. Ce compte permet de gérer l’ensemble des applications décentralisées installées sur le serveur. D’autre comptes pourront être créées pour n’autoriser que la consultation.
