@@ -12,9 +12,9 @@ Par commodité on appelera le logiciel utilisé Newebe (new web + newbe).
 
 ### Prérequis
 
-    * Connexion haut debit permanente ;
-    * Ordinateur basse consommation ;
-    * Ecran.
+* Connexion haut debit permanente ;
+* Ordinateur basse consommation ;
+* Ecran.
 
 NB : L’ordinateur utilisé pour ce scénario sera le Sheeva Plug.
 
@@ -33,8 +33,8 @@ L’utilisateur télécharge l’application depuis le Sheeva Plug puis lance le
 
 Le script d’installation termine par deux étapes :
 
-    * Paramétrage des identifiants pour le compte d’administration. Ce compte permet de gérer l’ensemble des applications décentralisées installées sur le serveur. D’autre comptes pourront être créées pour n’autoriser que la consultation.
-    * Affichage de l’url de connexion. Newebe étant une application web, il faudra utiliser une URL pour s’y connecter.
+* Paramétrage des identifiants pour le compte d’administration. Ce compte permet de gérer l’ensemble des applications décentralisées installées sur le serveur. D’autre comptes pourront être créées pour n’autoriser que la consultation.
+* Affichage de l’url de connexion. Newebe étant une application web, il faudra utiliser une URL pour s’y connecter.
 
 A partir de ce moment, l’application ne sera accédée que via un navigateur et non depuis le Sheeva Plug. L’écran devient donc inutile.
 
