@@ -6,11 +6,11 @@ Connexion au Sheeva Plug
 
 Tout d’abord vous devez connaitre l’adresse IP de votre plug computer. Pour cela il faut vous connecter via USB sur le Sheeva plug et taper la commande
 
-ifconfig
+    ifconfig
 
 S’en suit une série d’instructions. Ce qui nous intéresse est la partie suivante :
 
-eth0      Link encap:Ethernet  HWaddr 00:24:8c:43:63:1f
+    eth0      Link encap:Ethernet  HWaddr 00:24:8c:43:63:1f
           inet adr:192.168.1.15  Bcast:192.168.1.255  Masque:255.255.255.0
 
 Les quatres chiffres derrière inet adr représentent l’adresse IP recherchée. La série de chiffres derrière HWaddr correspond à la mac adress du Sheeva plug.  Via votre espace Freebox, vous pouvez forcer l’allocation d’adresse IP en associant la mac adress du Sheeva plug à une IP que vous choisissez.
@@ -129,7 +129,7 @@ urlpatterns = patterns('',
 )
 
 On remplit le template en question (~ /newebe/templates/greetings.html)  :
-
+```html
 <html>
   <body>
 Hello, it is the Gelnior's Django-Sheeva Plug.
