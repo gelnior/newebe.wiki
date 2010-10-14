@@ -132,7 +132,7 @@ On redirige les urls de la racine vers le main (~ /newebe/urls.py) :
 
 On remplit le template en question (~ /newebe/templates/greetings.html)  :
 
-```HTML
+    HTML
     <html>
       <body>
         Hello, it is the Gelnior's Django-Sheeva Plug.
