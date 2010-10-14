@@ -2,7 +2,8 @@ Cette deuxième partie n’est pas vraiment une review. En effet, vous trouverez
 Je vais donc me contenter d’un petit tutorial permettant d’installer un Django (Framework web) accessible via un serveur Lighttpd (serveur web léger) et utilisant une base de données SQLite ainsi qu’une base Couchdb sur une Debian 6.0 (Squeeze). La bonne nouvelle est que tout est disponible dans les paquets d’origine, la mauvaise est que c’est très long.
 
 Ce tutorial permettra ainsi de montrer qu’il est donc possible de déployer un serveur web avancé sur Sheeva Plug.
-Connexion au Sheeva Plug
+
+### Connexion au Sheeva Plug
 
 Tout d’abord vous devez connaitre l’adresse IP de votre plug computer. Pour cela il faut vous connecter via USB sur le Sheeva plug et taper la commande
 
@@ -11,48 +12,49 @@ Tout d’abord vous devez connaitre l’adresse IP de votre plug computer. Pour 
 S’en suit une série d’instructions. Ce qui nous intéresse est la partie suivante :
 
     eth0      Link encap:Ethernet  HWaddr 00:24:8c:43:63:1f
-                inet adr:192.168.1.15  Bcast:192.168.1.255  Masque:255.255.255.0
+              inet adr:192.168.1.15  Bcast:192.168.1.255  Masque:255.255.255.0
 
 Les quatres chiffres derrière inet adr représentent l’adresse IP recherchée. La série de chiffres derrière HWaddr correspond à la mac adress du Sheeva plug.  Via votre espace Freebox, vous pouvez forcer l’allocation d’adresse IP en associant la mac adress du Sheeva plug à une IP que vous choisissez.
 
 Pour pouvoir accéder à la ligne de commande du Sheeva Plug une simple connexion ssh suffira :
 
-ssh root@192.168.1.15
+    ssh root@192.168.1.15
 
-Le mot de passe par défaut est : nosoup4u. Ca y est une invite root nous est proposé. Nous pouvons commencer !
+Le mot de passe par défaut est : *nosoup4u*. Ca y est une invite root nous est proposé. Nous pouvons commencer !
 
 La Debian installée est bien une squeeze :
 
-cat /etc/debian_version
-squeeze/sid
+    cat /etc/debian_version
+    squeeze/sid
 
 En tant qu’utilisateur consciencieux vous changez immédiatement votre mot de passe avec :
 
-passwd
+    passwd
 
-Utilitaires
+### Utilitaires
 Avant de commencer on met à jours les paquets :
 
-apt-get update
-apt-get upgrade
+    apt-get update
+    apt-get upgrade
 
 Puis on installe Python et Vim :
 
-apt-get install python
-apt-get install vim
+    apt-get install python
+    apt-get install vim
 
 Le Sheeva Plug n’est pas une foudre de guerre, on ne prend donc pas peur que cela rame un peu. Plusieurs warnings apparaissent sur la locale utilisée (comprenez traduction des messages). La commande suivante permet de régler ce problème. Celle-ci permet de sélectionner une locale à générer. apt-get m’indiquait que c’est la local fr_FR qui manquait. Je l’ai donc sélectionnée et me suis ainsi débarrassé des messages intempestifs.
 
-dpkg-reconfigure locales
+    dpkg-reconfigure locales
 
-Serveur web
+### Serveur web
 
 La commande suivante vous installera un beau serveur lighttpd configuré pour être accédé via le port 80.
 
-apt-get install lighttpd
+    apt-get install lighttpd
 
 Vous pouvez vérifier que tout a bien fonctionné en vous connectant sur votre adresse IP via votre navigateur, en d’autres termes si votre adresse est 192.168.1.15  mettez http://192.168.1.15/ dans votre barre d’adresses. Si tout va bien vous devriez voir un message vous indiquant que cela marche ou alors une arborescence de fichiers devrait apparaitre.
-Django
+
+### Django
 
 L’installation de Django se fait tout aussi facilement :
 
