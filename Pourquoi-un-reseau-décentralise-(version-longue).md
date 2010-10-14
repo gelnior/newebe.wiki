@@ -64,4 +64,3 @@ http://www.framablog.org/index.php/post/2010/04/11/moglen-freedom-cloud
 http://www.ecrans.fr/Tout-le-monde-a-interet-a,5762.html
 
 http://www.biologeek.com/avenir,web/internet-minitel-cloud-gratuite-et-liberte/
-[[/path/to/image.png]]
