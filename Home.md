@@ -10,7 +10,7 @@ Newebe est un projet de prototypage de plateforme sociale décentralisée. Qu'es
 
 ## Spécifications
 
-[[Scenario d'utilisation|Scénario d'utilisation]]
+[[Scénario d'utilisation|Scenario d'utilisation]]
 
 ## Technologies
 [[Choix de technos]]
