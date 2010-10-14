@@ -16,3 +16,6 @@ Newebe est un projet de prototypage de plateforme sociale décentralisée. Qu'es
 [[Choix de technos]]
 
 [[Installer Lighttpd, Django et Couchdb sur un Sheeva Plug]]
+
+## Autres
+[[Liens]]
