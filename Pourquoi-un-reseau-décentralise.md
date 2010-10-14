@@ -7,4 +7,4 @@ Les réseaux sociaux (Facebook, Twitter…) permettent de faire plein de choses 
 Plutôt que de faire transiter les informations par un serveur appartenant à un inconnu, il serait plus logique de stocker les informations chez soit et de partager ses informations en se connectant directement chez ses amis, un peu comme on le fait avec bittorent.
 J’installe un serveur chez moi. Mes amis installent un serveur chez eux. Je désigne quel serveur (quel ami) peut accéder aux données, j’indique à quel serveur (à quel ami) je voudrais que le mien se connecte pour collecter ses données. Mon serveur me fournit une page web résumant l’activité de mes amis.  Je consulte ainsi les données partagées, et je publie les informations que je veux partager.
 
-**On conserve donc les mêmes avantages qu’avec Facebook tout en préservant la confidentialité des données** mais au prix d’un peu de paramétrages.
+**On conserve donc les mêmes avantages qu’avec Facebook (par exemple) tout en préservant la confidentialité des données** mais au prix d’un peu de paramétrages.
