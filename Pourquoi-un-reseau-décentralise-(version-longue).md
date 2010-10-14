@@ -11,6 +11,7 @@ Puis sont arrivés les outils comme les weblogs qui permettait de communiquer ef
 Le réseau social quant à lui permet le maintient du réseau y compris les personnes avec lesquelles il n’y a pas ou plus d’accès direct. Il se positionne un peu comme un intermédiaire, on en ne partage son contenu qu’avec son « cercle » de connaissances. Ceci permet de maintenir un lien avec un nombre important de personnes très facilement.
 
 Résumons cela par un graphique arbitraire :
+
 [[http://gelnior.files.wordpress.com/2010/05/qualite_outils_communication1.png]]
 
 L’avantage d’un tel outil est non négligeable pour qui sait s’en servir, il offre partage et accès rapide aux informations de son entourage et de ses connaissances. Mais diffuser des informations personnelles implique aussi un certain exhibitionnisme parfois dangereux surtout lorsque celles-ci sont captées par un tiers inconnu.
@@ -19,10 +20,15 @@ L’avantage d’un tel outil est non négligeable pour qui sait s’en servir, 
 
 Si on regarde la topologie d’un réseau social, on remarque que c’est un graphe où tous les noeuds possèdent une quantité variables de connexions avec les autres noeuds, quantité allant de un à plusieurs milliers. On obtient donc un graphe assez complexe mais assez facile à visualiser.
 
+[[http://gelnior.files.wordpress.com/2010/05/topologie_reseau_social.png]]
 
 Comparons cette topologie à celle fournie par les outils actuels. Aujourd’hui les réseaux sociaux sont disponibles via des serveurs centralisés. Hors, la topologie d’un réseau social via un serveur centralisé ressemble à une étoile. Ce qui ne correspond pas vraiment à la topologie initiale et implique deux défauts majeurs : d’une part cela constitue un goulot d’étranglement et d’autre part le serveur ne vit que par l’intervention d’un tiers. C’est ce deuxième point qui fait litige : le tiers peut filtrer et collecter toutes les informations transmises, en l’occurence nos données personnelles.
 
+[[http://gelnior.files.wordpress.com/2010/05/topologie_client_serveur.png]]
+
 Inversement la topologie d’un réseau pair à pair correspond parfaitement à celle d’un reseau social. Les informations ne sont plus centralisées, et sont contrôlées pour qui sait bien les manipuler. Chaque noeud a plusieurs voisins dont le nombre peut être très grand. L’information ne circule qu’auprès de gens de « confiance ».
+
+[[http://gelnior.files.wordpress.com/2010/05/topologie_p2p.png]]
 
 Les principales critiques ne sont désormais plus justifiées dans le cas du reseau pair a pair. Le défaut principal est désormais tout autre : ces réseaux créent une sorte d’élitisme. Ceux qui ont une vie remplie et savent quelles informations sont transmissibles exercent une sorte de pression sociale sur ceux qui ont une vie plus simple ou qui communiquent des choses inappropriées. Mais là nous rentrons dans un autre débat qui n’est pas l’objet de ce post.
 
