@@ -11,7 +11,7 @@ Puis sont arrivés les outils comme les weblogs qui permettait de communiquer ef
 Le réseau social quant à lui permet le maintient du réseau y compris les personnes avec lesquelles il n’y a pas ou plus d’accès direct. Il se positionne un peu comme un intermédiaire, on en ne partage son contenu qu’avec son « cercle » de connaissances. Ceci permet de maintenir un lien avec un nombre important de personnes très facilement.
 
 Résumons cela par un graphique arbitraire :
-[[http://gelnior.files.wordpress.com/2010/05/qualite_outils_communication1.png?w=354&h=290]]
+[[http://gelnior.files.wordpress.com/2010/05/qualite_outils_communication1.png]]
 
 L’avantage d’un tel outil est non négligeable pour qui sait s’en servir, il offre partage et accès rapide aux informations de son entourage et de ses connaissances. Mais diffuser des informations personnelles implique aussi un certain exhibitionnisme parfois dangereux surtout lorsque celles-ci sont captées par un tiers inconnu.
 
@@ -58,3 +58,4 @@ http://www.framablog.org/index.php/post/2010/04/11/moglen-freedom-cloud
 http://www.ecrans.fr/Tout-le-monde-a-interet-a,5762.html
 
 http://www.biologeek.com/avenir,web/internet-minitel-cloud-gratuite-et-liberte/
+[[/path/to/image.png]]
