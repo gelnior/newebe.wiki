@@ -1,5 +1,4 @@
-Cette deuxième partie n’est pas vraiment une review. En effet, vous trouverez la liste des paquets disponibles pour processeur ARM (celui du sheeva plug) sur les sites officiels des distributions concernées. Seule remarque : le Sheeva Plug n’est pas fourni avec des outils faciles pour réinitialiser les OS installés sur les cartes.
-Je vais donc me contenter d’un petit tutorial permettant d’installer un Django (Framework web) accessible via un serveur Lighttpd (serveur web léger) et utilisant une base de données SQLite ainsi qu’une base Couchdb sur une Debian 6.0 (Squeeze). La bonne nouvelle est que tout est disponible dans les paquets d’origine, la mauvaise est que c’est très long.
+Ceci est un petit tutorial permettant d’installer un Django (Framework web) accessible via un serveur Lighttpd (serveur web léger) et utilisant une base de données SQLite ainsi qu’une base Couchdb sur une Debian 6.0 (Squeeze). La bonne nouvelle est que tout est disponible dans les paquets d’origine, la mauvaise est que c’est très long.
 
 Ce tutorial permettra ainsi de montrer qu’il est donc possible de déployer un serveur web avancé sur Sheeva Plug.
 
@@ -351,6 +350,4 @@ On peut vérifier que tout fonctionne bien à l’URL suivante :
 
     http://192.168.1.15/tweets/
 
-Voilà cette review est plus un tutorial qu’une review mais cela permet de montrer que toutes ces technos fonctionnent bien sur notre Sheeva Plug. Je n’ai pas fait de benchmark smais si vous avez un bon protocole de tests de performance à me transmettre je suis preneur.
-
-Pour la prochaine partie on verra comment installer Diaspora sur le Sheeva Plug, en espérant que j’y arrive car pour l’instant ce n’est pas le cas. Enfin c’est plus dû à un problème de versions de paquets ubuntu  qu’au Sheeva Plug !
+Fin !
