@@ -30,7 +30,7 @@ Inversement la topologie d’un réseau pair à pair correspond parfaitement à 
 
 [[http://gelnior.files.wordpress.com/2010/05/topologie_p2p.png]]
 
-Les principales critiques ne sont désormais plus justifiées dans le cas du reseau pair a pair. Le défaut principal est désormais tout autre : ces réseaux créent une sorte d’élitisme. Ceux qui ont une vie remplie et savent quelles informations sont transmissibles exercent une sorte de pression sociale sur ceux qui ont une vie plus simple ou qui communiquent des choses inappropriées. Mais là nous rentrons dans un autre débat qui n’est pas l’objet de ce post.
+Les principales critiques ne sont désormais plus justifiées dans le cas du reseau pair a pair. Le défaut principal est désormais tout autre : ces réseaux créent une sorte d’élitisme. Ceux qui ont une vie remplie et savent quelles informations sont transmissibles exercent une sorte de pression sociale sur ceux qui ont une vie plus simple ou qui communiquent des choses inappropriées. Mais là nous rentrons dans un autre débat...
 
 ## Mise en oeuvre technique
 
@@ -41,6 +41,7 @@ Côté applicatif, les techniques de développements permettent désormais de r�
 Les applications ainsi déployées auraient deux fonctions : la première en tant que diffuseur d’informations j’enregistre mes données sur mon serveur et indique lesquelles seront publiques. le deuxième en tant que collecteur de données : je consulte les informations des gens auxquels j’ai souscrit. Ceci implique que plusieurs formalismes devront être adoptés afin de garantir une facilité d’échange.
 
 Les verrous technologiques sont donc :
+
 * Un serveur adapté ;
 * Un système de déploiement automatique (je ne l’ai pas abordé mais effectivement il faut que les installations et mis-à-jours se fassent très simplement sinon peu abandonneront les sites tiers) ;
 * Un protocole de communication pair à pair bien décrit ;
