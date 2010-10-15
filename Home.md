@@ -17,6 +17,10 @@ Plus concrètement cela permet d'utiliser des applications telles que vous les t
 ## Technologies
 [[Choix de technos]]
 
+[[Choix matériéls]]
+
+## Aide
+
 [[Installer Lighttpd, Django et Couchdb sur un Sheeva Plug]]
 
 ## Autres
