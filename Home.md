@@ -17,7 +17,7 @@ Plus concrètement cela permet d'utiliser des applications telles que vous les t
 ## Technologies
 [[Choix de technos]]
 
-[[Choix matériéls]]
+[[Choix matériéls|Choix-materiels]]
 
 ## Aide
 
