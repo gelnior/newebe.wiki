@@ -119,7 +119,7 @@ On demande de générer l’appli main :
     django-manage.py startapp main
 
 On indique que la racine de l’URL du serveur renverra le contenu du template greetings.html (fichier ~ /newebe/main/urls.py) :
-``python
+```python
     urlpatterns = patterns('django.views.generic.simple',
          (r'^$', 'direct_to_template', {'template': 'greetings.html'}),
     )
