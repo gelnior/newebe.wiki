@@ -34,9 +34,9 @@ Les principales critiques ne sont désormais plus justifiées dans le cas du res
 
 ## Mise en oeuvre technique
 
-La mise en place d’un système de serveur personnel communiquant via un mode pair à pair est compliquée mais pas insurmontable. D’une part tout les fournisseurs d’accès proposent une box avec chaque connexion. Ces machines sont de véritables ordinateurs et donc pourrait faire office de serveur personnalisé (idem pour les téléphones portables d’ici peu). De plus de nombreux mini-ordinateurs à très faible consommation émergent sur le marché.
+La mise en place d’un système de serveur personnel communiquant via un mode pair à pair est compliquée mais pas insurmontable. D’une part tous les fournisseurs d’accès proposent une box avec chaque connexion. Ces machines sont de véritables ordinateurs et donc pourraient faire office de serveur personnalisé (idem pour les téléphones portables d’ici peu). De plus de nombreux mini-ordinateurs à très faible consommation émergent sur le marché.
 
-Côté applicatif, désormais les techniques de développements permettent de réaliser des applications avec des capacités de communication adaptées. Le seul verrou se trouve dans le moyen de déterminer qui est son voisin. Mais là encore dans la plupart des cas une adresse IP attitrée pourrait faire l’affaire : on s’abonne a une adresse via un port spécifique pour suivre son actualité. En effet le nombre de personnes écoutées ne sera jamais très grand, quelques milliers au plus.
+Côté applicatif, les techniques de développements permettent désormais de réaliser des applications avec des capacités de communication adaptées. Le seul verrou se trouve dans le moyen de déterminer qui est son voisin. Mais là encore dans la plupart des cas une adresse IP attitrée pourrait faire l’affaire : on s’abonne a une adresse via un port spécifique pour suivre son actualité. En effet le nombre de personnes écoutées ne sera jamais très grand, quelques milliers au plus.
 
 Les applications ainsi déployées auraient deux fonctions : la première en tant que diffuseur d’informations j’enregistre mes données sur mon serveur et indique lesquelles seront publiques. le deuxième en tant que collecteur de données : je consulte les informations des gens auxquels j’ai souscrit. Ceci implique que plusieurs formalismes devront être adoptés afin de garantir une facilité d’échange.
 
@@ -49,11 +49,11 @@ Les verrous technologiques sont donc :
 
 ## Application unique ou multpiples
 
-Je ne compte pas ici faire un pour contre exhaustif. Je penche franchement pour le principe d’application multiples.Tout d’abord cela laisse plus de libertés aux gens qui souhaiteraient développer sur cette plateforme et n’empêche en rien la création de mash-ups regroupant plusieurs types de données. Enfin, ceci facilite la personnalisation du serveur : on n’installe que les applications désirées.
+Je ne compte pas ici faire un pour ou contre exhaustif. Je penche franchement pour le principe d’application multiples.Tout d’abord cela laisse plus de libertés aux gens qui souhaiteraient développer sur cette plateforme et n’empêche en rien la création de mash-ups regroupant plusieurs types de données. Enfin, ceci facilite la personnalisation du serveur : on n’installe que les applications désirées.
 
 ## En résumé
 
-Les réseaux sociaux sont de formidables outils mais leur mode de fonctionnement actuel les rend dangereux car nous pousse à s’exhiber auprès d’acteurs tiers inconnus. Les nouveautés apportées et l’aspect viral de ces réseaux les ont rendus incontournables, il n’est donc plus possible de faire machine arrière. Heureusement, aujourd’hui rien n’empêche l’émergence de réseaux sociaux décentralisés qui constitue une solution solide au problème évoqué. Certains projets libres se sont même montés pour remédier à l’inexistence de tels outils. Il ne reste plus qu’à espérer que ces projets aboutissent et/ou qu’apparaisse une fondation comme celle de Mozilla pour porter les développements.
+Les réseaux sociaux sont de formidables outils mais leur mode de fonctionnement actuel les rend dangereux car nous pousse à s’exhiber auprès d’acteurs tiers inconnus. Les nouveautés apportées et l’aspect viral de ces réseaux les ont rendus incontournables, il n’est donc plus possible de faire machine arrière. Heureusement, aujourd’hui rien n’empêche l’émergence de réseaux sociaux décentralisés qui constituent une solution solide au problème évoqué. Certains projets libres se sont même montés pour remédier à l’inexistence de tels outils. Il ne reste plus qu’à espérer que ces projets aboutissent et/ou qu’apparaisse une fondation comme celle de Mozilla pour porter les développements.
 
 Ainsi nous pourrons reprendre le contrôle de nos données personnelles tout en continuant à profiter de l’objectif permier du net : le partage.
 
