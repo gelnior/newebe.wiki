@@ -144,74 +144,73 @@ Interfaçage avec lighttpd
 
 Avant toute chose on ajoute la ligne suivantes au fichier settings.py de l’application newebe :
 
-FORCE_SCRIPT_NAME=""
-
+    FORCE_SCRIPT_NAME=""
 
 On modifie ensuite le fichier de configuration de Lighttpd :
 Ajout du module « mod_fastcgi » :
 
-server.modules = (
-  "mod_access",
-  "mod_alias",
-  "mod_compress",
-  "mod_rewrite",
-  "mod_fastcgi", # <= ici)
+    server.modules = (
+      "mod_access",
+      "mod_alias",
+      "mod_compress",
+      "mod_rewrite",
+      "mod_fastcgi", # <= ici)
 
 Et on ajoute à la fin du fichier la redirection vers le socket du serveur django :
 
-### Django Configuration for Newebe ###
-server.document-root = "/home/newebe/newebe"
-fastcgi.server = ( "/newebe.fcgi" => ((
- "socket" => "/home/newebe/newebe/newebe.sock",
- "check-local" => "disable",
- )))
+    ### Django Configuration for Newebe ###
+    server.document-root = "/home/newebe/newebe"
+    fastcgi.server = ( "/newebe.fcgi" => ((
+     "socket" => "/home/newebe/newebe/newebe.sock",
+     "check-local" => "disable",
+     )))
 
 Ces premières lignes indiquent où trouver notre serveur django. Les lignes suivantes permettent de monter le dossier media pour accéder facilement aux images.
 
-alias.url = (
- "/media" => "/usr/share/pyshared/django/contrib/admin/media/",
-)
+    alias.url = (
+     "/media" => "/usr/share/pyshared/django/contrib/admin/media/",
+    )
 
-url.rewrite-once = (
- "^(/media.*)$" => "$1",
- "^/favicon\.ico$" => "/media/favicon.ico",
- "^(/.*)$" => "/newebe.fcgi$1",
-)
+    url.rewrite-once = (
+     "^(/media.*)$" => "$1",
+     "^/favicon\.ico$" => "/media/favicon.ico",
+     "^(/.*)$" => "/newebe.fcgi$1",
+    )
 
 Il faut démarrer le serveur django afin qu’il renvoie ses informations sur le socket newebe.sock. Pour cela on réalise un script permettant de démarrer le serveur et de fournir les bons droits dessus :
 
-#!/bin/bash
+    #!/bin/bash
 
-PROJDIR="/home/newebe/newebe/"
-PIDFILE="$PROJDIR/newebe.pid"
-SOCKET="$PROJDIR/newebe.sock"
+    PROJDIR="/home/newebe/newebe/"
+    PIDFILE="$PROJDIR/newebe.pid"
+    SOCKET="$PROJDIR/newebe.sock"
 
-cd $PROJDIR
-if [ -f $PIDFILE ]; then
- kill `cat -- $PIDFILE`
- rm -f -- $PIDFILE
-fi
+    cd $PROJDIR
+    if [ -f $PIDFILE ]; then
+     kill `cat -- $PIDFILE`
+     rm -f -- $PIDFILE
+    fi
 
-exec /usr/bin/env - \
- PYTHONPATH="../python:.." \
- python manage.py runfcgi socket=$SOCKET pidfile=$PIDFILE
+    exec /usr/bin/env - \
+     PYTHONPATH="../python:.." \
+     python manage.py runfcgi socket=$SOCKET pidfile=$PIDFILE
 
-exec chmod 774 newebe.sock
+    exec chmod 774 newebe.sock
 
 Et on ajoute le user www-data au groupe newebe :
 
-usermod -G newebe www-data
+    usermod -G newebe www-data
 
 
 Enfin on démarre le serveur avec un appel au script :
 
-sh start_newebe.sh
+    sh start_newebe.sh
 
 On vérifie que le contenu du template apparait bien maintenant à l’adresse :
 
-http://192.168.1.15/
+    http://192.168.1.15/
 
-Installation Couchdb
+### Installation Couchdb
 
 On installe le paquet couchdb  :
 
