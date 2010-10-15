@@ -3,6 +3,7 @@
 Pour ce qui est du matériel, c'est simple : seul un serveur est nécessaire. 
 
 Etant donné que ce genre d'applications doit exister chez tout le monde et tourner en permanence, on privilégiera les ordinateurs basse consommations comme :
+
 * Le Sheevaplug
 * Le Fit-PC
 * L'EEE Box
