@@ -214,140 +214,142 @@ On vérifie que le contenu du template apparait bien maintenant à l’adresse :
 
 On installe le paquet couchdb  :
 
-sudo apt-get install couchdb
+    sudo apt-get install couchdb
 
 il faut modifier le fichier /ect/couchdb/local.ini afin de décommenter la ligne suivante (retirer le point virgule de début de ligne) :
 
-;bind_adress = 127.0.0.1
+    ;bind_adress = 127.0.0.1
 
 Et remplacer 127.0.0.1 par l’adresse IP de votre Sheeva Plug ou par 0.0.0.0 pour qu’elle soit accessible même si l’IP change ;
 
-bind_adress = 0.0.0.0
+    bind_adress = 0.0.0.0
 
-On vérifie ensuite que tout a bien fonctionné en se connectant à l’adresse suivante (en remplaçant mon.ip par l’IP de votre Sheeva Plug) : http://mon.ip:5984/_utils/
-Couchdb et Django.
+On vérifie ensuite que tout a bien fonctionné en se connectant à l’adresse suivante (en remplaçant mon.ip par l’IP de votre Sheeva Plug) :
+    http://mon.ip:5984/_utils/
+
+### Couchdb et Django.
 
 L’utilitaire d’interface utilisé est couchdbkit. On commence par l’installer :
 
-sudo apt-get install python-couchdbkit
+    sudo apt-get install python-couchdbkit
 
 On suit le tutorial indiqué sur le site officiel de couchdbkit.
 On met à jour le fichier settings.py en ajoutant :
 
-COUCHDB_DATABASES = (
-  ('newebe.main’, 'http://127.0.0.1:5984/main’),
-)
+    COUCHDB_DATABASES = (
+      ('newebe.main’, 'http://127.0.0.1:5984/main’),
+    )
 
 On ajoute la ligne suivante aux applications installés :
 
-'couchdbkit.ext.django’,
+    'couchdbkit.ext.django’,
 
 
 On ajoute au modèle de notre application un objet Tweet en étendant la classe Document proposée par couchdbkit. Les champs du modèle sont désormais des propriétés spécifiques à couchdbkit.
 
-import datetime
-from django.db import models
-from couchdbkit.ext.django.schema import *
+    import datetime
+    from django.db import models
+    from couchdbkit.ext.django.schema import *
 
-class Tweet(Document):
-    author = StringProperty()
-    content = StringProperty(required=True)
-    date = DateTimeProperty(default=datetime.datetime.now())
+    class Tweet(Document):
+        author = StringProperty()
+        content = StringProperty(required=True)
+        date = DateTimeProperty(default=datetime.datetime.now())
 
 Dans un fichier forms.py, on génère l’objet formulaire Django correspondant en étendant la classe DocumentForm de couchdbkit :
 
-from couchdbkit.ext.django.forms import DocumentForm
-from newebe.main.models import Tweet
+    from couchdbkit.ext.django.forms import DocumentForm
+    from newebe.main.models import Tweet
 
-class TweetForm(DocumentForm):
-    class Meta:
-         document = Tweet
+    class TweetForm(DocumentForm):
+        class Meta:
+             document = Tweet
 
 Puis on crée notre vue Django :
 
 from django.views.decorators.csrf import csrf_protect
 
-from django.shortcuts import render_to_response
-from django.template import RequestContext
+    from django.shortcuts import render_to_response
+    from django.template import RequestContext
 
-from newebe.main.models import Tweet
-from newebe.main.forms import TweetForm
+    from newebe.main.models import Tweet
+    from newebe.main.forms import TweetForm
 
-# Home renvoie au format HTML le formulaire de création de Tweet,
-# le tweet posté dans le cas d'envoi d'une reqûete post et l'ensemble
-# des tweets déjà posté.
-@csrf_protect
-def home(request):
-    tweet = None
-    form = None
+    # Home renvoie au format HTML le formulaire de création de Tweet,
+    # le tweet posté dans le cas d'envoi d'une reqûete post et l'ensemble
+    # des tweets déjà posté.
+    @csrf_protect
+    def home(request):
+        tweet = None
+        form = None
 
-    # On regarde si la requête est un post de formulaire.
-    if request.POST:
-        form = TweetForm(request.POST)
+        # On regarde si la requête est un post de formulaire.
+        if request.POST:
+            form = TweetForm(request.POST)
 
-    # Si le formulaire est valide,
-    # l'objet est généré localement.
-    if form and form.is_valid():
-        tweet = form.save()
-    else:
-        form = TweetForm()
+        # Si le formulaire est valide,
+        # l'objet est généré localement.
+        if form and form.is_valid():
+            tweet = form.save()
+        else:
+            form = TweetForm()
 
-    # On récupère la liste des tweets déjà postés en requêtant le
-    # chemain main/all de la base de données.
-    tweets = Tweet.view("main/all")
+        # On récupère la liste des tweets déjà postés en requêtant le
+        # chemain main/all de la base de données.
+        tweets = Tweet.view("main/all")
 
-    # Renvoie le template home.html en lui fournissant les variables de contexte
-    # form (le formulaire à afficher), tweet (le tweet posté) et tweets (la liste
-    # des tweets postés.
-    return render_to_response("home.html", {
-        "form": form,
-        "tweet": tweet,
-        "tweets": tweets
-    }, context_instance=RequestContext(request))
+        # Renvoie le template home.html en lui fournissant les variables de contexte
+        # form (le formulaire à afficher), tweet (le tweet posté) et tweets (la liste
+        # des tweets postés.
+        return render_to_response("home.html", {
+            "form": form,
+            "tweet": tweet,
+            "tweets": tweets
+        }, context_instance=RequestContext(request))
 
 Pour que notre base de données fournisse la liste des tweets à travers le chemin main/all, on crée le fichier main/_design/views/all/map.js. C’est un bout de code javascript qui indique quelles données doivent être rappatriés. Ici on fait simple, on récupère toutes les données en vrac et on les affiche :
 
-function(doc) {
-    if("Tweet" == doc.doc_type) {
-        emit(null, doc);
+    function(doc) {
+        if("Tweet" == doc.doc_type) {
+            emit(null, doc);
+        }
     }
-}
 
 On appelle ensuite la commande de synchronisation de bases de données pour que cette vue couchdb soit enregistrée sur le serveur couchdb :
 
-python manage.py syncdb
+    python manage.py syncdb
 
 Voici le template HTML utilisé  (main/templates/home.html) :
 
-<html>
-<body>
-<form action="/couchdb/" method="post">
-{% csrf_token %}
-{{ form.as_p }}
-<input type="submit" value="Submit" />
-</form>
+    <html>
+    <body>
+    <form action="/couchdb/" method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <input type="submit" value="Submit" />
+    </form>
+    
+    {% if tweet %}
+    <p>You posted : </p>
+    <p>{{ tweet.content }}</p>
+    {% endif %}
 
-{% if tweet %}
-<p>You posted : </p>
-<p>{{ tweet.content }}</p>
-{% endif %}
+    {% for tweet in tweets %}
+    <p>{{ tweet.author }}</p>
+    <p>{{ tweet.content }}</p>
+    <p>{{ tweet.date }}</p>
+    {% endfor %}
 
-{% for tweet in tweets %}
-<p>{{ tweet.author }}</p>
-<p>{{ tweet.content }}</p>
-<p>{{ tweet.date }}</p>
-{% endfor %}
-
-</body>
-</html>
+    </body>
+    </html>
 
 Et enfin on route le chemion /tweets/ vers notre vue :
 
-(r'^tweets/$', views.home),
+    (r'^tweets/$', views.home),
 
 On peut vérifier que tout fonctionne bien à l’URL suivante :
 
-http://192.168.1.15/tweets/
+    http://192.168.1.15/tweets/
 
 Voilà cette review est plus un tutorial qu’une review mais cela permet de montrer que toutes ces technos fonctionnent bien sur notre Sheeva Plug. Je n’ai pas fait de benchmark smais si vous avez un bon protocole de tests de performance à me transmettre je suis preneur.
 
