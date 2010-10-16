@@ -15,4 +15,4 @@ Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalis
 * Etude de la possibilité de travailler  lors des pertes de connexion (et implémentation si cela est réalisable) ;
 * Traduire le wiki en anglais ;
 * Bilan ;
-* Mise en place d'une nouvelle roadmap.
+* Etablissement d'une nouvelle roadmap.
