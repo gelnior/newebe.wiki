@@ -1,7 +1,4 @@
 # Scénario d'utilisation
-A la suite de mes posts précédents sur les réseaux décentralisés, je me permets d’écrire un scénario d’utilisation de réseau social décentralisé. Ce scénario démarre par l’installation de l’outil utilisé jusqu’au premier partage d’informations.
-
-Par commodité on appelera le logiciel utilisé Newebe (new web + newbe).
 
 ### Résumé en étapes
 
@@ -13,30 +10,24 @@ Par commodité on appelera le logiciel utilisé Newebe (new web + newbe).
 ### Prérequis
 
 * Connexion haut debit permanente ;
-* Ordinateur basse consommation ;
-* Ecran.
-
-NB : L’ordinateur utilisé pour ce scénario sera le Sheeva Plug.
-
+* Ordinateur basse consommation.
 
 ### 1. Installation (hardware)
 
-L’installation hardware est simple mais onéreuse. Elle consiste à commander un ordinateur de type Sheeva plug, de le brancher et de lui raccorder un cable réseau.
-On lui branche un écran pour l’installation du logiciel. L’écran n’aura plus d’utilité après.
-
+L’installation hardware est simple mais onéreuse. Elle consiste à commander un ordinateur basse consommation, de le déballer, de le brancher et enfin de s'y connecter.
 
 ### 1 bis. Installation (software)
 
-L’utilisateur télécharge l’application depuis le Sheeva Plug puis lance le script d’installation. Il attend ensuite que l’application soit téléchargée puis installée.
+L’utilisateur télécharge l’application newebe puis lance le script d’installation. Il attend ensuite que l’application soit téléchargée puis installée.
 
 ### 2. Installation (paramétrages)
 
 Le script d’installation termine par deux étapes :
 
 * Paramétrage des identifiants pour le compte d’administration. Ce compte permet de gérer l’ensemble des applications décentralisées installées sur le serveur. D’autre comptes pourront être créées pour n’autoriser que la consultation.
-* Affichage de l’url de connexion. Newebe étant une application web, il faudra utiliser une URL pour s’y connecter.
+* Affichage de l’URL de connexion. Newebe étant une application web, il faudra utiliser une URL pour s’y connecter.
 
-A partir de ce moment, l’application ne sera accédée que via un navigateur et non depuis le Sheeva Plug. L’écran devient donc inutile.
+A partir de ce moment, l’application ne sera accédée que via un navigateur web.
 
 ### 2 bis. Ajout d’applications
 
