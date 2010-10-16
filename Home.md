@@ -15,9 +15,10 @@ Plus concrètement cela permet d'utiliser des applications telles que vous les t
 [[Scénario d'utilisation|Scenario d'utilisation]]
 
 ## Technologies
-[[Choix de technos]]
 
 [[Choix matériéls|Choix-materiels]]
+
+[[Choix de technos]]
 
 ## Aide
 
