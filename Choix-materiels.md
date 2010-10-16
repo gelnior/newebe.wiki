@@ -1,11 +1,11 @@
 # Choix-matériéls
 
-Pour ce qui est du matériel, c'est simple : seul un serveur est nécessaire. 
+Pour ce qui est du matériel, c'est simple : seul un serveur est nécessaire. En simplifiant, il vous faut un ordinateur connecté au net en permanence.
 
-Etant donné que ce genre d'applications doit exister chez tout le monde et tourner en permanence, on privilégiera les ordinateurs basse consommations comme :
+Etant donné que Newebe a pour but d'être installé chez tout les utilisateurs, on privilégiera les ordinateurs basse consommation et non bruyants comme :
 
-* Le Sheevaplug
+* [[Le Sheevaplug|http://fr.wikipedia.org/wiki/SheevaPlug]]
 * Le Fit-PC
 * L'EEE Box
 
-Pour l'ensemble des documents sera pris comme référence le Sheeva Plug, car c'est celui qui consomme le moins et dont l'installation est la plus simple.
+*NB : Pour l'ensemble des documents sera pris comme référence le Sheeva Plug, car c'est celui qui consomme le moins et dont l'installation est la plus simple.*
