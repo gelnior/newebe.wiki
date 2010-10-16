@@ -14,6 +14,10 @@ Plus concrètement cela permet d'utiliser des applications telles que vous les t
 
 [[Scénario d'utilisation|Scenario d'utilisation]]
 
+[[Questions en suspend]]
+
+[[Roadmap]]
+
 ## Technologies
 
 [[Choix matériéls|Choix-materiels]]
