@@ -1,9 +1,9 @@
 ## Projet libres d'applications décentralisées
 
-* Freedombox : ce projet vise à constituer un ensemble de logiciels pré-configurés à installer sur une box (basée sur une Debian). Ceci comprendrait notamment un serveur de mail.
-* WeeStit : Un projet équivalent au précédent mais avec une application web pour gérer le tout. Une version alpha devrait sortir le 20 novembre.
-* Seeks : un moteur de recherche P2P. Les développements ont l’air assez avancé. J’ai essayé de l’installer sur mon Sheeva Plug mais je n’y suis pas arrivé pour le moment. En tout cas la version en ligne semble bien fonctionner. Le design est assez épuré et intéressant.
-* Tapage : Une plateforme de développement de logiciels décentralisés.  Le concept a l’air bien mais apparemment le logiciel n’est pas ebcire très avancé.
+* [[Freedombox|http://www.seeks-project.info/site/]] : ce projet vise à constituer un ensemble de logiciels pré-configurés à installer sur une box (basée sur une Debian). Ceci comprendrait notamment un serveur de mail.
+* [[WeeStit|http://weestit.info/]] : Un projet équivalent au précédent mais avec une application web pour gérer le tout. Une version alpha devrait sortir le 20 novembre.
+* [[Seeks|http://wiki.debian.org/FreedomBox/]] : un moteur de recherche P2P. Les développements ont l’air assez avancé. J’ai essayé de l’installer sur mon Sheeva Plug mais je n’y suis pas arrivé pour le moment. En tout cas la version en ligne semble bien fonctionner. Le design est assez épuré et intéressant.
+* [[Tapage|http://tpg1.fr/]] : Une plateforme de développement de logiciels décentralisés.  Le concept a l’air bien mais apparemment le logiciel n’est pas ebcire très avancé.
 * [[Amahi|http://www.amahi.org/]] : logiciel libre permetttant de mettre en place rapidement un serveur privé (plus orienté vers une utilisation entreprise avec blog interne, bug tracker, CRM etc..)
 
 ##  Projets propriétaires équivalents 
