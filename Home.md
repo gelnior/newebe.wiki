@@ -9,9 +9,9 @@ Newebe = new web + newbe
 Prononciation : néouèb ou néouébi au choix !
 
 ## Motivations
-[[Pourquoi un réseau décentralisé ?|Pourquoi un reseau decentralise]]
+[[Pourquoi un réseau social décentralisé ?|Pourquoi un reseau decentralise]]
 
-[[Pourquoi un réseau décentralisé (version longue) ?|Pourquoi un reseau decentralise (version longue) ]]
+[[Pourquoi un réseau social  décentralisé (version longue) ?|Pourquoi un reseau decentralise (version longue) ]]
 
 ## Spécifications
 
