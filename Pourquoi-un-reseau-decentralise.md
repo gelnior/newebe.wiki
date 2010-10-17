@@ -1,4 +1,4 @@
-# Pourquoi un réseau décentralisé ?
+# Pourquoi un réseau social décentralisé ?
 
 ## Le problème
 Les réseaux sociaux (Facebook, Twitter…) permettent de faire plein de choses formidables et de partager beaucoup d’informations personnelles avec ses amis. Malheureusement toutes les infos déposées sur ces sites sont stockées sur des ordinateurs appartenant à des inconnus. Elles peuvent donc être utilisées de manière non désirée et sans que cela soit dit. **Les informations ne sont donc plus privées.**
