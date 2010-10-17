@@ -8,7 +8,7 @@
 
 ##  Projets propriétaires équivalents 
 
-* [[Tonidoplug|http://www.tonidoplug.com/]] : semble être exactement ce que je propose mais en propriétaire (snif).
+* [[Tonidoplug|http://www.tonidoplug.com/]] : semble être exactement ce que Newebe propose mais en propriétaire (snif).
 * [[Pogoplug|http://www.pogoplug.com/home-en.html]] : idem mais avec un design plus sexy.
 * [[Quadaxis|http://www.briefingwire.com/pr/quadaxis-launches-plug-computers]] : idem mais peu de choses sont visibles.
 
@@ -20,8 +20,8 @@
 
 ## Articles divers sur le thème
 
-* [[Article du Monde|hhttp://www.lemonde.fr/technologies/article/2010/10/10/facebook-tisse-sa-toile_1421885_651865.html]] très complet sur Facebook et les dérives qu’il engendre. 
+* [[Article du Monde|http://www.lemonde.fr/technologies/article/2010/10/10/facebook-tisse-sa-toile_1421885_651865.html]] très complet sur Facebook et les dérives qu’il engendre. 
 * [[Interview de Eben Moglen|http://www.framablog.org/index.php/post/2010/04/11/moglen-freedom-cloud]] avocat conseil de la Free Software Foundation.
-* [Interview de Benjamin Bayart|http://www.ecrans.fr/Tout-le-monde-a-interet-a,5762.html]] sur le minitel 2.0.
+* [[Interview de Benjamin Bayart|http://www.ecrans.fr/Tout-le-monde-a-interet-a,5762.html]] sur le minitel 2.0.
 * [[Article|http://www.biologeek.com/avenir,web/internet-minitel-cloud-gratuite-et-liberte/]]  proposant d'utiliser les box des fournisseurs d'accès comme serveur.
 
