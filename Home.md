@@ -5,7 +5,10 @@ Newebe est un projet de prototypage de plateforme sociale décentralisée. Qu'es
 
 Plus concrètement cela permet d'utiliser des applications telles que vous les trouvez sur les webs à la différence près que toutes les données sont stockées chez vous. Votre vie privée est ainsi respectée.
 
+### Pourquoi ce nom ?
+
 Newebe = new web + newbe
+
 Prononciation : néouèb ou néouébi au choix !
 
 ## Motivations
