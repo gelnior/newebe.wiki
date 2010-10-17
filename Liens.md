@@ -23,5 +23,5 @@
 * [[Article du Monde|http://go2.wordpress.com/?id=725X1342&site=gelnior.wordpress.com&url=http%3A%2F%2Fwww.lemonde.fr%2Ftechnologies%2Farticle%2F2010%2F10%2F10%2Ffacebook-tisse-sa-toile_1421885_651865.html&sref=http%3A%2F%2Fgelnior.wordpress.com%2F]] très complet sur Facebook et les dérives qu’il engendre. 
 * [[Interview de Eben Moglen|http://www.framablog.org/index.php/post/2010/04/11/moglen-freedom-cloud]] avocat conseil de la Free Software Foundation.
 * [Interview de Benjamin Bayart|http://www.ecrans.fr/Tout-le-monde-a-interet-a,5762.html]] sur le minitel 2.0.
-* [[Article proposant la décentralisation à partir des Box des fournisseurs d'accès|http://www.biologeek.com/avenir,web/internet-minitel-cloud-gratuite-et-liberte/]]
+* [[Article|http://www.biologeek.com/avenir,web/internet-minitel-cloud-gratuite-et-liberte/]]  proposant d'utiliser les box des fournisseurs d'accès comme serveur.
 
