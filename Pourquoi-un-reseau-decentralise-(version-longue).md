@@ -1,4 +1,4 @@
-# Pourquoi un réseau décentralisé (version longue) ?
+# Pourquoi un réseau social décentralisé (version longue) ?
 
 Depuis un petit moment déjà, les débats sur les réseaux sociaux et notamment sur Facebook animent les discussions. Le point numéro un de litige porte sur la confidentialité des données personnelles. En effet utiliser pareil outil implique de fournir une très grande quantité d’informations à un acteur tiers dont les intentions sont inconnues. Toutefois les avantages qu’offrent les réseaux sociaux sont tels qu’il serait dommage d’y passer à côté.
 
