@@ -6,7 +6,7 @@
 * [[Tapage|http://tpg1.fr/]] : Une plateforme de développement de logiciels décentralisés.  
 * [[Amahi|http://www.amahi.org/]] : logiciel libre permetttant de mettre en place rapidement un serveur privé (plus orienté vers une utilisation entreprise avec blog interne, bug tracker, CRM etc..)
 * [[Peerscape|http://www.peerscape.org/]] : réseau social P2P.
-* [[Get6d|http://www.get6d.com/demo-sites﻿]] : 
+* [[Get6d|http://www.get6d.com/demo-sites﻿]] : réseau sociélal décentralisé.
 * [[Diaspora|http://www.joindiaspora.com/]] : Le réseau social décentralisé qui semble le plus prometteur.
 
 
