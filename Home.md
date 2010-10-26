@@ -30,6 +30,8 @@ Prononciation : néouèb ou néouébi au choix !
 
 [[Choix de technos]]
 
+[[Questions techniques en suspend]]
+
 ## Aide
 
 [[Installer Lighttpd, Django et Couchdb sur un Sheeva Plug]]
