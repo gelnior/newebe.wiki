@@ -32,4 +32,4 @@
 * [[Interview de Eben Moglen|http://www.framablog.org/index.php/post/2010/04/11/moglen-freedom-cloud]], avocat conseil de la Free Software Foundation.
 * [[Interview de Benjamin Bayart|http://www.ecrans.fr/Tout-le-monde-a-interet-a,5762.html]] sur le minitel 2.0 (on y apprend notamment comment internet se transforme en minitel).
 * [[Article|http://www.biologeek.com/avenir,web/internet-minitel-cloud-gratuite-et-liberte/]]  proposant d'utiliser les box des fournisseurs d'accès comme serveur.
-* [[Stanblog|http://standblog.org/blog/category/Vie-en-ligne]] et sa catégorie vie privée qui regroupe plein d'articles sur le thème.
+* [[Standblog|http://standblog.org/blog/category/Vie-en-ligne]] et sa catégorie vie privée qui regroupe plein d'articles sur le thème.
