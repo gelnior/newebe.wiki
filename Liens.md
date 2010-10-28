@@ -8,9 +8,13 @@
 * [[Peerscape|http://www.peerscape.org/]] : réseau social P2P sous forme d'extension Firefox.
 * [[Get6d|http://www.get6d.com/demo-sites﻿]] : réseau sociélal décentralisé.
 * [[Diaspora|http://www.joindiaspora.com/]] : Le réseau social décentralisé qui semble le plus prometteur.
+* [[Smob|http://smob.me/#publications﻿]]
+* Noserub
+* Onesocialweb
+* [[SocialRiver|http://socialriver.org/﻿]]
+* [[Psyc|http://about.psyc.eu/Social_network﻿]]
 
-
-##  Projets propriétaires équivalents 
+##  Projets propriétaires d'applications décentralisées
 
 * [[Tonidoplug|http://www.tonidoplug.com/]] : semble être exactement ce que Newebe propose mais en propriétaire (snif).
 * [[Pogoplug|http://www.pogoplug.com/home-en.html]] : idem mais avec un design plus sexy.
