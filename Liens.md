@@ -23,8 +23,8 @@
 
 ## Application tirant profit de nos données personnelles
 
-* [[MyPoyozo|http://mypoyozo.com﻿]] : Pour organiser ses donnée enregistrées sur divers réseaux sociaux.
-* [[Atomate|http://atomate.me]] : Outil automatisant certaines actions en fonction de nos habitudes déduites de nos données enregistrées sur divers réseaux sociaux.
+* [[MyPoyozo|http://mypoyozo.com﻿/]] : Pour organiser ses donnée enregistrées sur divers réseaux sociaux.
+* [[Atomate|http://atomate.me/]] : Outil automatisant certaines actions en fonction de nos habitudes déduites de nos données enregistrées sur divers réseaux sociaux.
 
 ## Plug computers
 
