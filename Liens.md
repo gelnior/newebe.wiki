@@ -10,7 +10,7 @@
 * [[Peerscape|http://www.peerscape.org/]] : réseau social P2P sous forme d'extension Firefox.
 * [[Get6d|http://www.get6d.com/﻿]] : réseau social décentralisé produit par une société privé.
 * [[Smob|http://smob.me/#publications﻿]] : Soft de micro blogging sémantique.
-* [[Noserub|http://noserub.com/]] Prototype et protocole de réseau social décentralisé (partie applicative basée sur CakePHP).
+* [[Noserub|http://noserub.com/]] : Prototype et protocole de réseau social décentralisé (partie applicative basée sur CakePHP).
 * [[Onesocialweb|http://onesocialweb.org/]] : Pour transformer un serveur Jabber en serveur de réseau social.
 * [[SocialRiver|http://socialriver.org/﻿]] : Le réseau social décentralisé basé sur le moteur de wordpress (moteur qui a pour avantage de proposer déjà plusieurs moyens de publication.
 * [[Psyc|http://about.psyc.eu/Social_network﻿]]
@@ -23,8 +23,8 @@
 
 ## Application tirant profit de nos données personnelles
 
-* [[http://mypoyozo.com/﻿]] Pour organiser ses donnée enregistrées sur divers réseaux sociaux.
-* [[Atomate|http://atomate.me/]] Outil automatisant certaines actions en fonction de nos habitudes déduites de nos données enregistrées sur divers réseaux sociaux.
+* [[MyPoyozo|http://mypoyozo.com﻿]] : Pour organiser ses donnée enregistrées sur divers réseaux sociaux.
+* [[Atomate|http://atomate.me]] : Outil automatisant certaines actions en fonction de nos habitudes déduites de nos données enregistrées sur divers réseaux sociaux.
 
 ## Plug computers
 
