@@ -9,10 +9,10 @@
 * [[Amahi|http://www.amahi.org/]] : .Logiciel libre permetttant de mettre en place rapidement un serveur privé (plus orienté vers une utilisation entreprise avec blog interne, bug tracker, CRM etc..)
 * [[Peerscape|http://www.peerscape.org/]] : réseau social P2P sous forme d'extension Firefox.
 * [[Get6d|http://www.get6d.com/﻿]] : réseau social décentralisé produit par une société privé.
-* [[Smob|http://smob.me/#publications﻿]]
-* Noserub
-* Onesocialweb
-* [[SocialRiver|http://socialriver.org/﻿]] : Le réseau social décentralisé basé sur le moteur de wordpress qui propose déjà plusieurs moyens de publication.
+* [[Smob|http://smob.me/#publications﻿]] : Soft de micro blogging sémantique.
+* [[Noserub|http://noserub.com/]] Prototype et protocole de réseau social décentralisé (partie applicative basée sur CakePHP).
+* [[Onesocialweb|http://onesocialweb.org/]] : Pour transformer un serveur Jabber en serveur de réseau social.
+* [[SocialRiver|http://socialriver.org/﻿]] : Le réseau social décentralisé basé sur le moteur de wordpress (moteur qui a pour avantage de proposer déjà plusieurs moyens de publication.
 * [[Psyc|http://about.psyc.eu/Social_network﻿]]
 
 ##  Projets propriétaires d'applications décentralisées
