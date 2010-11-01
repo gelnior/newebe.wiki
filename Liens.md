@@ -1,5 +1,7 @@
 ## Projet libres d'applications décentralisées
 
+* [[Diaspora|http://www.joindiaspora.com/]] : Le réseau social décentralisé qui semble le plus prometteur.
+* [[Movim|http://www.movim.eu/]] : Le projet MOVIM (pour My Open Virtual Identity Manager) vise à créer une plateforme sociale complète, opensource et totalement décentralisée dans le plus grand respect de ses utilisateurs
 * [[Freedombox|http://wiki.debian.org/FreedomBox/]] : ce projet vise à constituer un ensemble de logiciels pré-configurés à installer sur une box (basée sur une Debian). Ceci comprendrait notamment un serveur de mail.
 * [[WeeStit|http://weestit.info/]] : Un projet équivalent au précédent mais avec une application web pour gérer le tout. Une version alpha devrait sortir le 20 novembre.
 * [[Seeks|http://www.seeks-project.info/site/]] : un moteur de recherche P2P. Les développements ont l’air assez avancé et la version en ligne fonctionne bien. 
@@ -7,11 +9,10 @@
 * [[Amahi|http://www.amahi.org/]] : logiciel libre permetttant de mettre en place rapidement un serveur privé (plus orienté vers une utilisation entreprise avec blog interne, bug tracker, CRM etc..)
 * [[Peerscape|http://www.peerscape.org/]] : réseau social P2P sous forme d'extension Firefox.
 * [[Get6d|http://www.get6d.com/demo-sites﻿]] : réseau sociélal décentralisé.
-* [[Diaspora|http://www.joindiaspora.com/]] : Le réseau social décentralisé qui semble le plus prometteur.
 * [[Smob|http://smob.me/#publications﻿]]
 * Noserub
 * Onesocialweb
-* [[SocialRiver|http://socialriver.org/﻿]]
+* [[SocialRiver|http://socialriver.org/﻿]] : Le réseau social décentralisé basé sur le moteur de wordpress qui propose déjà plusieurs moyens de publication.
 * [[Psyc|http://about.psyc.eu/Social_network﻿]]
 
 ##  Projets propriétaires d'applications décentralisées
