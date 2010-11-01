@@ -2,13 +2,13 @@
 
 * [[Diaspora|http://www.joindiaspora.com/]] : Le réseau social décentralisé qui semble le plus prometteur.
 * [[Movim|http://www.movim.eu/]] : Le réseau social décentralisé français. 
-* [[Freedombox|http://wiki.debian.org/FreedomBox/]] : ce projet vise à constituer un ensemble de logiciels pré-configurés à installer sur une box (basée sur une Debian). Ceci comprendrait notamment un serveur de mail.
+* [[Freedombox|http://wiki.debian.org/FreedomBox/]] : Ce projet vise à constituer un ensemble de logiciels pré-configurés à installer sur une box (basée sur une Debian). Ceci comprendrait notamment un serveur de mail.
 * [[WeeStit|http://weestit.info/]] : Un projet équivalent au précédent mais avec une application web pour gérer le tout. Une version alpha devrait sortir le 20 novembre.
-* [[Seeks|http://www.seeks-project.info/site/]] : un moteur de recherche P2P. Les développements ont l’air assez avancé et la version en ligne fonctionne bien. 
+* [[Seeks|http://www.seeks-project.info/site/]] : Un moteur de recherche P2P. Les développements ont l’air assez avancé et la version en ligne fonctionne bien. 
 * [[Tapage|http://tpg1.fr/]] : Une plateforme de développement de logiciels décentralisés.  
 * [[Amahi|http://www.amahi.org/]] : .Logiciel libre permetttant de mettre en place rapidement un serveur privé (plus orienté vers une utilisation entreprise avec blog interne, bug tracker, CRM etc..)
-* [[Peerscape|http://www.peerscape.org/]] : réseau social P2P sous forme d'extension Firefox.
-* [[Get6d|http://www.get6d.com/﻿]] : réseau social décentralisé produit par une société privé.
+* [[Peerscape|http://www.peerscape.org/]] : Réseau social P2P sous forme d'extension Firefox.
+* [[Get6d|http://www.get6d.com/﻿]] : Réseau social décentralisé produit par une société privé.
 * [[Smob|http://smob.me/#publications﻿]] : Soft de micro blogging sémantique.
 * [[Noserub|http://noserub.com/]] : Prototype et protocole de réseau social décentralisé (partie applicative basée sur CakePHP).
 * [[Onesocialweb|http://onesocialweb.org/]] : Pour transformer un serveur Jabber en serveur de réseau social.
@@ -28,8 +28,8 @@
 
 ## Plug computers
 
-* [[Le plugwiki|http://plugcomputer.org/plugwiki/index.php/Main_Page]] : plein d’infos pour ceux que ça intéressent.
-* [[Shankserver.org|http://shankserver.org/]] Un blog donnant des astuces pour Sheeva Plug (du genre comment créer un disque de boot SSD).
+* [[Le plugwiki|http://plugcomputer.org/plugwiki/index.php/Main_Page]] : Plein d’infos pour ceux que ça intéressent.
+* [[Shankserver.org|http://shankserver.org/]] : Un blog donnant des astuces pour Sheeva Plug (du genre comment créer un disque de boot SSD).
 * [[Article|http://chemicaloliver.net/hardware/building-a-low-powered-atom-based-sever-sheevaplug-alternative/]] expliquant comment créer un ordinateur basse consommation à partir d’un processeur Atom et de divers autres composants.
 
 ## Articles divers sur le thème
@@ -39,5 +39,5 @@
 * [[Interview de Benjamin Bayart|http://www.ecrans.fr/Tout-le-monde-a-interet-a,5762.html]] sur le minitel 2.0 (on y apprend notamment comment internet se transforme en minitel).
 * [[Article|http://www.biologeek.com/avenir,web/internet-minitel-cloud-gratuite-et-liberte/]]  proposant d'utiliser les box des fournisseurs d'accès comme serveur.
 * [[Standblog|http://standblog.org/blog/category/Vie-en-ligne]] et sa catégorie vie privée qui regroupe plein d'articles sur le thème.
-* [[Réseau sociaux et course à l'attention|http://www.mediaculture.fr/2010/10/28/comment-la-course-a-l%E2%80%99attention-renforce-la-societe-de-l%E2%80%99ego/]] qui met le doigt sur une des contradictions des réseaux sociaux : nous pousser agir de manière individualiste pour attirer l'attention des autres.
+* [[Réseau sociaux et course à l'attention|http://www.mediaculture.fr/2010/10/28/comment-la-course-a-l%E2%80%99attention-renforce-la-societe-de-l%E2%80%99ego/]], article qui met le doigt sur une des contradictions des réseaux sociaux : nous pousser agir de manière individualiste pour attirer l'attention des autres.
 
