@@ -4,6 +4,7 @@
 * [[Movim|http://www.movim.eu/]] : Le réseau social décentralisé français. 
 * [[Freedombox|http://wiki.debian.org/FreedomBox/]] : Ce projet vise à constituer un ensemble de logiciels pré-configurés à installer sur une box (basée sur une Debian). Ceci comprendrait notamment un serveur de mail.
 * [[WeeStit|http://weestit.info/]] : Un projet équivalent au précédent mais avec une application web pour gérer le tout. Une version alpha devrait sortir le 20 novembre.
+* [[Excito B3|http://www.excito.com/bubba/products/technical-specifications.html]] Un projet similaire aussi de plugcomputer mais avec DD, suédois, en vente.
 * [[Seeks|http://www.seeks-project.info/site/]] : Un moteur de recherche P2P. Les développements ont l’air assez avancé et la version en ligne fonctionne bien. 
 * [[Tapage|http://tpg1.fr/]] : Une plateforme de développement de logiciels décentralisés.  
 * [[Amahi|http://www.amahi.org/]] : .Logiciel libre permetttant de mettre en place rapidement un serveur privé (plus orienté vers une utilisation entreprise avec blog interne, bug tracker, CRM etc..)
