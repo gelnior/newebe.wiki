@@ -32,6 +32,8 @@ Prononciation : néouèb ou néouébi au choix !
 
 [[Questions techniques en suspend]]
 
+[[Architecture]]
+
 [[Mode de communication]]
 
 [[Qualité]]
