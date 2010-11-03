@@ -14,7 +14,7 @@
 * [[Noserub|http://noserub.com/]] : Prototype et protocole de réseau social décentralisé (partie applicative basée sur CakePHP).
 * [[Onesocialweb|http://onesocialweb.org/]] : Pour transformer un serveur Jabber en serveur de réseau social.
 * [[SocialRiver|http://socialriver.org/﻿]] : Le réseau social décentralisé basé sur le moteur de wordpress (moteur qui a pour avantage de proposer déjà plusieurs moyens de publication.
-* [[Psyc|http://about.psyc.eu/Social_network﻿]] PsyC est un protocole d'échanges de données décentralisé (attention site web étrange).
+* [[Psyc|http://about.psyc.eu/Social_network﻿]] : PsyC est un protocole d'échanges de données décentralisé (attention site web étrange).
 
 ##  Projets propriétaires d'applications décentralisées
 
@@ -40,5 +40,5 @@
 * [[Interview de Benjamin Bayart|http://www.ecrans.fr/Tout-le-monde-a-interet-a,5762.html]] sur le minitel 2.0 (on y apprend notamment comment internet se transforme en minitel).
 * [[Article|http://www.biologeek.com/avenir,web/internet-minitel-cloud-gratuite-et-liberte/]]  proposant d'utiliser les box des fournisseurs d'accès comme serveur.
 * [[Standblog|http://standblog.org/blog/category/Vie-en-ligne]] et sa catégorie vie privée qui regroupe plein d'articles sur le thème.
-* [[Réseau sociaux et course à l'attention|http://www.mediaculture.fr/2010/10/28/comment-la-course-a-l%E2%80%99attention-renforce-la-societe-de-l%E2%80%99ego/]], article qui met le doigt sur une des contradictions des réseaux sociaux : nous pousser agir de manière individualiste pour attirer l'attention des autres.
+* [[Réseau sociaux et course à l'attention|http://www.mediaculture.fr/2010/10/28/comment-la-course-a-l%E2%80%99attention-renforce-la-societe-de-l%E2%80%99ego/]], article qui met le doigt sur une des contradictions des réseaux sociaux : nous pousser à agir de manière individualiste pour attirer l'attention des autres.
 
