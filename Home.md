@@ -24,6 +24,16 @@ Prononciation : néouèb ou néouébi au choix !
 
 [[Roadmap]]
 
+### Applications
+
+[[Microblog]]
+
+[[Photos]]
+
+[[Notes]]
+
+[[Todo]]
+
 ## Technique
 
 [[Choix matériéls|Choix-materiels]]
