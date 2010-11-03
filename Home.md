@@ -36,6 +36,8 @@ Prononciation : néouèb ou néouébi au choix !
 
 [[Mode de communication]]
 
+[[Sécurité]]
+
 [[Qualité]]
 
 ## Aide
