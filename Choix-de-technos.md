@@ -3,7 +3,7 @@ Voici les technos et logiciels que je propose :
 * **Debian** 6.0 pour OS : Elle fonctionne très bien pour Sheeva Plug et est réputé robuste et sécure.
 * **Lighttpd** : serveur web léger pour donner accès à Django.
 * **Django** : c’est un très bon framework pour développer des applications webs. L’ajout de modules au sein de l’application est très aisé à réaliser.
-* **Couchdb** : base de données non relationelle réplicable facilement, fonctionnant en mode déconnecté et gérant bien le versionnement. Ce qui à mon avis sera sans doute utile pour des cas d’utilisation plus évoluées.
+* **Couchdb** : base de données non relationelle réplicable facilement, fonctionnant en mode déconnecté et gérant bien le versionnement. Ce qui à mon avis sera sans doute utile pour des cas d’utilisation plus évolués.
 * **jQuery** : pour réaliser des interfaces sexys.
 
 Bibliothèques Javascropt :
@@ -13,7 +13,7 @@ Bibliothèques Javascropt :
 
 Bibliothèques Python :
 
-* **simplejson** : pour le parsing et la génération de données au format JSON (intégré à Django).
+* **simplejson** : pour le parsing et la génération de données au format JSON (intégrée à Django).
 * **couchdbkit** : interfaçage entre Couchdb et Python.
 
 
