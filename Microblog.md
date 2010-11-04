@@ -1,6 +1,6 @@
 C'est un simple logiciel de micro-blogging.
 
-Ses fonctionnalités sont :
+### Fonctionnalités indispensables :
 
 * Poster un message court
 * Afficher ses derniers posts
@@ -9,5 +9,6 @@ Ses fonctionnalités sont :
 * Afficher les posts qui suivent ceux actuellement affichés
 * Supprimer un post
 
-Fonctionnalité souhaitée :
+### Fonctionnalité souhaitées
+
 * Pouvoir attacher à son post n'importequel objet provenant d'une autre application : photo, galerie photo, note, liste de to-do...
