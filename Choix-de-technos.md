@@ -6,14 +6,14 @@ Voici les technos et logiciels que je propose :
 * **Couchdb** : base de données non relationelle réplicable facilement, fonctionnant en mode déconnecté et gérant bien le versionnement. Ce qui à mon avis sera sans doute utile pour des cas d’utilisation plus évoluées.
 * **jQuery** : pour réaliser des interfaces sexys.
 
-Bibliothèques JQuery :
+Bibliothèques Javascropt :
 
 * **jQuery-ui** : pour les widgets UI.
+* **date.js** : pour une gestion des dates aisée.
 
 Bibliothèques Python :
 
-* **simplejson** : pour le parsing et la génération de données au format JSON.
-* **django-piston** :  outils REST.
+* **simplejson** : pour le parsing et la génération de données au format JSON (intégré à Django).
 * **couchdbkit** : interfaçage entre Couchdb et Python.
 
 
