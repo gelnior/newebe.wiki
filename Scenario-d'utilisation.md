@@ -53,5 +53,5 @@ Fin du scénario.
 
 
 ### Conclusion
-Ce scénario, certes un peu banal, décrit bien le fait que l’utilisation de ce type d’outils doit rester simple. Notamment dans l’étape d’inscription/installation. Il est vrai qu’on ne pourra envisager faire plus simple que de créer un compte Facebook. Toutefois, les réseaux sociaux à serveur décentralisés devront promettre une prise en main aisée et une installation très facile sans quoi ils ne seront jamais adoptés (notamment par les utilisateurs peu à l’aise avec l’informatique).
+Ce scénario, certes un peu banal, décrit bien le fait que l’utilisation de ce type d’outils doit rester simple. Notamment dans l’étape d’inscription/installation. Il est vrai qu’on ne pourra envisager faire plus simple que de créer un compte Facebook. Toutefois, les réseaux sociaux à serveur décentralisés devront promettre une prise en main aisée et une installation très facile (notamment pour les utilisateurs peu à l’aise avec l’informatique).
 
