@@ -28,11 +28,7 @@ Prononciation : néouèb ou néouébi au choix !
 
 [[Microblog]]
 
-[[Photos]]
-
 [[Notes]]
-
-[[Todo]]
 
 ## Technique
 
