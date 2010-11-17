@@ -2,6 +2,7 @@
 
 * [[Diaspora|http://www.joindiaspora.com/]] : Le réseau social décentralisé qui semble le plus prometteur.
 * [[Movim|http://www.movim.eu/]] : Le réseau social décentralisé français. 
+* [[AppleSeed|http://opensource.appleseedproject.org/]] : Un autre réseau social avancé avec pas mal de spécifications.
 * [[Freedombox|http://wiki.debian.org/FreedomBox/]] : Ce projet vise à constituer un ensemble de logiciels pré-configurés à installer sur une box (basée sur une Debian). Ceci comprendrait notamment un serveur de mail.
 * [[WeeStit|http://weestit.info/]] : Un projet équivalent au précédent mais avec une application web pour gérer le tout. Une version alpha devrait sortir le 20 novembre.
 * [[Seeks|http://www.seeks-project.info/site/]] : Un moteur de recherche P2P. Les développements ont l’air assez avancé et la version en ligne fonctionne bien. 
