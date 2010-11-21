@@ -1,15 +1,15 @@
-*Doit-on utiliser un protocole de communication existant ?*
+**Doit-on utiliser un protocole de communication existant ?**
 
 TODO
 
-*Si oui, quel protocole de communication utiliser ?*
+**Si oui, quel protocole de communication utiliser ?**
 
 TODO
 
-*Comment intégrer les bib javascript tierce proprement dans le projet (actuellement elles sont commitées directement dans le projet) ?*
+**Comment intégrer les bib javascript tierce proprement dans le projet (actuellement elles sont commitées directement dans le projet) ?**
 
 TODO
 
-*Vaut-il mieux réaliser des "couchapps" ou avoir un intermédiaire comme Django ?*
+**Vaut-il mieux réaliser des "couchapps" ou avoir un intermédiaire comme Django ?**
 
-Bien que les couchapps semblent être très intéressantes et pouvoir faciliter le déploiement de nouvelles applications, je penche pour une solution django + couchdb. Cela me semble plus sain de séparer clairement, le client, la serveur web et la base de données, quite à avoir des redondances.
+Gelnior : Bien que les couchapps semblent être très intéressantes et pouvoir faciliter le déploiement de nouvelles applications, je penche pour une solution django + couchdb. Cela me semble plus sain de séparer clairement, le client, la serveur web et la base de données, quite à avoir des redondances.
