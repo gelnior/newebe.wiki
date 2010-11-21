@@ -9,6 +9,6 @@ Voici les règles classiques imposée sur Newebe :
 
 ### Frameworks
 
-Framework de test Javascript : **Fireunit**
+Framework de test Javascript : A déterminer
 
 Framework de test Python : **Django**
