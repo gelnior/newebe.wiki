@@ -10,6 +10,7 @@ Bibliothèques Javascropt :
 
 * **jQuery-ui** : pour les widgets UI.
 * **date.js** : pour une gestion des dates aisée.
+* **JavascriptMVC** : pour organiser le code côté interface.
 
 Bibliothèques Python :
 
