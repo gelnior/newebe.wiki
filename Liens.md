@@ -3,6 +3,7 @@
 * [[Diaspora|http://www.joindiaspora.com/]] : Le réseau social décentralisé qui semble le plus prometteur.
 * [[Movim|http://www.movim.eu/]] : Le réseau social décentralisé français. 
 * [[AppleSeed|http://opensource.appleseedproject.org/]] : Un autre réseau social avancé avec pas mal de spécifications.
+* [[Friendika|http://portal.friendika.com/]] : idem avec de bonnes spécifications sur le protocole d'échanges.
 * [[Freedombox|http://wiki.debian.org/FreedomBox/]] : Ce projet vise à constituer un ensemble de logiciels pré-configurés à installer sur une box (basée sur une Debian). Ceci comprendrait notamment un serveur de mail.
 * [[WeeStit|http://weestit.info/]] : Un projet équivalent au précédent mais avec une application web pour gérer le tout. Une version alpha devrait sortir le 20 novembre.
 * [[Seeks|http://www.seeks-project.info/site/]] : Un moteur de recherche P2P. Les développements ont l’air assez avancé et la version en ligne fonctionne bien. 
@@ -15,6 +16,7 @@
 * [[Onesocialweb|http://onesocialweb.org/]] : Pour transformer un serveur Jabber en serveur de réseau social.
 * [[SocialRiver|http://socialriver.org/﻿]] : Le réseau social décentralisé basé sur le moteur de wordpress (moteur qui a pour avantage de proposer déjà plusieurs moyens de publication.
 * [[Psyc|http://about.psyc.eu/Social_network﻿]] : PsyC est un protocole d'échanges de données décentralisé (attention site web étrange).
+* [[OwnCloud|http://owncloud.org/]] : Système de stockage décentralisé avec une fonctionnement à la [[dropbox|https://www.dropbox.com/]].
 
 ##  Projets propriétaires d'applications décentralisées
 
@@ -42,4 +44,4 @@
 * [[Article|http://www.biologeek.com/avenir,web/internet-minitel-cloud-gratuite-et-liberte/]]  proposant d'utiliser les box des fournisseurs d'accès comme serveur.
 * [[Standblog|http://standblog.org/blog/category/Vie-en-ligne]] et sa catégorie vie privée qui regroupe plein d'articles sur le thème.
 * [[Réseau sociaux et course à l'attention|http://www.mediaculture.fr/2010/10/28/comment-la-course-a-l%E2%80%99attention-renforce-la-societe-de-l%E2%80%99ego/]], article qui met le doigt sur une des contradictions des réseaux sociaux : nous pousser à agir de manière individualiste pour attirer l'attention des autres.
-
+* [[Page Wikipédia|http://en.wikipedia.org/wiki/Distributed_social_network]]
