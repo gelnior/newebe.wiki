@@ -16,7 +16,7 @@
 * [[Onesocialweb|http://onesocialweb.org/]] : Pour transformer un serveur Jabber en serveur de réseau social.
 * [[SocialRiver|http://socialriver.org/﻿]] : Le réseau social décentralisé basé sur le moteur de wordpress (moteur qui a pour avantage de proposer déjà plusieurs moyens de publication.
 * [[Psyc|http://about.psyc.eu/Social_network﻿]] : PsyC est un protocole d'échanges de données décentralisé (attention site web étrange).
-* [[OwnCloud|http://owncloud.org/]] : Système de stockage décentralisé avec une fonctionnement à la [[dropbox|https://www.dropbox.com/]].
+* [[OwnCloud|http://owncloud.org/]] : Système de stockage décentralisé avec un fonctionnement à la [[dropbox|https://www.dropbox.com/]].
 
 ##  Projets propriétaires d'applications décentralisées
 
