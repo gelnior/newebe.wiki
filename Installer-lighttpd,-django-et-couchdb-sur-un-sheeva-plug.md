@@ -1,4 +1,4 @@
-Ceci est un petit tutorial permettant d’installer un Django (Framework web) accessible via un serveur Lighttpd (serveur web léger) et utilisant une base de données SQLite ainsi qu’une base Couchdb sur une Debian 6.0 (Squeeze). La bonne nouvelle est que tout est disponible dans les paquets d’origine, la mauvaise est que c’est très long.
+Ceci est un petit tutoriel permettant d’installer un Django (Framework web) accessible via un serveur Lighttpd (serveur web léger) et utilisant une base de données SQLite ainsi qu’une base Couchdb sur une Debian 6.0 (Squeeze). La bonne nouvelle est que tout est disponible dans les paquets d’origine, la mauvaise est que c’est très long.
 
 Ce tutorial permettra ainsi de montrer qu’il est donc possible de déployer un serveur web avancé sur Sheeva Plug.
 
@@ -13,7 +13,7 @@ S’en suit une série d’instructions. Ce qui nous intéresse est la partie su
     eth0      Link encap:Ethernet  HWaddr 00:24:8c:43:63:1f
               inet adr:192.168.1.15  Bcast:192.168.1.255  Masque:255.255.255.0
 
-Les quatres chiffres derrière inet adr représentent l’adresse IP recherchée. La série de chiffres derrière HWaddr correspond à la mac adress du Sheeva plug.  Via votre espace Freebox, vous pouvez forcer l’allocation d’adresse IP en associant la mac adress du Sheeva plug à une IP que vous choisissez.
+Les quatre chiffres derrière inet adr représentent l’adresse IP recherchée. La série de chiffres derrière HWaddr correspond à la mac adress du Sheeva plug.  Via votre espace Freebox, vous pouvez forcer l’allocation d’adresse IP en associant la mac adress du Sheeva plug à une IP que vous choisissez.
 
 Pour pouvoir accéder à la ligne de commande du Sheeva Plug une simple connexion ssh suffira :
 
@@ -41,7 +41,7 @@ Puis on installe Python et Vim :
     apt-get install python
     apt-get install vim
 
-Le Sheeva Plug n’est pas une foudre de guerre, on ne prend donc pas peur que cela rame un peu. Plusieurs warnings apparaissent sur la locale utilisée (comprenez traduction des messages). La commande suivante permet de régler ce problème. Celle-ci permet de sélectionner une locale à générer. apt-get m’indiquait que c’est la local fr_FR qui manquait. Je l’ai donc sélectionnée et me suis ainsi débarrassé des messages intempestifs.
+Le Sheeva Plug n’est pas un foudre de guerre, on ne prend donc pas peur que cela rame un peu. Plusieurs warnings apparaissent sur la locale utilisée (comprenez traduction des messages). La commande suivante permet de régler ce problème. Celle-ci permet de sélectionner une locale à générer. apt-get m’indiquait que c’est la local fr_FR qui manquait. Je l’ai donc sélectionnée et me suis ainsi débarrassé des messages intempestifs.
 
     dpkg-reconfigure locales
 
@@ -51,7 +51,7 @@ La commande suivante vous installera un beau serveur lighttpd configuré pour ê
 
     apt-get install lighttpd
 
-Vous pouvez vérifier que tout a bien fonctionné en vous connectant sur votre adresse IP via votre navigateur, en d’autres termes si votre adresse est 192.168.1.15  mettez http://192.168.1.15/ dans votre barre d’adresses. Si tout va bien vous devriez voir un message vous indiquant que cela marche ou alors une arborescence de fichiers devrait apparaitre.
+Vous pouvez vérifier que tout a bien fonctionné en vous connectant sur votre adresse IP via votre navigateur, en d’autres termes si votre adresse est 192.168.1.15  mettez http://192.168.1.15/ dans votre barre d’adresses. Si tout va bien vous devriez voir un message vous indiquant que cela marche ou alors une arborescence de fichiers devrait apparaître.
 
 ### Django
 
@@ -205,7 +205,7 @@ Enfin on démarre le serveur avec un appel au script :
 
     sh start_newebe.sh
 
-On vérifie que le contenu du template apparait bien maintenant à l’adresse :
+On vérifie que le contenu du template apparaît bien maintenant à l’adresse :
 
     http://192.168.1.15/
 
