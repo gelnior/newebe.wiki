@@ -1,4 +1,4 @@
-# Choix-matériéls
+# Choix matériéls
 
 Pour ce qui est du matériel, c'est simple : seul un serveur est nécessaire. En simplifiant, il vous faut un ordinateur connecté au net en permanence.
 
