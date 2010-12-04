@@ -32,7 +32,7 @@ Prononciation : néouèb ou néouébi au choix !
 
 ## Technique
 
-[[Choix matériéls|Choix-materiels]]
+[[Choix matériels]]
 
 [[Choix de technos]]
 
