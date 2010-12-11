@@ -9,9 +9,9 @@ Voici quelques idées pour débuter :
 Données transmises dans une requête :
 
 * Author Key 
-* Creation Date
 * Request Date
 * Author : C'est l'auteur du contenu transmis
+* Creation Date
 * Type : C'est le type du document.
 * Data : Les données à transmettre.
 * Data preview : Une version affichable en petit du document.
