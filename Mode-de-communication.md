@@ -5,3 +5,17 @@ Voici quelques idées pour débuter :
 * S'il ne répond toujours pas l'envoi de l'information à ce newebe.
 * Un newebe qui démarre demande à tout ses contacts les informations publiées depuis sa dernière requête (synchronisation).
 * Un newebe peut refaire une synchronisation avec n'importequel newebe depuis une date donnée. 
+
+Données transmises dans une requête :
+
+* Author Key 
+* Creation Date
+* Request Date
+* Author : C'est l'auteur du contenu transmis
+* Type : C'est le type du document.
+* Data : Les données à transmettre.
+* Data preview : Une version affichable en petit du document.
+* Attachments : Permet d'attacher un document à la requête
+* Verb : Introduit une notion d'action de l'auteur sur le contenu transmis.
+
+Les requêtes sont envoyées au format JSON.
