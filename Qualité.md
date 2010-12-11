@@ -4,8 +4,9 @@ Voici les règles classiques imposée sur Newebe :
 
 * Toute classe doit être commentée.
 * Toute ressource REST doit être commentée.
+* Toute ressource REST doit être testée.
 * Toute méthode doit être commentée.
-* Toute méthode doit être testée.
+* Toute méthode importante doit être testée.
 
 ### Frameworks
 
