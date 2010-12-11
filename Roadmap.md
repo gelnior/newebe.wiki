@@ -16,3 +16,14 @@ Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalis
 * Traduire le wiki en anglais ;
 * Bilan ;
 * Etablissement d'une nouvelle roadmap.
+
+
+## Roadmap promotion
+
+## Roadmap news
+
+## Roadmap notes
+
+## Roadmap sécurité
+
+## Roadmap communication
