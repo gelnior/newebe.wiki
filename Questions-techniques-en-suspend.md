@@ -12,4 +12,4 @@ TODO
 
 **Vaut-il mieux réaliser des "couchapps" ou avoir un intermédiaire comme Django ?**
 
-Gelnior : Bien que les couchapps semblent être très intéressantes et pouvoir faciliter le déploiement de nouvelles applications, je penche pour une solution django + couchdb. Cela me semble plus sain de séparer clairement, le client, la serveur web et la base de données, quite à avoir des redondances.
+Gelnior : Bien que les couchapps semblent être très intéressantes et pouvoir faciliter le déploiement de nouvelles applications, je penche pour une solution django + couchdb. Cela me semble plus sain de séparer clairement le client, la serveur web et la base de données, quite à avoir des redondances.
