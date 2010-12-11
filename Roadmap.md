@@ -1,7 +1,7 @@
 Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalisation rapide de tout ce qui est cité ci-dessous. Si vous considérez que les avancées sont trop lentes, je vous invite à faire un fork du projet pour l'accélérer.
 
 * Développement d'une application d'affichage de messages courts mono-utilisateur et ne communiquant pas avec d'autres noeuds (pour se familiariser avec les technologies utilisées) ; WIP
-* Réalisation d'une gestion d'utilisateurs dirty ; WIP
+* Réalisation d'une gestion d'utilisateurs dirty (sans authentification) ; WIP
 * Réalisation de la gestion des contacts ;
 * Rendre les échanges possibles entre deux newebes : affichage des messages courts d'un contact ;
 * Intégrer la gestion des listes de contact ;
@@ -11,7 +11,7 @@ Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalis
 * Création de 4 dépots Git distincts : newebe-platform, newebe-api, newebe-messages, newebe-notes ;
 * Développement du script d'installation ;
 * Tests en condition réels (plusieurs ordinateurs distants) ;
-* Réalisation d'une gestion d'utilisateurs propre ;
+* Réalisation d'une gestion d'utilisateurs propre (avec authentification) ;
 * Etude de la possibilité de travailler  lors des pertes de connexion (et implémentation si cela est réalisable) ;
 * Traduire le wiki en anglais ;
 * Bilan ;
