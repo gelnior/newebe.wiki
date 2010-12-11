@@ -27,3 +27,5 @@ Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalis
 ## Roadmap sécurité
 
 ## Roadmap communication
+
+## Roadmap gestion d'applications
