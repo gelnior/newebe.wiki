@@ -34,7 +34,7 @@ Exemple :
           "creationDate": "2010-12-12 10:10:12",
           "type": "micropost",
           "dataPreview": "Super journée !",
-          "text":"Super journée !",
+          "text": "Super journée !",
           "attachments": [],
           "verb": "write",
         },
