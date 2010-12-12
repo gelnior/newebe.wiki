@@ -1,6 +1,6 @@
 C'est un simple logiciel de micro-blogging.
 
-### Fonctionnalités indispensables :
+### Fonctionnalités indispensables
 
 * Poster un message court
 * Afficher ses derniers posts
