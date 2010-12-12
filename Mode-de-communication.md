@@ -28,25 +28,25 @@ Exemple :
     {
      "authorKey": "23I32NK4N324K2341",
      "requestDate": "2010-12-12 10:15:12",
-     documents : [
+     "documents" : [
         {
-        "author": "gelnior",
-        "creationDate": "2010-12-12 10:10:12",
-        "type": "micropost",
-        "dataPreview": "Super journée !",
-        "text":"Super journée !",
-        "attachments": [],
-        "verb": "write",
-         },
+          "author": "gelnior",
+          "creationDate": "2010-12-12 10:10:12",
+          "type": "micropost",
+          "dataPreview": "Super journée !",
+          "text":"Super journée !",
+          "attachments": [],
+          "verb": "write",
+        },
         {
-        "author": "gelnior",
-        "creationDate": "2010-12-12 09:10:12",
-        "type": "news",
-        "dataPreview": "Tutorial SheevaPlug",
-        "title": "Tutorial SheevaPlug ; Bla bla...",
-        "text": "Bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla",
-        "attachments": [],
-        "verb": "write",
-         },
+          "author": "gelnior",
+          "creationDate": "2010-12-12 09:10:12",
+          "type": "news",
+          "dataPreview": "Tutorial SheevaPlug",
+          "title": "Tutorial SheevaPlug ; Bla bla...",
+          "text": "Bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla",
+          "attachments": [],
+          "verb": "write",
+        },
       ]
     }
