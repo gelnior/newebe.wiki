@@ -1,4 +1,4 @@
-Voici quelques idées pour débuter :
+### Fonctionnement
 
 * Lorsqu'un newebe effectue une opération il la transmet à tout ses contacts autorisés : newebe génère une requête par contact.
 * Si le newebe voisin ne répond pas : réessai 3 fois (nombre paramétrable).
@@ -7,7 +7,7 @@ Voici quelques idées pour débuter :
 * Un newebe vérifie sa synchronisation avec les autres newebe périodiquement (toutes les 24h par exemple).
 * Un newebe peut refaire une synchronisation avec n'importequel newebe depuis une date donnée. 
 
-### Données transmises dans une requête
+### Requête transmise
 
 * Author Key : Clé publique identitiant l'auteur du document.
 * Request Date : Date indiquant le moment où la requête est transmise.
