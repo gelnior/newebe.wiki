@@ -7,7 +7,7 @@ Voici quelques idées pour débuter :
 * Un newebe vérifie sa synchronisation avec les autres newebe périodiquement (toutes les 24h par exemple).
 * Un newebe peut refaire une synchronisation avec n'importequel newebe depuis une date donnée. 
 
-Données transmises dans une requête :
+### Données transmises dans une requête
 
 * Author Key : Clé publique identitiant l'auteur du document.
 * Request Date : Date indiquant le moment où la requête est transmise.
@@ -23,7 +23,7 @@ Un document suit le format suivant :
 
 Les requêtes sont envoyées au format JSON.
 
-Exemple :
+**Exemple**
 
     {
      "authorKey": "23I32NK4N324K2341",
