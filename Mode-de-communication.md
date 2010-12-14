@@ -14,6 +14,7 @@
 * Documents : La liste des documents transmis.
 
 Un document suit le format suivant : 
+
 * Author : C'est l'auteur du contenu transmis
 * Creation Date : date de création du document
 * Type : C'est le type du document.
