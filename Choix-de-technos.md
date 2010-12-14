@@ -6,7 +6,7 @@ Voici les technos et logiciels que je propose :
 * **Couchdb** : base de données non relationelle réplicable facilement, fonctionnant en mode déconnecté et gérant bien le versionnement. Ce qui à mon avis sera sans doute utile pour des cas d’utilisation plus évolués.
 * **jQuery** : pour réaliser des interfaces sexys.
 
-Bibliothèques Javascropt :
+Bibliothèques Javascript :
 
 * **jQuery-ui** : pour les widgets UI.
 * **date.js** : pour une gestion des dates aisée.
