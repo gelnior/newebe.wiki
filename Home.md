@@ -20,6 +20,8 @@ Prononciation : néouèb ou néouébi au choix !
 
 [[Scénario d'utilisation|Scenario d'utilisation]]
 
+[[Gestion des contacts]]
+
 [[Questions en suspend]]
 
 [[Roadmap]]
