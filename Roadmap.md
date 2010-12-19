@@ -17,21 +17,3 @@ Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalis
 * Bilan ;
 * Etablissement d'une nouvelle roadmap.
 
-
-## Roadmap promotion
-TODO 
-
-## Roadmap news
-TODO 
-
-## Roadmap notes
-TODO 
-
-## Roadmap sécurité
-TODO 
-
-## Roadmap communication
-TODO 
-
-## Roadmap gestion d'applications
-TODO 
