@@ -6,7 +6,7 @@ Voici les technos et logiciels que je propose :
 * **Lighttpd** : serveur web léger pour donner accès à Django.
 * **Django** : c’est un très bon framework pour développer des applications webs. L’ajout de modules au sein de l’application est très aisé à réaliser.
 * **Couchdb** : base de données non relationelle réplicable facilement, fonctionnant en mode déconnecté et gérant bien le versionnement. Ce qui à mon avis sera sans doute utile pour des cas d’utilisation plus évolués.
-* **Coffe Script** : Pour coder en javascript plus facilement
+* **Coffee Script** : Pour coder en javascript plus facilement
 
 **Bibliothèques Javascript**
 
