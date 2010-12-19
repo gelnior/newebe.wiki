@@ -1,10 +1,10 @@
 **Doit-on utiliser un protocole de communication existant ?**
 
-TODO
+Gelnior : Je n'ai rien trouvé de convainquant pour le moment... Je crois que je vais réinventer la roue....
 
 **Si oui, quel protocole de communication utiliser ?**
 
-TODO
+cf. dessus
 
 **Comment intégrer les bib javascript tierce proprement dans le projet (actuellement elles sont commitées directement dans le projet) ?**
 
