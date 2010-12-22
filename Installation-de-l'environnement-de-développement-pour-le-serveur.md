@@ -15,7 +15,7 @@ coucdbkit >= 0.4.8
 
 Vous pouvez auss installer *Couchbkit* via easy_install :
 
-    easy_install -U Couchdbkit
+   easy_install -U Couchdbkit
 
 2. Créer une base de données  *Couchdb* appellée **newebe** via *Futon* (http://localhost:5984/_utils).
 
