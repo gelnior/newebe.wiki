@@ -18,12 +18,13 @@ Vous pouvez auss installer *Couchbkit* via easy_install :
 
 3. Rappatrier le projet  Newebe depuis *Github* :
 
-     git clone http://github.com/gelnior/newebe.git 
+    git clone http://github.com/gelnior/newebe.git 
 
 4. Changer les constantes suivantes dans settings.py : 
 
     MEDIA_ROOT (chemin vers le répertoir des médias (fichiers statiques)).
-   TEMPLATE_DIRS (chemin vers le répertoir des templates).
+
+    TEMPLATE_DIRS (chemin vers le répertoir des templates).
 
 5. Se placer dans le répertoire Newebe et lancer pour que la base de données soit configurée automatiquement :
 
