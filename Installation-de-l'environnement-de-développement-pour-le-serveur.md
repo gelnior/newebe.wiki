@@ -11,17 +11,17 @@ coucdbkit >= 0.4.8
 
 1. Installer les packages suivants : 
 
-    python python-django python-couchdbkit couchdb git
+```python python-django python-couchdbkit couchdb git
 
 Vous pouvez auss installer *Couchbkit* via easy_install :
 
-   easy_install -U Couchdbkit
+```easy_install -U Couchdbkit
 
 2. Créer une base de données  *Couchdb* appellée **newebe** via *Futon* (http://localhost:5984/_utils).
 
 3. Rappatrier le projet  Newebe depuis *Github* :
 
-    git clone http://github.com/gelnior/newebe.git 
+```git clone http://github.com/gelnior/newebe.git 
 
 4. Changer les constantes suivantes dans settings.py : 
 
