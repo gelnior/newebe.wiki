@@ -6,17 +6,17 @@ django >= 1.2
 couchdb >= 0.11.0
 coucdbkit >= 0.4.8
 
-1. Installater les packages suivants : 
+1. Installer les packages suivants : 
 
     python python-django python-couchdbkit couchdb git
 
-You can install couchbkit via easy_install:
+Vous pouvez auss installer *Couchbkit* via easy_install:
 
     easy_install -U Couchdbkit
 
-2. Create a couchdb database called newebe via Futon (http://localhost:5984/_utils).
+2. Créer une base de données  *Couchdb* appellé *newebe* via Futon (http://localhost:5984/_utils).
 
-3. Retrieve Newebe project:
+3. Rappatrier le projet  Newebe depuis *Github* :
 
      git clone http://github.com/gelnior/newebe.git 
 
