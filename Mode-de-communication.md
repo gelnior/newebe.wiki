@@ -33,6 +33,7 @@ Les requêtes sont envoyées au format JSON.
         {
           "author": "gelnior",
           "creationDate": "2010-12-12 10:10:12",
+          "relativeURI": "/news/micro-post/1335"/
           "type": "micropost",
           "dataPreview": "Super journée !",
           "text": "Super journée !",
@@ -43,6 +44,7 @@ Les requêtes sont envoyées au format JSON.
           "author": "gelnior",
           "creationDate": "2010-12-12 09:10:12",
           "type": "news",
+          "relativeURI": "/news/news/244"/
           "title": "Tutorial SheevaPlug",
           "dataPreview": "Tutorial SheevaPlug ; Bla bla...",
           "text": "Bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla",
