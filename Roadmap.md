@@ -1,8 +1,8 @@
 Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalisation rapide de tout ce qui est cité ci-dessous. Si vous considérez que les avancées sont trop lentes, je vous invite à faire un fork du projet pour l'accélérer.
 
-* Développement d'une application d'affichage de messages courts mono-utilisateur et ne communiquant pas avec d'autres noeuds (pour se familiariser avec les technologies utilisées) ; WIP
-* Réalisation d'une gestion d'utilisateurs dirty (sans authentification) ; WIP
-* Réalisation de la gestion des contacts ;
+* Développement d'une application d'affichage de messages courts mono-utilisateur et ne communiquant pas avec d'autres noeuds (pour se familiariser avec les technologies utilisées) ; Done
+* Réalisation d'une gestion d'utilisateurs dirty (sans authentification) ; Done
+* Réalisation de la gestion des contacts ; WIP
 * Rendre les échanges possibles entre deux newebes : affichage des messages courts d'un contact ;
 * Intégrer la gestion des listes de contact ;
 * Mise en place du gestionnaire d'applications (installation, suppression et désactivation d'une application) ;
