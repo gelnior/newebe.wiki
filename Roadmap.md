@@ -4,10 +4,10 @@ Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalis
 * Réalisation d'une gestion d'utilisateurs dirty (sans authentification) ; Done
 * Réalisation de la gestion des contacts ; WIP
 * Rendre les échanges possibles entre deux newebes : affichage des messages courts d'un contact ;
-* Intégrer la gestion des listes de contact ;
-* Mise en place du gestionnaire d'applications (installation, suppression et désactivation d'une application) ;
 * Réalisation d'une application permettant d'enregistrer des notes ;
 * Permettre d'attacher des notes aux messages courts de manière générique (une note pourrait être remplacée par une photo) ;
+* Intégrer la gestion des listes de contact ;
+* Mise en place du gestionnaire d'applications (installation, suppression et désactivation d'une application) ;
 * Création de 4 dépots Git distincts : newebe-platform, newebe-api, newebe-messages, newebe-notes ;
 * Développement du script d'installation ;
 * Tests en condition réels (plusieurs ordinateurs distants) ;
