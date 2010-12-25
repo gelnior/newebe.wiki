@@ -24,7 +24,7 @@ L’utilisateur télécharge l’application newebe puis lance le script d’ins
 
 Le script d’installation termine par deux étapes :
 
-* Paramétrage des identifiants pour le compte d’administration. Ce compte permet de gérer l’ensemble des applications décentralisées installées sur le serveur. D’autre comptes pourront être créées pour n’autoriser que la consultation.
+* Paramétrage des identifiants pour le compte d’administration. Ce compte permet de gérer l’ensemble des applications décentralisées installées sur le serveur. 
 * Affichage de l’URL de connexion. Newebe étant une application web, il faudra utiliser une URL pour s’y connecter.
 
 A partir de ce moment, l’application ne sera accédée que via un navigateur web.
