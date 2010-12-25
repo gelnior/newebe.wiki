@@ -38,7 +38,7 @@ Newebe offre un portail d’accueil permettant de sélectionner l’application 
 L’utilisateur installe une application permettant d’échanger des messages courts (équivalent de Twitter).
 
 ### 3. Ajout de contacts
-L’utilisateur accède à sa page de contacts. Il enregistre les urls de ses contacts. Sa propre URL de contact est celle qui lui a été proposée au départ. Il indique à quelles applications ce contact aura accès.
+L’utilisateur accède à sa page de contacts. Il enregistre les urls de ses contacts. Sa propre URL de contact est celle qui lui a été proposée au départ. 
 
 ### 4. Partage
 L’utilisateur envoie son premier message partagé via un champ texte. Il apparait dans sa liste de messages échangés.
@@ -51,7 +51,4 @@ L’utilisateur consulte les mises à jours depuis son mobile ou d’un ordinate
 
 Fin du scénario.
 
-
-### Conclusion
-Ce scénario, certes un peu banal, décrit bien le fait que l’utilisation de ce type d’outils doit rester simple. Notamment dans l’étape d’inscription/installation. Il est vrai qu’on ne pourra envisager faire plus simple que de créer un compte Facebook. Toutefois, les réseaux sociaux à serveur décentralisés devront promettre une prise en main aisée et une installation très facile (notamment pour les utilisateurs peu à l’aise avec l’informatique).
 
