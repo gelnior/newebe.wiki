@@ -6,6 +6,7 @@ Ceci est un logiciel permettant de stocker des notes, des infos qu'on écrirait 
 * Modifier une note
 * Supprimer une note
 * Partager une note
+* Pouvoir stylisée la note avec un système de markup minimaliste (gras et italique).
 
 **Fonctionnalité souhaitées**
 
