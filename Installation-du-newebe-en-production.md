@@ -1,0 +1,57 @@
+### Environnement de développement pour Ubuntu 10.4
+
+**Dépendances**
+
+* Python >= 2.6
+* Django >= 1.2
+* Couchdb >= 0.11.0
+* Coucdbkit >= 0.4.8
+* Flup
+* Nginx
+
+**Installation**
+
+1) Installer les packages suivants : 
+
+    python python-django python-couchdbkit couchdb git
+
+Vous pouvez auss installer *Couchbkit* via easy_install :
+
+    easy_install -U Couchdbkit
+
+Instaler Flup :
+
+     easy_install -U flup
+
+2) Créer une base de données  *Couchdb* appellée **newebe** via *Futon* (http://localhost:5984/_utils).
+
+3) Rappatrier le projet  Newebe depuis *Github* :
+
+    git clone http://github.com/gelnior/newebe.git 
+
+5) Se placer dans le répertoire Newebe et lancer pour que la base de données soit configurée automatiquement :
+
+    python manage.py syncdb
+
+6) Toujours dans le même répertoire démarrer le serveur avec la commande suivante :
+
+    python manage.py runserver
+
+7) Installer Nginx : 
+    
+    apt-get install nginx
+
+8) Configurer Django pour qu'ils s'exécutent en mode Fast CGI :
+
+    cp deploy/newebe /etc/init.d/newebe
+    chmod 755 /etc/init.d/newebe
+
+9) Configurer Ngnix sur l'application newebe
+
+    cp deploy/ngnix-default /etc/nginx/sites-available/default/
+
+10) Démarrer le serveur :
+    /etc/init.d/newebe start
+    /etc/init.d/nginx start
+
+10) Avec un navigateur se connecter à l'URL http://localhost/ et vérifier que tout fonctionne bien.
