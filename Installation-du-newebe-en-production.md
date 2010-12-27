@@ -54,4 +54,4 @@ Instaler Flup :
     /etc/init.d/newebe start
     /etc/init.d/nginx start
 
-10) Avec un navigateur se connecter à l'URL http://localhost/ et vérifier que tout fonctionne bien.
+11) Avec un navigateur se connecter à l'URL http://localhost/ et vérifier que tout fonctionne bien.
