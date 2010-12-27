@@ -43,6 +43,8 @@ Instaler Flup :
 
 8) Configurer Django pour qu'ils s'exécutent en mode Fast CGI :
 
+Mettre à jour les variables PROJDIR et PIDFILE du fichier *deploy/newebe* afin qu'elles pointent sur l'emplacenement du Newebe installé.
+
     cp deploy/newebe /etc/init.d/newebe
     chmod 755 /etc/init.d/newebe
 
