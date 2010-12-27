@@ -50,8 +50,6 @@ Prononciation : néouèb ou néouébi au choix !
 
 ## Aide
 
-[[Installer Lighttpd, Django et Couchdb sur un Sheeva Plug]]
-
 [[Installation de l'environnement de développement pour le serveur]]
 
 [[Installation de l'environnement de développement pour le client]]
@@ -60,3 +58,7 @@ Prononciation : néouèb ou néouébi au choix !
 
 ## Autres
 [[Liens]]
+
+## Ancien
+
+[[Installer Lighttpd, Django et Couchdb sur un Sheeva Plug]]
