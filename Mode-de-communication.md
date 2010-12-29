@@ -27,11 +27,11 @@ Les requêtes sont envoyées au format JSON.
 **Exemple**
 
     {
-     "authorKey": "23I32NK4N324K2341",
      "requestDate": "2010-12-12 10:15:12",
      "documents" : [
         {
-          "author": "gelnior",
+          "author": "gelnior",         
+          "authorKey": "23I32NK4N324K2341",
           "creationDate": "2010-12-12 10:10:12",
           "relativeURI": "/news/micro-post/1335"/
           "type": "micropost",
@@ -42,6 +42,7 @@ Les requêtes sont envoyées au format JSON.
         },
         {
           "author": "gelnior",
+          "authorKey": "23I32NK4N324K2341",
           "creationDate": "2010-12-12 09:10:12",
           "type": "news",
           "relativeURI": "/news/news/244"/
@@ -56,7 +57,7 @@ Les requêtes sont envoyées au format JSON.
 
 ### Déclenchement
 
-Couchdb permet de surveiller tous les changements opérés dans la base de données. Lorsqu'une nouveauté survient, si le type de donnée incriminée nécessite une synchronisation, Newebe génère un document Couch décrivant l'activité réalisé (ex: { date: "25/12/2010" author: Gelnior verb: posted type: micropost id: 3434324 })  un thread par objet modifié et par contact. Ce thread effectue les opérations suivantes :
+Couchdb permet de surveiller tous les changements opérés dans la base de données. Lorsqu'une nouveauté survient, si le type de donnée incriminée nécessite une synchronisation, Newebe génère un document Couch décrivant l'activité réalisé (ex: { date: "25/12/2010" author: Gelnior verb: posted type: micropost id: 3434324 }). Un thread est généré par objet modifié et par contact. Chaque thread effectue les opérations suivantes :
 
 * Essaye 3 fois d'envoyer une requête au contact impliqué.
 * Si l'action a échoué, il crée un document lié à la requête indiquant que l'envoi à ce contact n'a pas fonctionné.
@@ -64,4 +65,4 @@ Couchdb permet de surveiller tous les changements opérés dans la base de donn�
 
 ### Synchronisation
 
-Lorsqu'une synchronisation s'opère, des envois par paquets de 20 documents sont réalisés. Les documents décrivant les requêtes sont mises à jour.
+Lorsqu'une synchronisation s'opère, des envois par paquets de 20 documents sont réalisés. Les documents décrivant les requêtes sont mis à jour.
