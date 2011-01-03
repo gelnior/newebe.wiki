@@ -1,11 +1,13 @@
 ### Fonctionnement
 
-* Lorsqu'un newebe effectue une opération il la transmet à tout ses contacts autorisés : newebe génère une requête par contact.
-* Si le newebe voisin ne répond pas : réessai 3 fois (nombre paramétrable).
-* S'il ne répond toujours pas l'envoi de l'information à ce newebe est annulé.
-* Un newebe qui démarre demande à tout ses contacts les informations publiées depuis sa dernière requête (synchronisation).
-* Un newebe vérifie sa synchronisation avec les autres newebe périodiquement (toutes les 24h par exemple).
-* Un newebe peut refaire une synchronisation avec n'importequel newebe depuis une date donnée. 
+* Lorsqu'un newebe effectue une opération il la transmet à tout ses contacts autorisés : newebe génère une requête par contact. Done
+* Si le newebe voisin ne répond pas : réessai 3 fois (nombre paramétrable). TODO
+* S'il ne répond toujours pas l'envoi de l'information à ce newebe est annulé. Done
+* Un document décrivant l'erreur et le document incriminé est généré dans le cas d'une erreur. TODO
+* Un newebe qui démarre demande à tout ses contacts les informations publiées depuis sa dernière requête (synchronisation). TODO
+* Un newebe vérifie sa synchronisation avec les autres newebe périodiquement (toutes les 24h par exemple). TODO
+* Un newebe peut refaire une synchronisation avec n'importequel newebe depuis une date donnée.  TODO
+
 
 ### Requête transmise
 
@@ -57,7 +59,11 @@ Les requêtes sont envoyées au format JSON.
 
 ### Déclenchement
 
-Couchdb permet de surveiller tous les changements opérés dans la base de données. Lorsqu'une nouveauté survient, si le type de donnée incriminée nécessite une synchronisation, Newebe génère un document Couch décrivant l'activité réalisé (ex: { date: "25/12/2010" author: Gelnior verb: posted type: micropost id: 3434324 }). Un thread est généré par objet modifié et par contact. Chaque thread effectue les opérations suivantes :
+L'envoi se fait au cas par cas à la création/modification/suppression de documents. 
+Dans l'idéal mais pas implémenté :
+*Couchdb permet de surveiller tous les changements opérés dans la base de données. Lorsqu'une nouveauté survient, si le type de donnée incriminée nécessite une synchronisation, Newebe génère un document Couch décrivant l'activité réalisé (ex: { date: "25/12/2010" author: Gelnior verb: posted type: micropost id: 3434324 }) et le transmets à l'URI correspondante.
+*
+ Un thread est généré par objet modifié et par contact. Chaque thread effectue les opérations suivantes :
 
 * Essaye 3 fois d'envoyer une requête au contact impliqué.
 * Si l'action a échoué, il crée un document lié à la requête indiquant que l'envoi à ce contact n'a pas fonctionné.
