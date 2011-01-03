@@ -8,7 +8,7 @@ cf. dessus
 
 **Comment intégrer les bib javascript tierce proprement dans le projet (actuellement elles sont commitées directement dans le projet) ?**
 
-TODO
+Gelnior : Etant donnée le peu de bib externes utilisées pour le moment ceci n'est plus considéré comme un problème.
 
 **Vaut-il mieux réaliser des "couchapps" ou avoir un intermédiaire comme Django ?**
 
