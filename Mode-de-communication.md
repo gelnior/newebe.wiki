@@ -60,9 +60,10 @@ Les requêtes sont envoyées au format JSON.
 ### Déclenchement
 
 L'envoi se fait au cas par cas à la création/modification/suppression de documents. 
+
 Dans l'idéal mais pas implémenté :
-*Couchdb permet de surveiller tous les changements opérés dans la base de données. Lorsqu'une nouveauté survient, si le type de donnée incriminée nécessite une synchronisation, Newebe génère un document Couch décrivant l'activité réalisé (ex: { date: "25/12/2010" author: Gelnior verb: posted type: micropost id: 3434324 }) et le transmets à l'URI correspondante.
-*
+
+*Couchdb permet de surveiller tous les changements opérés dans la base de données. Lorsqu'une nouveauté survient, si le type de donnée incriminée nécessite une synchronisation, Newebe génère un document Couch décrivant l'activité réalisé (ex: { date: "25/12/2010" author: Gelnior verb: posted type: micropost id: 3434324 }) et le transmets à l'URI correspondante.*
  Un thread est généré par objet modifié et par contact. Chaque thread effectue les opérations suivantes :
 
 * Essaye 3 fois d'envoyer une requête au contact impliqué.
