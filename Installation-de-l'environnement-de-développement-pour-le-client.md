@@ -1,3 +1,5 @@
+Coffee Script est le langage utilisé par la partie client pour fonctionner. Pour que les changements opérés s'appliquent il faut passer par une phase de compilation. La compilation est assurée par le logiciel Cake. Celui est compris dans le pack Coffee Script.
+
 ### Installation Coffee Script
 
 Tout d'abord installer git :
@@ -19,3 +21,15 @@ Ensuite installer le gestionnaire de packet node, npm :
 Pour enfin installer coffe-script :
 
     npm install coffe-script
+
+
+### Utilisation
+
+Une fois Coffee-script installé, vous pouvez modifier les sources. Pour que vous modifications s'appliquent, il suffit de lancer le script de build (le Cakefile) par la commande suivante depuis le répertoir du module concerné :
+
+    cake build 
+
+### Ressources
+
+[Doc Coffee Script|http://jashkenas.github.com/coffee-script/]
+[Aide Cake|https://github.com/jashkenas/coffee-script/wiki/%5BHowTo%5D-Compiling-and-Setting-Up-Build-Tools]
