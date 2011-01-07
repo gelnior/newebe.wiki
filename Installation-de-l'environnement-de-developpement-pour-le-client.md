@@ -1,3 +1,4 @@
+# Installation de l'environnement de développement pour le client
 
 Coffee Script est le langage utilisé par la partie client pour fonctionner. Pour que les changements opérés s'appliquent il faut passer par une phase de compilation. La compilation est assurée par le logiciel Cake. Celui est compris dans le pack Coffee Script.
 
