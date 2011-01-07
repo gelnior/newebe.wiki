@@ -1,3 +1,5 @@
+NB: Ce document représente la cible à réaliser, en effet, toutes ces fonctionnalités ne sont pas implémentées.
+
 ### Fonctionnement
 
 * Lorsqu'un newebe effectue une opération il la transmet à tout ses contacts autorisés : newebe génère une requête par contact. Done
