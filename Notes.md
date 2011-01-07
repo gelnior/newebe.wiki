@@ -11,3 +11,5 @@ Ceci est un logiciel permettant de stocker des notes, des infos qu'on écrirait 
 **Fonctionnalité souhaitées**
 
 * Pouvoir enregistrer une note facilement depuis son téléphone portable.
+* Pouvoir rendre une note publique ou non.
+* Pouvoir afficher les notes publiques d'un contact.
