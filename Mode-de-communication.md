@@ -1,4 +1,4 @@
-NB: Ce document représente la cible à réaliser, en effet, toutes ces fonctionnalités ne sont pas implémentées.
+*NB: Ce document représente la cible à réaliser. En effet, toutes ces fonctionnalités ne sont pas implémentées.*
 
 ### Fonctionnement
 
