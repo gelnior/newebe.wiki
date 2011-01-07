@@ -31,5 +31,6 @@ Une fois Coffee-script installé, vous pouvez modifier les sources. Pour que vou
 
 ### Ressources
 
-[Doc Coffee Script|http://jashkenas.github.com/coffee-script/]
-[Aide Cake|https://github.com/jashkenas/coffee-script/wiki/%5BHowTo%5D-Compiling-and-Setting-Up-Build-Tools]
+[[Doc Coffee Script|http://jashkenas.github.com/coffee-script/]]
+
+[[Aide Cake|https://github.com/jashkenas/coffee-script/wiki/%5BHowTo%5D-Compiling-and-Setting-Up-Build-Tools]]
