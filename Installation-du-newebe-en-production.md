@@ -51,8 +51,7 @@ Mettre à jour les variables *PROJDIR* et *PIDFILE* du fichier *deploy/newebe* a
     chmod 755 /etc/init.d/newebe
 
 9) Mettre à jour le chemin situé après *location /static* dans le fichier *deploy/nginx-default* afin qu'il pointe sur l'emplacement du Newebe installé.
-Le chemin par défaut */home/newebe/newebe*. Si votre Newebe est situé sur /home/gelnior/apps/newebe/, c'est ce chemin qui doit apparaitre.
-Exemple :
+Le chemin positionné par défaut est */home/newebe/newebe*. Par exemple si votre Newebe est situé sur /home/gelnior/apps/newebe/, c'est ce chemin qui doit apparaitre :
 
     location /static {
         root  /home/gelnior/apps/newebe;
