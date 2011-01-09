@@ -53,7 +53,7 @@ Le chemin par défaut */home/newebe/newebe*. Si votre Newebe est situé sur /hom
 Exemple :
 
     location /static {
-        root  /home/gelnior/apps/newebe/;
+        root  /home/gelnior/apps/newebe;
         autoindex on;
     }
 
