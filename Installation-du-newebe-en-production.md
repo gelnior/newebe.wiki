@@ -48,11 +48,12 @@ Mettre à jour les variables *PROJDIR* et *PIDFILE* du fichier *deploy/newebe* a
     cp deploy/newebe /etc/init.d/newebe
     chmod 755 /etc/init.d/newebe
 
-9) Configurer Ngnix sur l'application newebe
+9) Mettre à jour le chemin situé après *location /static* dans le fichier *deploy/nginx-default* afin qu'il pointe sur l'emplacement du Newebe installé.
 
-    cp deploy/ngnix-default /etc/nginx/sites-available/default/
+Configurer Ngnix sur l'application newebe
 
-Mettre à jour le chemin situé après *location /static*  *deploy/nginx-default* afin qu'il pointe sur l'emplacement du Newebe installé.
+    cp deploy/ngnix-default /etc/nginx/sites-enabled/
+
 
 10) Démarrer le serveur :
     /etc/init.d/newebe start
