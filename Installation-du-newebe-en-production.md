@@ -61,7 +61,7 @@ Exemple :
 
 Configurer Ngnix sur l'application newebe
 
-    cp deploy/ngnix-default /etc/nginx/sites-enabled/
+    cp deploy/nginx-default /etc/nginx/sites-enabled/
 
 
 10) Démarrer le serveur :
