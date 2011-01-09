@@ -19,7 +19,7 @@ Vous pouvez auss installer *Couchbkit* via easy_install :
 
     easy_install -U Couchdbkit
 
-Instaler Flup :
+Installer Flup si nécessaire (un message explicite apparait) :
 
      easy_install -U flup
 
