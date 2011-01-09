@@ -59,9 +59,9 @@ Exemple :
         autoindex on;
     }
 
-Configurer Ngnix sur l'application newebe
+Configurer Ngnix sur l'application newebe en écrasant le fichier de configuration utilisé par défaut.
 
-    cp deploy/nginx-default /etc/nginx/sites-enabled/
+    cp deploy/nginx-default /etc/nginx/sites-enabled/default
 
 
 10) Démarrer le serveur :
