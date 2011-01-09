@@ -1,5 +1,7 @@
 ### Environnement de développement pour Ubuntu 10.4
 
+NB : Cette installation suppose que vous n'avez pas déjà un serveur web utilisant le port 80.
+
 **Dépendances**
 
 * Python >= 2.6
