@@ -59,7 +59,7 @@ Exemple :
         autoindex on;
     }
 
-Configurer Ngnix sur l'application newebe en écrasant le fichier de configuration utilisé par défaut.
+Configurer Nginx sur l'application newebe en écrasant le fichier de configuration utilisé par défaut.
 
     cp deploy/nginx-default /etc/nginx/sites-enabled/default
 
