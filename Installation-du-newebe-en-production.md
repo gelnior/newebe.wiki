@@ -35,22 +35,18 @@ Installer Flup si nécessaire (un message explicite apparait) :
 
     python manage.py syncdb
 
-6) Toujours dans le même répertoire démarrer le serveur avec la commande suivante :
-
-    python manage.py runserver
-
-7) Installer Nginx : 
+6) Installer Nginx : 
     
     apt-get install nginx
 
-8) Configurer Django pour qu'ils s'exécutent en mode Fast CGI :
+7) Configurer Django pour qu'ils s'exécutent en mode Fast CGI :
 
 Mettre à jour les variables *PROJDIR* et *PIDFILE* du fichier *deploy/newebe* afin qu'elles pointent sur l'emplacement du Newebe installé.
 
     cp deploy/newebe /etc/init.d/newebe
     chmod 755 /etc/init.d/newebe
 
-9) Mettre à jour le chemin situé après *location /static* dans le fichier *deploy/nginx-default* afin qu'il pointe sur l'emplacement du Newebe installé.
+8) Mettre à jour le chemin situé après *location /static* dans le fichier *deploy/nginx-default* afin qu'il pointe sur l'emplacement du Newebe installé.
 Le chemin positionné par défaut est */home/newebe/newebe*. Par exemple si votre Newebe est situé sur /home/gelnior/apps/newebe/, c'est ce chemin qui doit apparaitre :
 
     location /static {
@@ -63,8 +59,8 @@ Configurer Nginx sur l'application newebe en écrasant le fichier de configurati
     cp deploy/nginx-default /etc/nginx/sites-enabled/default
 
 
-10) Démarrer le serveur :
+9) Démarrer le serveur :
     /etc/init.d/newebe start
     /etc/init.d/nginx start
 
-11) Avec un navigateur se connecter à l'URL http://localhost/ et vérifier que tout fonctionne bien.
+10) Avec un navigateur se connecter à l'URL http://localhost/ et vérifier que tout fonctionne bien.
