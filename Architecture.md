@@ -31,7 +31,7 @@ La base de données se base sur des documents et des fonctions. Grossièrement r
 
 Et chaque table renvoie des listes de documents au format JSON.
 
-Tous les accès à la base se font via l'API Couchdbkit. Couchdbkit se comporte comme une sorte d'ORM et permet de décrire son modèle de données et de réaliser toutes les opérations habituelles sur un objet (création, modification et suppression) et de récupérer les résultats des tables en appliquant quelques paramètres (nombre de lignes renvoyées, conditions...).
+Tous les accès à la base se font via l'API Couchdbkit. Couchdbkit se comporte comme une sorte d'ORM qui permet de décrire son modèle de données, de réaliser toutes les opérations habituelles sur un objet (création, modification et suppression) et de récupérer les résultats des tables en appliquant quelques paramètres (nombre de lignes renvoyées, conditions...).
 
 Couchdb offre également des fonctionnalités de réplications et de notifications de changement non exploitées aujourd'hui mais qui auront leur intérêt plus tard (ex: synchronisation avec un téléphone).
 
