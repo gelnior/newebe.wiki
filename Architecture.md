@@ -1,6 +1,6 @@
 ## Overview
 
-Newebe suit une architecture classique qu'on peut retrouver sur n'importequel site web :
+Newebe suit une architecture classique qu'on peut retrouver sur n'importe quel site web :
 
 * La partie client se base sur du javascript et s'affiche dans un navigateur.
 * Le serveur communique avec les autres serveurs Newebe et fournit les données au client via des webservices REST.
@@ -23,3 +23,19 @@ Chaque page d'application est gérée par un module spécifique.
 ## Serveur
 
 ## Base de données 
+
+La base de données se base sur des documents et des fonctions. Grossièrement résumé, chaque table est construite par deux fonctions :
+
+* La fonction map pour lister les éléments et les ordonner.
+* La fonction reduce pour réaliser des agrégats.
+
+Et chaque table renvoie des listes de documents au format JSON.
+
+Tous les accès à la base se font via l'API Couchdbkit. Couchdbkit se comporte comme une sorte d'ORM et permet de décrire son modèle de données et de réaliser toutes les opérations habituelles sur un objet (création, modification et suppression) et de récupérer les résultats des tables en appliquant quelques paramètres (nombre de lignes renvoyées, conditions...).
+
+Couchdb offre également des fonctionnalités de réplications et de notifications de changement non exploitées aujourd'hui mais qui auront leur intérêt plus tard (ex: synchronisation avec un téléphone).
+
+Il est très difficile de résumer Couchdb en quelques lignes. Voici deux liens offrant plus d'informations :
+
+* [[Livre Couchdb|http://guide.couchdb.org/]] 
+* [[Aide Couchdbkit Django|http://couchdbkit.org/docs/django-extension.html]]
