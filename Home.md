@@ -22,7 +22,6 @@ Prononciation : néouèb ou néouébi au choix !
 
 [[Gestion des contacts]]
 
-[[Questions en suspend]]
 
 [[Roadmap]]
 
@@ -37,8 +36,6 @@ Prononciation : néouèb ou néouébi au choix !
 [[Choix matériels]]
 
 [[Choix de technos]]
-
-[[Questions techniques en suspend]]
 
 [[Architecture]]
 
@@ -62,3 +59,7 @@ Prononciation : néouèb ou néouébi au choix !
 ## Ancien
 
 [[Installer Lighttpd, Django et Couchdb sur un Sheeva Plug]]
+
+[[Questions en suspend]]
+
+[[Questions techniques en suspend]]
