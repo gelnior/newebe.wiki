@@ -3,7 +3,8 @@
 Newebe suit une architecture classique qu'on peut retrouver sur n'importe quel site web :
 
 * La partie client se base sur du javascript et s'affiche dans un navigateur.
-* Le serveur communique avec les autres serveurs Newebe et fournit les données au client via des webservices REST.
+* Le serveur web accueille les requêtes du client et des autres serveurs d'application pour les rediriger vers le serveur d'application.
+* Le serveur d'application communique avec les autres serveurs Newebe et fournit les données au client via des webservices REST.
 * La base de données gère les données et la réplication.
 
 ## Client
@@ -22,6 +23,26 @@ Chaque page d'application est gérée par un module spécifique.
 
 ## Serveur
 
+Le serveur propose des webservices REST pour permettre aux autres newebes d'interagir et à n'importequel type de client d'en faire de même.
+
+### Appels client
+
+Le serveur reçoit les requêtes clients :
+
+* Il vérifie leur validité.
+* Si tout va bien et que des données sont à créer il enregistre les données dans la base.
+* Transmet la réponse appropriée (erreur, succès, données réclamées.
+* Envoie les informations si nécessaires aux contacts de confiance.
+
+### Page HTML
+
+Il fournit aussi les pages HTML principales de l'application. Pour autant le serveur est conçue de façon à ce que n'importe qu'elle client (javascript, C++, python...) puisse interagir avec celui ci.
+
+### Appels depuis un autre serveur Newebe
+
+Le serveur réceptionne les appels des autres Newebes : notamment pour la création, la modification et la suppression de documents.
+
+
 ## Base de données 
 
 La base de données se base sur des documents et des fonctions. Grossièrement résumé, chaque table est construite par deux fonctions :
@@ -29,7 +50,7 @@ La base de données se base sur des documents et des fonctions. Grossièrement r
 * La fonction map pour lister les éléments et les ordonner.
 * La fonction reduce pour réaliser des agrégats.
 
-Et chaque table renvoie des listes de documents au format JSON.
+Chaque table renvoie des listes de documents ainsi décrites au format JSON.
 
 Tous les accès à la base se font via l'API Couchdbkit. Couchdbkit se comporte comme une sorte d'ORM qui permet de décrire son modèle de données, de réaliser toutes les opérations habituelles sur un objet (création, modification et suppression) et de récupérer les résultats des tables en appliquant quelques paramètres (nombre de lignes renvoyées, conditions...).
 
