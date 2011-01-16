@@ -10,8 +10,10 @@ Voici les règles classiques imposée sur Newebe :
 
 ### Frameworks
 
+Framework de test Python : **Django**
+
 Framework de test Javascript : **QUnit**
 
-Framework de test Python : **Django**
+Framework de documenation Python : **Sphynx**
 
 Framework de documenation Javascript : **Docco**
