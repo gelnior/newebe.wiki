@@ -6,6 +6,7 @@ Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalis
 * Rendre les échanges possibles entre deux newebes : affichage des messages courts d'un contact ; Done
 * Cleaning Refactoring WIP
 * Réalisation d'une application permettant d'enregistrer des notes ;
+* Permettre l'affichage temps réel (les messages s'affichent sans avoir à réafficher la page) ; Done
 * Permettre d'attacher des notes aux messages courts de manière générique (une note pourrait être remplacée par une photo) ;
 * Intégrer la gestion des listes de contact ;
 * Tests en condition réels (plusieurs ordinateurs distants) ;
