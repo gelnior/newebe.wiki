@@ -31,17 +31,17 @@ Le serveur reçoit les requêtes clients :
 
 * Il vérifie leur validité.
 * Si tout va bien et que des données sont à créer il enregistre les données dans la base.
-* Transmet la réponse appropriée (erreur, succès, données réclamées.
+* Transmet la réponse appropriée (erreur, succès, données réclamées...).
 * Envoie les informations si nécessaires aux contacts de confiance.
 
 ### Page HTML
 
-Il fournit aussi les pages HTML principales de l'application. Pour autant le serveur est conçue de façon à ce que n'importe qu'elle client (javascript, C++, python...) puisse interagir avec celui ci.
+Il fournit aussi les pages HTML principales de l'application. Celles si possèdent les widgets de base (champs textes, liens...) et le layout. Le contenu est rempli par la partie client qui le fera une fois les données récupérées. 
+Ainsi l'affichage d'une application se fait en deux temps : le rappatriement de l'ossature de la page, puis le rappatriement des données.
 
 ### Appels depuis un autre serveur Newebe
 
 Le serveur réceptionne les appels des autres Newebes : notamment pour la création, la modification et la suppression de documents.
-
 
 ## Base de données 
 
