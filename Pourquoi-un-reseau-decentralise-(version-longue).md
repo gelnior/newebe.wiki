@@ -46,7 +46,7 @@ Les verrous technologiques sont donc :
 * Un système de déploiement automatique (je ne l’ai pas abordé mais effectivement il faut que les installations et mis-à-jours se fassent très simplement sinon peu abandonneront les sites tiers) ;
 * Un protocole de communication pair à pair bien décrit ;
 * Un standard de format de données ;
-* Une IHM évoluée (pas abordé non plus mais n’oublions pas qu’ici c’est M. tout le monde qui est visé, les logiciels doivent pouvoir être utilisés simplement).
+* Une IHM agréable et simple (pas abordé non plus mais n’oublions pas qu’ici c’est M. tout le monde qui est visé).
 
 ## Application unique ou multiples
 
