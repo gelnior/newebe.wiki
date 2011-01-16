@@ -11,7 +11,7 @@
 * Un newebe peut refaire une synchronisation avec n'importequel newebe depuis une date donnée.  TODO
 
 
-### Requête transmise
+### Requête transmise TODO
 
 * Author Key : Clé publique identitiant l'auteur du document.
 * Request Date : Date indiquant le moment où la requête est transmise.
@@ -59,7 +59,7 @@ Les requêtes sont envoyées au format JSON.
       ]
     }
 
-### Déclenchement
+### Déclenchement TODO
 
 L'envoi se fait au cas par cas à la création/modification/suppression de documents. 
 
@@ -73,6 +73,6 @@ Un thread est généré par objet modifié et par contact. Chaque thread effectu
 * Si l'action a échoué, il crée un document lié à la requête indiquant que l'envoi à ce contact n'a pas fonctionné.
 * Si l'action a réussi, il crée un document lié à la requête indiquant que l'envoi à ce contact a bien fonctionné.
 
-### Synchronisation
+### Synchronisation TODO
 
 Lorsqu'une synchronisation s'opère, des envois par paquets de 20 documents sont réalisés. Les documents décrivant les requêtes sont mis à jour.
