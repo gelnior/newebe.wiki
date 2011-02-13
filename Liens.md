@@ -29,6 +29,7 @@
 * [[Tonidoplug|http://www.tonidoplug.com/]] : semble être exactement ce que Newebe propose mais en propriétaire (snif).
 * [[Pogoplug|http://www.pogoplug.com/home-en.html]] : idem mais avec un design plus sexy.
 * [[Quadaxis|http://www.briefingwire.com/pr/quadaxis-launches-plug-computers]] : idem mais peu de choses sont visibles.
+* [[FreeAgent DockStar|http://www.seagate.com/www/en-us/products/network_storage/freeagent_dockstar/]] : idem mais par Seagate.
 
 ## Application tirant profit de nos données personnelles
 
