@@ -11,10 +11,10 @@ Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalis
 * Permettre d'attacher des notes aux messages courts de manière générique (une note pourrait être remplacée par une photo) ;
 * Intégrer la gestion des listes de contact ;
 * Tests en condition réels (plusieurs ordinateurs distants) ;
-* Mise en place du gestionnaire d'applications (installation, suppression et désactivation d'une application) ;
 * Développement du script d'installation ;
 * Réalisation d'une gestion d'utilisateurs propre (avec authentification) ;
 * Etude de la possibilité de travailler  lors des pertes de connexion (et implémentation si cela est réalisable) ;
+* Mise en place du gestionnaire d'applications (installation, suppression et désactivation d'une application) ;
 * Traduire le wiki en anglais ;
 * Bilan ;
 * Etablissement d'une nouvelle roadmap.
