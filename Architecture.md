@@ -1,10 +1,10 @@
 ## Overview
 
-Newebe suit une architecture classique qu'on peut retrouver sur n'importe quel site web :
+Newebe suit l'architecture suivante :
 
 * La partie client se base sur du javascript et s'affiche dans un navigateur.
-* Le serveur web accueille les requêtes du client et des autres serveurs d'application pour les rediriger vers le serveur d'application.
-* Le serveur d'application communique avec les autres serveurs Newebe et fournit les données au client via des webservices REST.
+* Le serveur web accueille les requêtes du client et communique avec les autres Newebes en se basant sur des services REST.
+* Le serveur d'application sert à formater les données de manière avancée : flux RSS, affichage HTML, json... (Utilité à réévaluer).
 * La base de données gère les données et la réplication.
 
 ## Client
@@ -34,9 +34,11 @@ Le serveur reçoit les requêtes clients :
 * Transmet la réponse appropriée (erreur, succès, données réclamées...).
 * Envoie les informations si nécessaires aux contacts de confiance.
 
-### Page HTML
+Il gère aussi les requêtes de type "long polling" pour permettre de gérer l'affichage en temps réel des données dans l'interface web.
 
-Il fournit aussi les pages HTML principales de l'application. Celles si possèdent les widgets de base (champs textes, liens...) et le layout. Le contenu est rempli par la partie client qui le fera une fois les données récupérées. 
+### Page HTML 
+
+Il fournit aussi les pages HTML principales de l'application. Celles ci possèdent les widgets de base (champs textes, liens...) et le layout. Le contenu est rempli dynamiquement par la partie client qui le fera une fois les données récupérées. 
 Ainsi l'affichage d'une application se fait en deux temps : le rappatriement de l'ossature de la page, puis le rappatriement des données.
 
 ### Appels depuis un autre serveur Newebe
