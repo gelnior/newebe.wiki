@@ -35,6 +35,8 @@ Installer Flup si nécessaire (un message explicite apparait) :
 
     python manage.py sync_couchdb
 
-9) python newebe_server.py
+9) Démarrer le serveur newebe.
+
+    python newebe_server.py
 
 10) Avec un navigateur se connecter à l'URL http://localhost/ et vérifier que tout fonctionne bien.
