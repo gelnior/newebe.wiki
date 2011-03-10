@@ -25,18 +25,20 @@ Installer Flup si nécessaire (un message explicite apparait) :
 
      easy_install -U flup
 
-2) Créer une base de données  *Couchdb* appellée **newebe** via *Futon* (http://localhost:5984/_utils).
-
-3) Rappatrier le projet  Newebe depuis *Github* :
+2) Rappatrier le projet  Newebe depuis *Github* :
 
     git clone git://github.com/gelnior/newebe.git
 
-5) Se placer dans le répertoire Newebe et lancer pour que la base de données soit configurée automatiquement :
+3) Se placer dans le répertoire Newebe et lancer pour que la base de données soit configurée automatiquement :
 
     python manage.py sync_couchdb
 
-9) Démarrer le serveur newebe.
+4) Copier le fichier deploy/newebe dans le dossier /etc/init.d/ et lui donner les droits en exécution
 
-    python newebe_server.py
+    chmod +x /etc/init.d/newebe
 
-10) Avec un navigateur se connecter à l'URL http://localhost/ et vérifier que tout fonctionne bien.
+4) Démarrer le serveur newebe.
+
+    /etc/init.d/newebe start 
+
+5) Avec un navigateur se connecter à l'URL http://localhost/ et vérifier que tout fonctionne bien.
