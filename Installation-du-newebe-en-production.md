@@ -17,19 +17,15 @@ NB : Cette installation suppose que vous n'avez pas déjà un serveur web utilis
 
     python python-setuptools python-pycurl couchdb git
 
-Vous pouvez aussi installer *Couchbkit* via easy_install :
+Via easy_install installer couchdbkit, django et tornado :
 
     easy_install Couchdbkit django tornado
-
-Installer Flup si nécessaire (un message explicite apparait) :
-
-     easy_install -U flup
 
 2) Rappatrier le projet  Newebe depuis *Github* :
 
     git clone git://github.com/gelnior/newebe.git
 
-3) Se placer dans le répertoire Newebe et lancer pour que la base de données soit configurée automatiquement :
+3) Se placer dans le répertoire Newebe et lancer la commande suivante pour que la base de données soit configurée automatiquement :
 
     python manage.py sync_couchdb
 
