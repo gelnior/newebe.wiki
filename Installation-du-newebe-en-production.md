@@ -14,7 +14,7 @@ NB : Cette installation suppose que vous n'avez pas déjà un serveur web utilis
 
 1) Installer les packages suivants : 
 
-    python python-setuptools python-pycurl couchdb git
+    python python-setuptools python-pycurl python-daemon couchdb git
 
 Via easy_install installer couchdbkit, django et tornado :
 
