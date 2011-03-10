@@ -8,7 +8,6 @@ NB : Cette installation suppose que vous n'avez pas déjà un serveur web utilis
 * Django >= 1.2
 * Couchdb >= 0.11.0
 * Coucdbkit >= 0.4.8
-* Flup
 * Tornado >= 1.2.0
 
 **Installation**
