@@ -7,7 +7,6 @@ Voici les technos et logiciels que je propose :
 * **Couchdb** : base de données légère non relationelle réplicable facilement et partitionnable facilement et gérant bien le versionnement. 
 * **Javascript** : pour développer la partie client (interface web).
 * **Coffee Script** : pour coder en javascript plus facilement
-* **Debian** 6.0 pour OS : Elle fonctionne très bien pour Sheeva Plug et est réputé robuste et sécure (elle n'est pas obligatoire mais sert de distribution de référence).
 
 **Bibliothèques Javascript**
 
@@ -25,5 +24,6 @@ Voici les technos et logiciels que je propose :
 * **couchdbkit** : interfaçage entre Couchdb et Python.
 * **restkit** : dépendance couchdbkit
 * **pycurl** : dépendance tornado
+
 
 
