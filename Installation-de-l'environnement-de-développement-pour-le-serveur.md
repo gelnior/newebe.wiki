@@ -6,6 +6,7 @@
 * django >= 1.2
 * couchdb >= 0.11.0
 * coucdbkit >= 0.4.8
+* tornado >= 1.2.0
 
 **Installation**
 
