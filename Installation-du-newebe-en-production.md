@@ -28,9 +28,9 @@ Via easy_install installer couchdbkit, django et tornado :
 
     python manage.py sync_couchdb
 
-4) Mettre à jour le fichier *settings.py* si vous ne souhaitez changer le port ou le nom de la base de données utilisée. Pour cela modifier les variables : *TORNADO_PORT* et *COUCHDB_DB_NAME*.
+4) Mettre à jour le fichier *settings.py* si vous ne souhaitez changer le port ou le nom de la base de données utilisée. Pour cela modifier les variables : *TORNADO_PORT* et *COUCHDB_DB_NAME*. Par défaut le port est 8000 et la base de données est *newebe*.
 
-4 bis) Mettre à jour le fichier déploiement en précisant bien la variable *NEWEBE_PATH*.
+4 bis) Mettre à jour le fichier déploiement en précisant bien la variable *NEWEBE_PATH* et *PIDFILE* pour qu'elles pointent vers le dossier où est installé votre newebe.
 
 5) Copier le fichier deploy/newebe dans le dossier /etc/init.d/ et lui donner les droits en exécution
 
