@@ -24,6 +24,10 @@ Pour enfin installer coffe-script :
 
     npm install coffe-script
 
+et cake, l'outil gérant la compilation :
+
+    npm install cake
+
 
 ### Utilisation
 
