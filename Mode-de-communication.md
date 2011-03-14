@@ -12,7 +12,7 @@
 * Un newebe peut refaire une synchronisation avec n'importequel newebe depuis une date donnée.  TODO
 
 
-### Requête transmise
+### Requête transmise TODO
 
 * Author Key : Clé publique identitiant l'auteur du document.
 * Request Date : Date indiquant le moment où la requête est transmise.
@@ -60,7 +60,7 @@ Les requêtes sont envoyées au format JSON.
       ]
     }
 
-### Déclenchement TODO
+### Déclenchement
 
 L'envoi se fait au cas par cas à la création/modification/suppression de documents. 
 
