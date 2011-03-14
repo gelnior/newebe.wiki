@@ -7,7 +7,7 @@ Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalis
 * Rendre l'affichage en temps réel (les messages s'affichent sans avoir à réafficher la page) ; Done
 * Renforcer le mode d'échanges de messages (le rendre plus tolérant aux fautes) ; Done
 * Cleaning Refactoring ; WIP
-* Tests en condition réels (plusieurs ordinateurs distants) ; WIP
+* Tests en conditions réels (plusieurs ordinateurs distants) ; WIP
 * Réalisation d'une application permettant d'enregistrer des notes ;
 * Permettre d'attacher des notes aux messages courts de manière générique (une note pourrait être remplacée par une photo) ;
 * Développement du script d'installation ;
