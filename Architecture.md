@@ -19,7 +19,11 @@ La partie client se base sur un mode MVC :
 
 Un module principale permet de gérer le compte utilisateur et d'accéder aux autres application via un menu situé en haut de la page. Lorsqu'on passe d'un onglet à un autre, si me module correspondant n'a pas été chargé, la page le contenant est rappatriée depuis le serveur puis affichée. Si elle est déjà chargée, elle est simplement affichée tandis que la page précédente est masquée.
 
-Chaque page d'application est gérée par un module spécifique. 
+Chaque page d'application est gérée par un module spécifique. Les modules clients sont : 
+
+* Profile : pour gérer les informations du profil : nom, URL et description.
+* Contact : pour ajouter et supprimer des contacts.
+* News : Pour publier des micro posts.
 
 ## Serveur
 
