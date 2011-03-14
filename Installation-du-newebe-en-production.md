@@ -18,7 +18,7 @@ NB : Cette installation suppose que vous n'avez pas déjà un serveur web utilis
 
 Via easy_install installer couchdbkit, django et tornado :
 
-    easy_install Couchdbkit django tornado
+    easy_install couchdbkit django tornado
 
 2) Rappatrier le projet  Newebe depuis *Github* :
 
@@ -28,12 +28,15 @@ Via easy_install installer couchdbkit, django et tornado :
 
     python manage.py sync_couchdb
 
-4) Copier le fichier deploy/newebe dans le dossier /etc/init.d/ et lui donner les droits en exécution
+4) Mettre à jour le fichier *settings.py* si vous ne souhaitez changer le port ou le nom de la base de données utilisée. Pour cela modifier les variables : TORNADO_PORT et COUCHDB_DB_NAME,
+4 bis) Mettre à jour le fichier déploiement en précisant bien la variable NEWEBE_PATH.
+
+5) Copier le fichier deploy/newebe dans le dossier /etc/init.d/ et lui donner les droits en exécution
 
     chmod +x /etc/init.d/newebe
 
-4) Démarrer le serveur newebe.
+6) Démarrer le serveur newebe.
 
     /etc/init.d/newebe start 
 
-5) Avec un navigateur se connecter à l'URL http://localhost/ et vérifier que tout fonctionne bien.
+7) Avec un navigateur se connecter à l'URL http://localhost/ et vérifier que tout fonctionne bien.
