@@ -17,7 +17,7 @@ Pas de tabulation, seulement des espaces.
 
 ### Frameworks
 
-Framework de test Python : **Django**
+Framework de test Python : **Django** + A déterminer pour Tornado
 
 Framework de test Javascript : **QUnit**
 
