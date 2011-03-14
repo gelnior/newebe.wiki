@@ -11,24 +11,24 @@
 
 1) Installer les packages suivants : 
 
-    python python-django python-couchdbkit couchdb git
+    python python-setuptools python-pycurl python-daemon couchdb git
 
-Vous pouvez auss installer *Couchbkit* via easy_install :
+Via easy_install installer couchdbkit, django et tornado :
 
-    easy_install -U Couchdbkit
+    easy_install couchdbkit django tornado
 
-2) Créer une base de données  *Couchdb* appellée **newebe** via *Futon* (http://localhost:5984/_utils).
+2) Rappatrier le projet  Newebe depuis *Github* :
 
-3) Rappatrier le projet  Newebe depuis *Github* :
+    git clone git://github.com/gelnior/newebe.git
 
-    git clone http://github.com/gelnior/newebe.git 
+3) Se placer dans le répertoire Newebe et lancer la commande suivante pour que la base de données soit configurée automatiquement :
 
-5) Se placer dans le répertoire Newebe et lancer pour que la base de données soit configurée automatiquement :
+    python manage.py sync_couchdb
 
-    python manage.py syncdb
+4) Mettre à jour le fichier *settings.py* si vous ne souhaitez changer le port ou le nom de la base de données utilisée. Pour cela modifier les variables : *TORNADO_PORT* et *COUCHDB_DB_NAME*. Par défaut le port est 8000 et la base de données est *newebe*.
 
-6) Toujours dans le même répertoire démarrer le serveur avec la commande suivante :
+5) Donner la valeur *True* à la variable *DEBUG* du fichier *settings.py*.
 
-    python manage.py runserver
+6) Démarrer le serveur :
 
-7) Avec un navigateur se connecter à l'URL http://localhost:8000/ et vérifier que tout fonctionne bien.
+    python newebe_server.py
