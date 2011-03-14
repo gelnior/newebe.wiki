@@ -25,7 +25,7 @@ Via easy_install installer couchdbkit, django et tornado :
 
     python manage.py sync_couchdb
 
-4) Mettre à jour le fichier *settings.py* si vous ne souhaitez changer le port ou le nom de la base de données utilisée. Pour cela modifier les variables : *TORNADO_PORT* et *COUCHDB_DB_NAME*. Par défaut le port est 8000 et la base de données est *newebe*.
+4) Mettre à jour le fichier *settings.py* si vous souhaitez changer le port ou le nom de la base de données utilisée. Pour cela modifier les variables : *TORNADO_PORT* et *COUCHDB_DB_NAME*. Par défaut le port est 8000 et la base de données est *newebe*.
 
 5) Donner la valeur *True* à la variable *DEBUG* du fichier *settings.py*.
 
