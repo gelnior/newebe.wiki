@@ -20,6 +20,9 @@ Voici les technos et logiciels que je propose :
 **Bibliothèques Python**
 
 * **simplejson** : pour le parsing et la génération de données au format JSON (intégrée à Django).
+* **daemon** : pour lancer le newebe en mode "daemon" (qui tourne en tâche de fond).
 * **couchdbkit** : interfaçage entre Couchdb et Python.
+* **restkit** : dépendance couchdbkit
+* **pycurl** : dépendance tornado
 
 
