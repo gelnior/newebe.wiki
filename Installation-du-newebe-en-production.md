@@ -24,7 +24,7 @@ Via easy_install installer couchdbkit, django et tornado :
 
     git clone git://github.com/gelnior/newebe.git
 
-3) Se placer dans le répertoire Newebe et lancer la commande suivante pour que la base de données soit configurée automatiquement :
+3) Se placer dans le répertoire Newebe et lancer la commande suivante pour que la base de données soit configurée automatiquement (assurez vous que la base soit bien démarée) :
 
     python manage.py sync_couchdb
 
