@@ -40,4 +40,4 @@ Via easy_install installer couchdbkit, django et tornado :
 
     /etc/init.d/newebe start 
 
-7) Avec un navigateur se connecter à l'URL http://localhost/ et vérifier que tout fonctionne bien.
+7) Avec un navigateur se connecter à l'URL http://localhost:*port*/ (remplacer *port* par la valeur donnée à *TORNADO_PORT* et vérifier que tout fonctionne bien.
