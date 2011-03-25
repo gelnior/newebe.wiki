@@ -18,12 +18,19 @@ Prononciation : néouèb ou néouébi au choix !
 
 [[Pourquoi un réseau social  décentralisé (version longue) ?|Pourquoi un reseau decentralise (version longue) ]]
 
+## Installation
+
+[[Installation de l'environnement de développement pour le serveur]]
+
+[[Installation de l'environnement de développement pour le client|Installation de l'environnement de developpement pour le client]]
+
+[[Installation du Newebe en production]]
+
 ## Spécifications
 
 [[Scénario d'utilisation|Scenario d'utilisation]]
 
 [[Gestion des contacts]]
-
 
 [[Roadmap]]
 
@@ -47,13 +54,6 @@ Prononciation : néouèb ou néouébi au choix !
 
 [[Qualité]]
 
-## Aide
-
-[[Installation de l'environnement de développement pour le serveur]]
-
-[[Installation de l'environnement de développement pour le client|Installation de l'environnement de developpement pour le client]]
-
-[[Installation du Newebe en production]]
 
 ## Autres
 [[Liens]]
