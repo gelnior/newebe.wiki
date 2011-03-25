@@ -6,14 +6,13 @@ Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalis
 * Rendre les échanges possibles entre deux newebes : affichage des messages courts d'un contact ; Done
 * Rendre l'affichage en temps réel (les messages s'affichent sans avoir à réafficher la page) ; Done
 * Renforcer le mode d'échanges de messages (le rendre plus tolérant aux fautes) ; Done
+* Tests en conditions réels (plusieurs ordinateurs distants) ; Done
 * Cleaning Refactoring ; WIP
-* Tests en conditions réels (plusieurs ordinateurs distants) ; WIP
 * Réalisation d'une application permettant d'enregistrer des notes ;
 * Permettre d'attacher des notes aux messages courts de manière générique (une note pourrait être remplacée par une photo) ;
 * Développement du script d'installation ;
 * Implémentation de l'authentification ;
 * Etude de la possibilité de travailler lors des pertes de connexion (syncrhonisation) ;
-* Mise en place du gestionnaire d'applications (installation, suppression et désactivation d'une application) ;
 * Traduire le wiki en anglais ;
 * Bilan ;
 * Etablissement d'une nouvelle roadmap.
