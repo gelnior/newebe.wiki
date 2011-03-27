@@ -8,6 +8,7 @@ Etant donné que Newebe a pour but d'être installé chez tout les utilisateurs,
 * [[Le Fit-PC|http://www.fit-pc.com/web/]]
 * [[L'EEE Box|http://event.asus.com/eeepc/microsites/eeebox/en/index.html]]
 * [[L'Efika MX|http://www.genesi-usa.com/products/efika]]
+* [[L'Excito B3|http://www.excito.com/bubba/products/overview.html]]
 
 [[Article intéressant sur le coût de la consommation d'un PC faible consommation|http://www.benjaminbaudouin.com/consommation-reelle-et-cout-dune-eee-box-sous-linux/]]
 
