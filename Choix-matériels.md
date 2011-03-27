@@ -7,6 +7,7 @@ Etant donné que Newebe a pour but d'être installé chez tout les utilisateurs,
 * [[Le Sheevaplug|http://fr.wikipedia.org/wiki/SheevaPlug]]
 * [[Le Fit-PC|http://www.fit-pc.com/web/]]
 * [[L'EEE Box|http://event.asus.com/eeepc/microsites/eeebox/en/index.html]]
+* [[L'Efika MX|http://www.genesi-usa.com/products/efika]]
 
 [[Article intéressant sur le coût de la consommation d'un PC faible consommation|http://www.benjaminbaudouin.com/consommation-reelle-et-cout-dune-eee-box-sous-linux/]]
 
