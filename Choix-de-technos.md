@@ -1,12 +1,12 @@
-Voici les technos et logiciels que je propose :
+Voici les technos et logiciels utilisés par Newebe :
 
 **Logiciels**
 
-* **Tornado** : serveur web léger pour donner accès à Django, gérer les envois de requêtes à d'autres Newebes et gèrer l'affichage temps réel dans le navigateur.
-* **Django** : c’est un très bon framework pour développer des applications webs. L’ajout de modules au sein de l’application est très aisé à réaliser. <= A revoir peut être inutile maintenant que Tornado est en place.
+* **Tornado** : serveur web gérer l'accès aux données du newebe, les envois de requêtes à d'autres Newebes et l'affichage temps réel dans le navigateur.
 * **Couchdb** : base de données légère non relationelle réplicable facilement et partitionnable facilement et gérant bien le versionnement. 
 * **Javascript** : pour développer la partie client (interface web).
 * **Coffee Script** : pour coder en javascript plus facilement
+* **Stylus** : pour coder les feuilles de style plus facilement
 
 **Bibliothèques Javascript**
 
