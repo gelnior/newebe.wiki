@@ -28,12 +28,21 @@ et cake, l'outil gérant la compilation :
 
     npm install cake
 
+### Installation Stylus
+
+Stylus permet de générer les fichiers CSS, il est nécessaire de l'installer pour travailler sur les feuilles de styles.
+
+    npm install stylus
 
 ### Utilisation
 
 Une fois Coffee-script installé, vous pouvez modifier les sources. Pour que vous modifications s'appliquent, il suffit de lancer le script de build (le Cakefile) par la commande suivante depuis le répertoire du module concerné :
 
     cake build 
+
+Pour convertir un fichier .styl en .css il faut appeler stylus sur ce fichier, par exemple :
+
+    stylus styles/activities.styl
 
 ### Ressources
 
