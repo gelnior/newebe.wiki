@@ -1,12 +1,15 @@
-L'utilisateur pourra :
+L'utilisateur peut :
 
 * Consulter la liste de ses contacts
 * Envoyer une requête de connexion à un contact
 * Supprimer un contact
 * Visualiser l'état de chaque contact 
-* Renvoyer une demande de contact
 * Afficher les contacts en attente
 * Afficher les contacts à valider
+
+L'utilisateur pourra :
+
+* Renvoyer une demande de contact
 
 Les états de contacts sont :
 
