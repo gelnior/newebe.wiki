@@ -5,8 +5,9 @@
 * [[Movim|http://www.movim.eu/]] : Le réseau social décentralisé français. 
 * [[AppleSeed|http://opensource.appleseedproject.org/]] : Un autre réseau social avancé avec pas mal de spécifications.
 * [[Friendika|http://portal.friendika.com/]] : idem avec de bonnes spécifications sur le protocole d'échanges.
+* [[Buddycloud|http://buddycloud.com/]] : idem.
 * [[Freedombox|http://wiki.debian.org/FreedomBox/]] : Ce projet vise à constituer un ensemble de logiciels pré-configurés à installer sur une box (basée sur une Debian). Ceci comprendrait notamment un serveur de mail.
-* [[WeeStit|http://weestit.info/]] : Un projet équivalent au précédent mais avec une application web pour gérer le tout. Une version alpha devrait sortir le 20 novembre.
+* [[WeeStit|http://weestit.info/]] : Un projet équivalent au précédent mais avec une application web pour gérer le tout.
 * [[Beedbox|http://beedbox.org/]] : Même type de projet qui a l'air assez actif : à suivre !
 * [[Seeks|http://www.seeks-project.info/site/]] : Un moteur de recherche P2P. Les développements ont l’air assez avancé et la version en ligne fonctionne bien. 
 * [[Tapage|http://tpg1.fr/]] : Une plateforme de développement de logiciels décentralisés.  
@@ -23,6 +24,7 @@
 * [[Psyc|http://about.psyc.eu/Social_network﻿]] : PsyC est un protocole d'échanges de données décentralisé (attention site web étrange).
 * [[OwnCloud|http://owncloud.org/]] : Système de stockage décentralisé avec un fonctionnement à la [[dropbox|https://www.dropbox.com/]].
 * [[Telehash|http://www.telehash.org/]] : Protocole d'échange distribué basé sur JSON.
+* [[Pavatar|http://pavatar.com/]] : Gravatar-like décentralisé (pour réutiliser le même avatar partout).
 
 ##  Projets propriétaires d'applications décentralisées
 
