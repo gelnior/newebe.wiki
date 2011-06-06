@@ -18,7 +18,7 @@ Prononciation : néouèb ou néouébi au choix !
 
 ## Installation
 
-[[Installation du Newebe pour soi]]
+[[Installation du Newebe en production]]
 
 [[Installation de l'environnement de développement pour le serveur]]
 
