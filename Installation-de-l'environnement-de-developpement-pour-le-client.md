@@ -2,13 +2,15 @@
 
 Coffee Script est le langage utilisé par la partie client pour fonctionner. Pour que les changements opérés s'appliquent il faut passer par une phase de compilation. La compilation est assurée par le logiciel Cake. Celui est compris dans le pack Coffee Script.
 
+L'environnement node.js étant optimisé pour le développement javascript propose de nombreux outils qui nous seront utiles (notamment un compilateur coffeescript, un builder et un compilateur stylus). Pour travailler sur Newebe côté client Node.js est donc nécessaire.
+
 ### Installation Coffee Script
 
 Tout d'abord installer git :
 
     apt-get install git-core
 
-Pour utiliser coffee script, il faut tout d'abord installer node.js (rires interdit) :
+Pour utiliser coffee script, il faut tout d'abord installer node.js :
 
      git clone https://github.com/ry/node.git﻿
 
@@ -18,6 +20,7 @@ Pour utiliser coffee script, il faut tout d'abord installer node.js (rires inter
      make install
 
 Ensuite installer le gestionnaire de packet node, npm :
+
     curl http://npmjs.org/install.sh | sh
 
 Pour enfin installer coffe-script :
