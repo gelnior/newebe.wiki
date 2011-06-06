@@ -14,7 +14,7 @@ La partie client se base sur un mode MVC un peu biaisé :
 
 * Le modèle permet de manipuler les données localement et de transmettre les actions effectuées au serveur.
 * La vue construit les widgets et les positionne. Elle réagit aux événements provenant du navigateur.
-* Le contrôleur décide des actions à entreprendre en fonction des routes tapés dans l'URL.
+* Le contrôleur décide des actions à entreprendre en fonction des routes tapées dans l'URL.
 
 ### Organisation des modules
 
