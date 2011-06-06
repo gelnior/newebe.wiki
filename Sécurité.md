@@ -1,3 +1,13 @@
 Gelnior : Mes connaissances dans le domaine étant limitées ainsi que mon intérêt pour ce genre de problématiques, je m'en remets à une bonne âme qui voudrait bien me conseiller, voire mieux qui contribuerait au code pour les questions de sécurité. 
 
 N'hésitez pas à remplir cette section pour toute proposition !
+
+
+## Mot de passe
+
+Le mot de passe du propriétaire est enregistré en SHA-224.
+
+Lorsqu'un utilisateur s'authentifie, le mot de passe transmis est converti en SHA-224 et comparé à la chaîne enregistré.
+
+## FOAF + SSL
+
