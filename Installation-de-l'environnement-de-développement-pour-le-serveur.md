@@ -7,6 +7,8 @@
 * couchdb >= 0.11.0
 * coucdbkit >= 0.4.8
 * tornado >= 1.2.0
+* markdown >= 2.0.0
+* lettuce >= 0.1.9 (tests)
 
 **Installation**
 
@@ -16,7 +18,7 @@
 
 Via easy_install installer couchdbkit, django et tornado :
 
-    easy_install couchdbkit django tornado
+    easy_install couchdbkit django tornado markdown lettuce
 
 2) Rappatrier le projet  Newebe depuis *Github* :
 
