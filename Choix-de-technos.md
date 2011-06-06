@@ -24,6 +24,7 @@ Voici les technos et logiciels utilisés par Newebe :
 * **couchdbkit** : interfaçage entre Couchdb et Python.
 * **restkit** : dépendance couchdbkit
 * **pycurl** : dépendance tornado
+* **markdown** : pour faire du rendu markdow côté serveur (dépendance temporaire)
 
 
 
