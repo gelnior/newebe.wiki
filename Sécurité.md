@@ -13,4 +13,4 @@ Lorsqu'un utilisateur s'authentifie, le mot de passe transmis est converti en SH
 
 description : http://www.w3.org/wiki/Foaf%2Bssl
 
-Ce mode d'authentification entre newebe semble bien coller au mode de communication des Newebe. Il sera donc probablement retenu et implémenté 
+Ce mode d'authentification entre newebes semble bien coller au mode de communication des Newebe. Il sera donc probablement retenu et implémenté 
