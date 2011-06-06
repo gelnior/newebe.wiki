@@ -18,11 +18,11 @@ Prononciation : néouèb ou néouébi au choix !
 
 ## Installation
 
+[[Installation du Newebe pour soi]]
+
 [[Installation de l'environnement de développement pour le serveur]]
 
 [[Installation de l'environnement de développement pour le client|Installation de l'environnement de developpement pour le client]]
-
-[[Installation du Newebe en production]]
 
 ## Spécifications
 
