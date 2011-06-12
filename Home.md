@@ -55,11 +55,3 @@ Prononciation : néouèb ou néouébi au choix !
 
 ## Autres
 [[Liens]]
-
-## Ancien
-
-[[Installer Lighttpd, Django et Couchdb sur un Sheeva Plug]]
-
-[[Questions en suspend]]
-
-[[Questions techniques en suspend]]
