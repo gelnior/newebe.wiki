@@ -7,6 +7,7 @@ NB : Cette installation suppose que vous n'avez pas déjà un serveur web utilis
 * Couchdb >= 0.11.0
 * Coucdbkit >= 0.4.8
 * Tornado >= 1.2.0
+* Markdown >= 2.0.0
 
 **Installation**
 
@@ -16,7 +17,7 @@ NB : Cette installation suppose que vous n'avez pas déjà un serveur web utilis
 
 Via easy_install installer couchdbkit, django et tornado :
 
-    easy_install couchdbkit django tornado
+    easy_install couchdbkit django tornado markdown
 
 2) Rappatrier le projet  Newebe depuis *Github* :
 
