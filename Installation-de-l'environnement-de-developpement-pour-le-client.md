@@ -27,9 +27,13 @@ Pour enfin installer coffe-script :
 
     npm install coffe-script
 
-et cake, l'outil gérant la compilation :
+Cake, l'outil gérant la compilation :
 
     npm install cake
+
+et Uglifyjs le minifier de code javascript :
+
+    npm install uglifyjs
 
 ### Installation Stylus
 
@@ -42,6 +46,10 @@ Stylus permet de générer les fichiers CSS, il est nécessaire de l'installer p
 Une fois Coffee-script installé, vous pouvez modifier les sources. Pour que vous modifications s'appliquent, il suffit de lancer le script de build (le Cakefile) par la commande suivante depuis le répertoire du module concerné :
 
     cake build 
+
+Pour que le build se lance automatiquement après chaque modification des sources, il faut invoquer la commande :
+ 
+    cake watch
 
 Pour convertir un fichier .styl en .css il faut appeler stylus sur ce fichier, par exemple :
 
