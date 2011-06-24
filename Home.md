@@ -11,6 +11,8 @@ Newebe = new web + newbe
 
 Prononciation : néouèb ou néouébi au choix !
 
+[[Roadmap]]
+
 ## Motivations
 [[Pourquoi un réseau social décentralisé ?|Pourquoi un reseau decentralise]]
 
@@ -29,8 +31,6 @@ Prononciation : néouèb ou néouébi au choix !
 [[Scénario d'utilisation|Scenario d'utilisation]]
 
 [[Gestion des contacts]]
-
-[[Roadmap]]
 
 ### Applications
 
