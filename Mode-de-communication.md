@@ -3,8 +3,8 @@
 ### Fonctionnement
 
 * Lorsqu'un newebe effectue une opération il la transmet à tout ses contacts autorisés : newebe génère une requête par contact. Done
-* S'il ne répond toujours pas l'envoi de l'information à ce newebe est annulé. Done
-* Quand une document à communiquer est créée un document Activité est créé.  Done
+* S'il ne répond pas l'envoi de l'information à ce newebe est annulé. Done
+* Quand un document à transmettre est créé un document Activité est créé.  Done
 * Si une erreur se produit lors de l'envoi à un contact, elle est renseignée au niveau de l'activité précédemment créée. Done
 * Quand un newebe reçoit un document d'un autre Newebe, un document Activité est créé. Done
 * Un newebe qui démarre demande à tout ses contacts les informations publiées depuis sa dernière requête (synchronisation). TODO
