@@ -7,6 +7,8 @@ Voici les technos et logiciels utilisés par Newebe :
 * **Javascript** : pour développer la partie client (interface web).
 * **Coffee Script** : pour coder en javascript plus facilement
 * **Stylus** : pour coder les feuilles de style plus facilement
+* **Cake** : pour générer un unique fichier javascript
+* **UglifyJS** : pour optimiser la taille du code javascript
 
 **Bibliothèques Javascript**
 
