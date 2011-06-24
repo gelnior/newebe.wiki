@@ -2,7 +2,7 @@ Voici les technos et logiciels utilisés par Newebe :
 
 **Logiciels**
 
-* **Tornado** : serveur web gérer l'accès aux données du newebe, les envois de requêtes à d'autres Newebes et l'affichage temps réel dans le navigateur.
+* **Tornado** : serveur web pour gérer l'accès aux données du newebe, les envois de requêtes à d'autres Newebes et l'affichage temps réel dans le navigateur.
 * **Couchdb** : base de données légère non relationelle réplicable facilement et partitionnable facilement et gérant bien le versionnement. 
 * **Javascript** : pour développer la partie client (interface web).
 * **Coffee Script** : pour coder en javascript plus facilement
