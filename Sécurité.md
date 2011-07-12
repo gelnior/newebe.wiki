@@ -7,7 +7,7 @@ N'hésitez pas à remplir cette section pour toute proposition !
 
 Le mot de passe du propriétaire est enregistré en SHA-224.
 
-Lorsqu'un utilisateur s'authentifie, le mot de passe transmis est converti en SHA-224 et comparé à la chaîne enregistré.
+Lorsqu'un utilisateur s'authentifie, le mot de passe transmis est converti en SHA-224 et comparé à la chaîne enregistrée.
 
 ## FOAF + SSL TODO
 
