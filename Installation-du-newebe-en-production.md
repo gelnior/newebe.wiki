@@ -3,7 +3,6 @@ NB : Cette installation suppose que vous n'avez pas déjà un serveur web utilis
 **Dépendances**
 
 * Python >= 2.6
-* Django >= 1.2
 * Couchdb >= 0.11.0
 * Coucdbkit >= 0.4.8
 * Tornado >= 1.2.0
@@ -11,13 +10,13 @@ NB : Cette installation suppose que vous n'avez pas déjà un serveur web utilis
 
 **Installation**
 
-1) Installer les packages suivants : 
+1) Installer les packages suivants (Git, Python et Couchdb): 
 
     python python-setuptools python-pycurl python-daemon couchdb git
 
-Via easy_install installer couchdbkit, django et tornado :
+Via easy_install installer couchdbkit, markdown et tornado :
 
-    easy_install couchdbkit django tornado markdown
+    easy_install couchdbkit tornado markdown
 
 2) Rappatrier le projet  Newebe depuis *Github* :
 
