@@ -1,4 +1,4 @@
-# Newebe : partager librement et sûrement
+# Newebe : se sentir libre partager
 
 ## Pour commencer
 Newebe est un projet de prototypage de plateforme sociale décentralisée. Qu'est ce qu'une plateforme sociale décentralisée ? C'est simplement une application web servant de portail à d'autres applications webs (réseau social, travail collaboratif, outils personnels...). Celle ci a pour particularité d'être installée chez vous (en tant que serveur), d'être accessible depuis n'importe où et de permettre à ces applications d'envoyer des messages à d'autres applications installées sur d'autres serveurs Newebe.
