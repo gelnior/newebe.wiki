@@ -33,7 +33,7 @@ Cake, l'outil gérant la compilation :
 
 et Uglifyjs le minifier de code javascript :
 
-    npm install uglifyjs
+    npm install uglify-js
 
 ### Installation Stylus
 
