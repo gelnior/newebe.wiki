@@ -19,7 +19,7 @@ Pas de tabulation, seulement des espaces.
 
 Framework de test Python : **Lettuce** 
 
-Framework de test Javascript : **A définir**
+Framework de test Javascript : **Jasmine**
 
 Framework de documenation Python : **Sphynx**
 
