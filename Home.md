@@ -33,7 +33,6 @@ Prononciation : néouèb ou néouébi au choix !
 [[Scénario d'utilisation|Scenario d'utilisation]]
 
 [[Gestion des contacts]]
-
 ### Applications
 
 [[Microblog]]
