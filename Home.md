@@ -1,3 +1,5 @@
+[[French wiki]]
+
 # Newebe : se sentir libre de partager
 
 ## Pour commencer
