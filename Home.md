@@ -1,6 +1,6 @@
 # Feel free to share
 
-[[French wiki]]
+[[French wiki]] (more infos)
 
 ## Newebe is a distributed social network.
  
