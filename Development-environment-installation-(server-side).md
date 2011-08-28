@@ -1,6 +1,6 @@
 For Ubuntu 11.4 
 
-**Dépendances**
+**Dependencies**
 
 * python >= 2.6
 * django >= 1.2
@@ -13,27 +13,27 @@ For Ubuntu 11.4
 
 **Installation**
 
-1) Installer les packages suivants :
+1) Install following packages :
 
     python python-setuptools python-pycurl python-daemon couchdb git
 
-Via easy_install installer couchdbkit, django et tornado :
+Via easy_install install Couchdbkit, Django, Tornado, Markdown, Lettuce and Lxml :
 
-    easy_install couchdbkit django tornado markdown lettuce
+    easy_install couchdbkit django tornado markdown lettuce lxml
 
-2) Rappatrier le projet Newebe depuis Github :
+2) Get Newebe project from Github :
 
     git clone git://github.com/gelnior/newebe.git
 
-3) Se placer dans le répertoire Newebe et lancer la commande suivante pour que la base de données soit configurée automatiquement :
+3) In Newebe directory lauch following command to build tables inside DB:
 
     python syncdb.py
  
-4) Mettre à jour le fichier settings.py si vous souhaitez changer le port ou le nom de la base de données utilisée. Pour cela modifier les variables : *TORNADO_PORT* et *COUCHDB_DB_NAME*. Par défaut le port est 8000 et la base de données est newebe.
+4) Update settings.py si vous souhaitez if you need to change port and DB name. For that change the constants : *TORNADO_PORT* et *COUCHDB_DB_NAME*. Default port is 8000 and default DB is *newebe*.
 
-5) Donner la valeur *True* à la variable *DEBUG* du fichier *settings.py*.
+5) Set *DEBUG* constant as *True* in *settings.py*.
 
-6) Démarrer le serveur :
+6) Run server:
 
-python newebe_server.py
+    python newebe_server.py
 
