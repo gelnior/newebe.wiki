@@ -21,3 +21,12 @@ Newebe = new web + newbe
 [[Development environment installation (server side)]]
 
 [[Development environment installation (client side)]]
+
+
+### Specifications ###
+
+[[Contact]]
+
+[[Microposts]]
+
+[[Notes]]
