@@ -9,8 +9,8 @@ Aucune date n'est fournie ici. En effet, je ne peux pas m'engager sur la réalis
 * Tests en conditions réels (plusieurs ordinateurs distants) ; Done
 * Implémentation de l'authentification ; Done
 * Réalisation d'une application permettant d'enregistrer des notes ; Done
-* Permettre d'attacher des notes aux messages courts de manière générique (une note pourrait être remplacée par une photo) ; WIP
-* Réaliser une fonctionnalité de synchronisation pour récupérer les données quand le serveur est coupé ; WIP
+* Réaliser une fonctionnalité de synchronisation pour récupérer les données quand le serveur est coupé ; Done
+* Permettre d'attacher des notes aux messages courts de manière générique (une note pourrait être remplacée par une photo) ; 
 * Développement du script d'installation ;
 * Traduire le wiki en anglais ;
 * Bilan ;
