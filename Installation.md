@@ -1,0 +1,47 @@
+Installation
+Dependencies
+
+    * Python > 2.6
+    * Django >= 1.2
+    * Couchdb >= 0.11.0
+    * Coucdbkit >= 0.4.8
+    * Tornado >= 1.2.0
+    * Pycurl >= 1.0.0
+    * Daemon >= 1.0.0
+    * Markdown >= 2.0.0
+
+Procedure
+
+step 1 Install following packages (Git, Python & tools and CouchDB) :
+
+ python python-setuptools python-pycurl python-daemon couchdb git
+
+Via easy_install install couchdbkit, markdown and tornado :
+
+ easy_install couchdbkit tornado markdown
+
+step 2 Get Newebe from Github or unpack the downloaded archive:
+
+  git clone git://github.com/gelnior/newebe.git 
+
+step 3 Ensure database is started, then in Newebe directory execute following command to configure database :
+
+  python syncdb.py
+
+step 4 Update deployment file (deploy/newebe) by changing NEWEBE_PATH and PIDFILE constants to make it point to your Newebe directory (pid file will be created at first startup).
+
+step 4 bis To change database name or port change constants sets in settings.py file : TORNADO_PORT and COUCHDB_DB_NAME. Default port is 8000 and default database name is newebe.
+
+step 5 Copy file deploy/newebe in the folder /etc/init.d/ then give it execution rights.
+
+  cp deploy/newebe /etc/init.d
+  chmod +x /etc/init.d/newebe
+
+step 6 Start Newebe server.
+
+  /etc/init.d/newebe start
+
+step 7 Check that everything is fine via your web browser : go to the URL http://localhost:port/ (remplace port by TORNADO_PORT value, default is 8000).
+Warning
+
+Newebe is in its early stage of development. For now, it is only a prototype without security features. Use it just for fun and don't expect reliability from it.
