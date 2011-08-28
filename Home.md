@@ -25,8 +25,8 @@ Newebe = new web + newbe
 
 ### Specifications ###
 
-[[Contact]]
+[[Contacts]]
 
-[[Microposts]]
+[[Microposts app]]
 
-[[Notes]]
+[[Notes app]]
