@@ -31,8 +31,6 @@ Uglifyjs the javascript minifier :
 
     npm install uglify-js
 
-**Installation Stylus**
-
 Stylus is the tool used by Newebe to write CSS. Its installation is needed too:
 
      npm install stylus
