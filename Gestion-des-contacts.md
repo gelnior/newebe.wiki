@@ -6,9 +6,6 @@ L'utilisateur peut :
 * Visualiser l'état de chaque contact 
 * Afficher les contacts en attente
 * Afficher les contacts à valider
-
-L'utilisateur pourra :
-
 * Renvoyer une demande de contact
 
 Les états de contacts sont :
