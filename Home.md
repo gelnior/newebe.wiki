@@ -37,6 +37,8 @@ Newebe = new web + newbe
 
 [[Hardware]]
 
-[[Architecture]]
+[[Software]]
+
+[[How it works]]
 
 [[Quality]]
