@@ -1,0 +1,9 @@
+The better way to use newebe is to set it up on a server. This will allow real-condition usage for real testing. To simplify it's better if you have a computer always up and connected to the web. For that we recommend low-consumption computers :
+
+* [[Sheevaplug|http://fr.wikipedia.org/wiki/SheevaPlug]]
+* [[Fit-PC|http://www.fit-pc.com/web/]]
+* [[EEE Box|http://event.asus.com/eeepc/microsites/eeebox/en/index.html]]
+* [[Efika MX|http://www.genesi-usa.com/products/efika]]
+* [[Excito B3|http://www.excito.com/bubba/products/overview.html]]
+
+
