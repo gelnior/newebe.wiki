@@ -32,3 +32,11 @@ Newebe = new web + newbe
 [[Microposts app]]
 
 [[Notes app]]
+
+### Developers ###
+
+[[Hardware]]
+
+[[Architecture]]
+
+[[Quality]]
