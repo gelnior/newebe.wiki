@@ -41,4 +41,9 @@ Newebe = new web + newbe
 
 [[How it works]]
 
+[[Communication]]
+
+[[Security]]
+
+
 [[Quality]]
