@@ -27,6 +27,8 @@ Newebe = new web + newbe
 
 [[Contacts]]
 
+[[Activities]]
+
 [[Microposts app]]
 
 [[Notes app]]
