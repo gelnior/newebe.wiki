@@ -1,6 +1,7 @@
 Activities logs all action done by user and its contacts.
 
 Logged activities:
+
 * micropost writing
 * micropost deletion
 * note creation
