@@ -1,4 +1,3 @@
-
 **Softwares**
 
 * **Tornado** : light web framework used to set up REST services of Newebe.
@@ -20,8 +19,8 @@
 
 **Python Libraries**
 
-* **daemon** : pour lancer le newebe en mode "daemon" (qui tourne en tâche de fond).
-* **couchdbkit** : interfaçage entre Couchdb et Python.
-* **restkit** : dépendance couchdbkit
-* **pycurl** : dépendance tornado
-* **markdown** : pour faire du rendu markdow côté serveur (dépendance temporaire)
+* **daemon** : to run Newebe as a daemon
+* **couchdbkit** : Couchdb "ORM"
+* **restkit** : couchdbkit dependency
+* **pycurl** : tornado dependency
+* **markdown** : for markdown rendering on server side
