@@ -1,4 +1,4 @@
-### How it works ###
+### How it works
 
 * When a something to share is posted to a Newebe, it sends an HTTP request to each contact of the newebe.
 * Every time an action that requires sharing is done, an activity is created.
@@ -7,7 +7,7 @@
 store error.
 * Newebe owner can claim for synchronization. When it occurs, it asks to each contact to resend all its data from last month.
 
-### Request format ### 
+### Request format
 
 Communications are based on REST principles. It uses HTTP protocol to carry data from one Newebe to one another. All data sent are written in JSON. Objects are sent one by one, each object have a field that tells which type of document it is and one field that contains author key (contact key).
 
