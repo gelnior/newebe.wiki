@@ -13,9 +13,9 @@ to each other.
 Client side architecture is based on Backbone JS framework :
 
 * Models allow to handle data locally. 
-* Model could have a View linked to it to display them efficiently in the UI.
+* Model could have a vView linked to it to display any instance of it efficiently in the UI.
 * A view for the whole application manages widgets, models and database interactions.
-* a router allow to make the app to have the right behavior when a route is written in the hashpart of the URL.
+* a router makes the app to have the right behavior when a route is written in the hashpart of the URL.
 
 ### Modules
 
