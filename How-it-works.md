@@ -1,6 +1,6 @@
 ### How it works
 
-* When a something to share is posted to a Newebe, it sends an HTTP request to each contact of the newebe.
+* When something to share is posted to a Newebe from the client, it sends an HTTP request to each contact of the newebe.
 * Every time an action that requires sharing is done, an activity is created.
 * If an error occurs while sharing, request is not resend. The error data are stored inside activity.
 * When an request is received, a corresponding activity is created. This kind of activity does not 
