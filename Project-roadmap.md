@@ -1,9 +1,8 @@
-
 **TODO**
 
 * Allow to attach a note to a micropost
 * Set a simple picture sharing app
-* Make a installation script
+* Make an installation script
 * Translate the French wiki in English
 * Make a new roadmap
 
