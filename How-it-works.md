@@ -47,7 +47,7 @@ To facilitate view building, server serves HTML pages for each application that 
 
 ### Newebe communications
 
-Le serveur sends requests to contacts and handles requests from contacts. When a request is received, it checks if contact key is listed in the trusted contact list then it handles it.
+Server sends requests to contacts and handles requests from contacts. When a request is received, it checks if contact key is listed in the trusted contact list then it handles it.
 
 ## Database
 
