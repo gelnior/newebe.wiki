@@ -29,27 +29,24 @@ Every application of Newebe has a separate code and can be considered as a modul
 
 ## Server
 
-Le serveur propose des webservices REST pour permettre aux autres newebes d'interagir et à n'importequel type de client d'accéder aux données.
+Server is a set a set of webservices that can be triggered via HTTP requests.
 
-### Appels client
+### Client requests
+ 
+This how client calls are processed : 
 
-Le serveur reçoit les requêtes clients :
+* Checks authentication through a cookie if needed.
+* Check if sent data are corrects.
+* If everything is OK, requested data are sent as response.
+* When something is created or modified (micropost posting, profile edition...), data are sent to trusted contacts.
 
-* Il vérifie leur validité.
-* Si tout va bien et que des données sont à créer il enregistre les données dans la base.
-* Transmet la réponse appropriée (erreur, succès, données réclamées...).
-* Envoie les informations aux contacts de confiance dans les cas de partage : publication d'un post, changement de profil...
+### HTML Pages
 
-Il gère aussi les requêtes de type "long polling" pour permettre de gérer l'affichage en temps réel des données dans l'interface web.
+To facilitate view building, server serves HTML pages for each application that just contains the layout. Data are filled via client code. So pages are rendered in two times, layout rendering from server template and data displaying through client.
 
-### Page HTML 
+### Newebe communications
 
-Il fournit aussi les pages HTML principales de l'application. Celles ci possèdent les widgets de base (champs textes, liens...) et le layout. Le contenu est rempli dynamiquement par la partie client qui le fera une fois les données récupérées. 
-Ainsi l'affichage d'une application se fait en deux temps : le rappatriement de l'ossature de la page, puis le rappatriement des données.
-
-### Appels depuis un autre serveur Newebe
-
-Le serveur réceptionne les appels des autres Newebes : notamment pour la création, la modification et la suppression de documents.
+Le serveur sends requests to contacts and handles requests from contacts. When a request is received, it checks if contact key is listed in the trusted contact list then it handles it.
 
 ## Database
 
