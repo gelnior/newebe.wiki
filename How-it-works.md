@@ -51,20 +51,10 @@ Ainsi l'affichage d'une application se fait en deux temps : le rappatriement de 
 
 Le serveur réceptionne les appels des autres Newebes : notamment pour la création, la modification et la suppression de documents.
 
-## Base de données 
+## Database
 
-La base de données se base sur des documents et des fonctions. Grossièrement résumé, chaque table est construite par deux fonctions :
-
-* La fonction map pour lister les éléments et les ordonner.
-* La fonction reduce pour réaliser des agrégats.
-
-Chaque table renvoie des listes de documents ainsi décrites au format JSON.
-
-Tous les accès à la base se font via l'API Couchdbkit. Couchdbkit se comporte comme une sorte d'ORM qui permet de décrire son modèle de données, de réaliser toutes les opérations habituelles sur un objet (création, modification et suppression) et de récupérer les résultats des tables en appliquant quelques paramètres (nombre de lignes renvoyées, conditions...).
-
-Couchdb offre également des fonctionnalités de réplications et de notifications de changement non exploitées aujourd'hui mais qui auront leur intérêt plus tard (ex: synchronisation avec un téléphone).
-
-Il est très difficile de résumer Couchdb en quelques lignes. Voici deux liens offrant plus d'informations :
+Database is handled by CouchdDB. It is a document database (NoSQL) that stores data as document (JSON objects). It is schema free. Each table is built with two javascripts function. Couchdbkit a python library, allows to access to DB like with an ORM. I could write a lot about Couchdb and Couchdbkit so I prefer to send you to their documenation. Newebe uses both of them in a very simple way. 
 
 * [[Livre Couchdb|http://guide.couchdb.org/]] 
 * [[Aide Couchdbkit Django|http://couchdbkit.org/docs/django-extension.html]]
+
