@@ -51,7 +51,11 @@ Server sends requests to contacts and handles requests from contacts. When a req
 
 ## Database
 
-Database is handled by CouchdDB. It is a document database (NoSQL) that stores data as document (JSON objects). It is schema free. Each table is built with two javascripts function. Couchdbkit a python library, allows to access to DB like with an ORM. I could write a lot about Couchdb and Couchdbkit so I prefer to send you to their documenation. Newebe uses both of them in a very simple way. 
+Database is handled by CouchdDB. It is a document database (NoSQL) that stores data as document (JSON objects). It is schema free. Each table is built with two javascripts function. 
+
+Couchdbkit a python library, allows to access to DB like with an ORM. 
+
+Newebe uses both Couchd and Couchdbkit in a very simple way, but I could write a lot about Couchdb and Couchdbkit so I prefer to give you the link to their documentation. 
 
 * [[Livre Couchdb|http://guide.couchdb.org/]] 
 * [[Aide Couchdbkit Django|http://couchdbkit.org/docs/django-extension.html]]
