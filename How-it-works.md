@@ -3,7 +3,7 @@
 * Client is in the browser.
 * Asynchronous web server handles request from client and communicate with contact newebes.
 * Server actions are available through REST web services.
-* Communications between Newebes node are based on REST principles.
+* Communications between Newebes node are also based on REST principles.
 * A document database stores the data.
 * Every data is represented by a document. Newebes communicates each other by sending documents directly
 to each other.
