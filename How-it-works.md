@@ -2,6 +2,7 @@
 
 * Client is in the browser.
 * Asynchronous web server handles request from client and communicate with contact newebes.
+* Server actions are available through REST web services.
 * Communications between Newebes node are based on REST principles.
 * A document database stores the data.
 * Every data is represented by a document. Newebes communicates each other by sending documents directly
@@ -18,16 +19,15 @@ Client side architecture is based on Backbone JS framework :
 
 ### Modules
 
-Un module principale permet de gérer le compte utilisateur et d'accéder aux autres application via un menu situé en haut de la page. Lorsqu'on passe d'un onglet à un autre, si le module correspondant n'a pas été chargé, la page le contenant est rappatriée depuis le serveur puis affichée. Si elle est déjà chargée, elle est simplement affichée tandis que la page précédente est masquée.
+Every application of Newebe has a separate code and can be considered as a module. 
 
-Chaque page d'application est gérée par un module spécifique. Les modules clients sont : 
+* Platform: A module wrapping all other allowing to browse applications via a menu.
+* Profile: handles profile data.
+* Contact: to manage contacts.
+* News: to publish microposts.
+* Activities: To display activities from newebe owner and its contacts. Allow to launch synchronization process.
 
-* Profile : pour gérer les informations du profil : nom, URL et description.
-* Contact : pour ajouter et supprimer des contacts.
-* News : Pour publier des micro posts.
-* Activities : Pour afficher l'activité du propriétaire du newebe et de ses contacts.
-
-## Serveur
+## Server
 
 Le serveur propose des webservices REST pour permettre aux autres newebes d'interagir et à n'importequel type de client d'accéder aux données.
 
