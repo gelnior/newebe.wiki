@@ -7,6 +7,7 @@
 **Indentation**
 
 Coffeescript code: 2 spaces
+
 Python code: 4 spaces 
 
 No tabulation, only spaces
