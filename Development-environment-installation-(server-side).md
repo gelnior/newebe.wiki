@@ -6,7 +6,7 @@ For Ubuntu 11.4
 * django >= 1.2
 * couchdb >= 0.11.0
 * coucdbkit >= 0.4.8
-* tornado >= 1.2.0
+* tornado >= 2.0.0
 * markdown >= 2.0.0
 * lettuce >= 0.1.9 (tests)
 * lxml >= 2.2.0 (tests)
