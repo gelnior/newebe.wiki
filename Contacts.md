@@ -10,7 +10,7 @@ User can :
 
 Contact states are :
 
-* Trusted : conctact has been approbed
+* Trusted : conctact has been approved
 * Waiting for approbation : contact waits that Newebe owner accepts its request
 * Waiting : Newebe owner waits for that contacts accepts its request
 * Error : Technical errors occured, request failed
