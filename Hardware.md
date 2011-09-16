@@ -1,4 +1,4 @@
-The better way to use newebe is to set it up on a server. This will allow real-condition usage for real-life testing. To simplify it's better if you have a computer always up and connected to the web. For that we recommend  a low-consumption computers :
+The better way to use newebe is to set it up on a server. This will allow real-condition usage for real-life testing. To simplify it's better if you have a computer always up and connected to the web. For that we recommend  a low-consumption computer :
 
 * [[Sheevaplug|http://fr.wikipedia.org/wiki/SheevaPlug]]
 * [[Fit-PC|http://www.fit-pc.com/web/]]
