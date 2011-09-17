@@ -13,7 +13,7 @@
 
 **step 1** Install following packages (Git, Python & tools and CouchDB):
 
-    python python-setuptools python-pycurl python-daemon couchdb git
+    apt-get install python python-setuptools python-pycurl python-daemon couchdb git
 
 Via easy_install install couchdbkit, markdown and tornado:
 
