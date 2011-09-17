@@ -12,7 +12,7 @@ NB : Cette installation suppose que vous n'avez pas déjà un serveur web utilis
 
 1) Installer les packages suivants (Git, Python et Couchdb): 
 
-    python python-setuptools python-pycurl python-daemon couchdb git
+    apt-get install python python-setuptools python-pycurl python-daemon couchdb git
 
 Via easy_install installer couchdbkit, markdown et tornado :
 
@@ -32,6 +32,7 @@ Via easy_install installer couchdbkit, markdown et tornado :
 
 5) Copier le fichier deploy/newebe dans le dossier /etc/init.d/ et lui donner les droits en exécution
 
+    cp deploy/newebe /etc/init.d
     chmod +x /etc/init.d/newebe
 
 6) Démarrer le serveur newebe.
