@@ -6,7 +6,9 @@
  
 *Why distributed?* 
 
-This means that data you share are directly sent to your contacts and that you host all your data yourself. Because Newebe is setup on a server you host at your home (a very small computer with no screen), everything you make with Newebe is kept inside it and not sent to a third-party. 
+Social networks like we know, store all our data and shape the way we interact each other. A real network does not need that someone checks what you send before giving it to your friend. Newebe is the opposite, it is real network, it looks like a real spider web : each people directly talk to each other without barrier, without spies or any censorship. 
+
+This means that data you share are directly sent to your contacts and that you host all your data yourself. Because Newebe is setup on a server you host at your home (a very small computer with no screen), everything you make with Newebe is kept inside it and not sent to a third-party. Your privacy is safe.
 
 *Why this name?*
 
