@@ -14,6 +14,8 @@ This means that data you share are directly sent to your contacts and that you h
 
 Newebe = new web + newbe
 
+![Distributed vs Centralized](http://gelnior.files.wordpress.com/2010/12/network.gif?w=420&h=314)
+
 ###[[Project Roadmap]]###
 
 ### Installation ###
