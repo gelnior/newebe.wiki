@@ -40,7 +40,8 @@ Via easy_install install couchdbkit, markdown and tornado:
 
     /etc/init.d/newebe start
 
-**step 7** Check that everything is fine via your web browser : go to the URL http://localhost:port/ (remplace port by TORNADO_PORT value, default is 8000).
-Warning
+**step 7** Check that everything is fine via your web browser : go to the URL http://localhost:port/ (replace port by TORNADO_PORT value, default is 8000).
+
+###Warning###
 
 Newebe is in its early stage of development. For now, it is only a prototype without security features. Use it just for fun and don't expect reliability from it.
