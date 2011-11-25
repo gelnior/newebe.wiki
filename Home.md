@@ -37,6 +37,8 @@ Newebe = new web + newbe
 
 [[Notes app]]
 
+[[Pictures app]]
+
 ### Developers ###
 
 [[Hardware]]
