@@ -1,13 +1,13 @@
 **TODO**
 
 * Allow to attach a note to a micropost
-* Set a simple picture sharing app
 * Make an installation script
 * Make a new roadmap
 
 **Done**
 
 * Micropost sharing app
+* Picture sharing app
 * Authentication and owner registration
 * Contact management app
 * Real time posting display
