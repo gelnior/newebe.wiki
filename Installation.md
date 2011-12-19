@@ -8,6 +8,7 @@
 * Pycurl >= 1.0.0
 * Daemon >= 1.0.0
 * Markdown >= 2.0.0
+* PIL >= 1.1.6
 
 ###Procedure###
 
