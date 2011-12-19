@@ -118,13 +118,13 @@
 
 /notes/([0-9a-z]+)/html/
 
-# Synchronization
+### Synchronization
 
 /synchronize/
 
 /synchronize/contact/
 
-# Pictures
+### Pictures
 
 /pictures/
 
