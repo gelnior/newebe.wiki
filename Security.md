@@ -16,7 +16,7 @@ Database could be encrypted and setup to be more secure.
 
 idea => description : http://www.w3.org/wiki/Foaf%2Bssl
 
-## Mailing lists discussions
+## Mailing lists discutions
 
 > What exists now :
 > * Newebe is based on Tornado, so it herits from its security features.
