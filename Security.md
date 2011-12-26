@@ -101,6 +101,7 @@ we might use to create trust in Newebe. FOAF+SSL is one such method,
 and probably a good one to adopt. There are others.
 
 Here is my recommended course of action for the near future:
+
 * If no cert is specified in settings.py, Newebe can make one with
 ssh-keygen and store it in the DB or in a file.
 * Change the code so that all connections made by Newebe are HTTPS
