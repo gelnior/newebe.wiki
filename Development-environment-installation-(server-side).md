@@ -16,11 +16,11 @@ For Ubuntu 11.4
 
 1) Install following packages :
 
-    python python-setuptools python-pycurl python-daemon python-imaging couchdb git
+    python python-setuptools python-pip python-pycurl python-daemon python-imaging couchdb git
 
 Via easy_install install Couchdbkit, Django, Tornado, Markdown, Lettuce and Lxml :
 
-    easy_install couchdbkit django tornado markdown lettuce lxml
+    pip install couchdbkit django tornado markdown lettuce lxml
 
 2) Get Newebe project from Github :
 
