@@ -21,10 +21,6 @@ idea => description : http://www.w3.org/wiki/Foaf%2Bssl
 > What exists now :
 > * Newebe is based on Tornado, so it herits from its security features.
 > http://www.tornadoweb.org/
-Okay. I'm not familiar with Tornado, and my Python is weak, but I'll
-look into its code/docs as needed. I don't have lots of time to commit
-to Newebe, but I'd like to offer advice that is easy for me to offer
-without too much effort on my part.
 
 > * Password of Newebe owner is encrypted inside database.
 Not that that matters much, since the password is passed over an
@@ -45,10 +41,6 @@ for an attacker to obtain access.
 Yes, but again, it is sent in the clear, so the key is leaked, and an
 attacker has access to this.
 
-> NB : As you can see, Newebe is far to be safe.
-Yup. Above, I'm making clear where some of the insecurities are. I
-know that you know. But, for the sake of the wider discussion, I'm
-making plain some of the issues.
 
 > What we could explore and do :
 >
