@@ -14,11 +14,11 @@
 
 **step 1** Install following packages (Git, Python & tools and CouchDB):
 
-    apt-get install python python-setuptools python-pycurl python-daemon python-imaging couchdb git
+    apt-get install python python-setuptools python-pip python-pycurl python-daemon python-imaging couchdb git
 
 Via easy_install install couchdbkit, markdown and tornado:
 
-    easy_install couchdbkit tornado markdown
+    pip install couchdbkit tornado markdown
 
 **step 2** Get Newebe from Github or unpack the downloaded archive:
 
