@@ -1,6 +1,6 @@
 Client side is written in Coffeescript, a language that need to be converted to javascript to work well. This need a compilation time. Compilation is handled via a kind of makefile called Cakefile. It needs a software called cake to run. So Coffeescript compiler and Cake are both needed. Moreover we are going to use two more tools: stylus to write CSS in an easier way and Uglifyjs to optimize produced javascript. All these tools need node.js to run. 
 
-**Installation Coffee Script**
+**Coffee Script Installation**
 
 First install git :
 
@@ -35,7 +35,7 @@ Stylus is the tool used by Newebe to write CSS. Its installation is needed too:
 
      npm install stylus
 
-###Utilisation###
+###Usage###
 
 Once installation is done, you can start modifying source code. To see changes you just have to run the build file with the following command in the folder of the application you work on:
 
