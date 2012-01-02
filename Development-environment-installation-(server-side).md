@@ -30,7 +30,8 @@ Via easy_install install Couchdbkit, Django, Tornado, Markdown, Lettuce and Lxml
 
     python syncdb.py
  
-4) Update settings.py si vous souhaitez if you need to change port and DB name. For that change the constants : *TORNADO_PORT* et *COUCHDB_DB_NAME*. Default port is 8000 and default DB is *newebe*.
+4) Update settings.py if you need to change port and DB name. For that change the constants : *TORNADO_PORT* et *COUCHDB_DB_NAME*. Default port is 8000 and default DB is *newebe*.
+The last constant to set is *TIMEZONE*, it is mandatory to have correctly displayed times. Here is the list of available timezones.
 
 5) Set *DEBUG* constant as *True* in *settings.py*.
 
