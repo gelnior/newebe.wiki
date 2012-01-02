@@ -32,6 +32,8 @@ Via easy_install install couchdbkit, markdown and tornado:
 
 **step 4 bis** To change database name or port change constants sets in settings.py file : TORNADO_PORT and COUCHDB_DB_NAME. Default port is 8000 and default database name is newebe.
 
+**step 4 ter** Timezone is set via the settings file. You must change the TIMEZONE value by your timezone. Here is the list of [[available timezones]].
+
 **step 5** Copy file deploy/newebe in the folder /etc/init.d/ then give it execution rights.
 
     cp deploy/newebe /etc/init.d
