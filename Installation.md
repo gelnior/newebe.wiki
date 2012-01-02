@@ -9,6 +9,7 @@
 * Daemon >= 1.0.0
 * Markdown >= 2.0.0
 * PIL >= 1.1.6
+* pytz
 
 ###Procedure###
 
@@ -18,7 +19,7 @@
 
 Via easy_install install couchdbkit, markdown and tornado:
 
-    pip install couchdbkit tornado markdown
+    pip install couchdbkit tornado markdown pytz
 
 **step 2** Get Newebe from Github or unpack the downloaded archive:
 
