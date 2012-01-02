@@ -8,6 +8,7 @@ For Ubuntu 11.4
 * coucdbkit >= 0.4.8
 * tornado >= 2.0.0
 * markdown >= 2.0.0
+* pytz
 * PIL >= 1.1.6
 * lettuce >= 0.1.9 (tests)
 * lxml >= 2.2.0 (tests)
@@ -20,7 +21,7 @@ For Ubuntu 11.4
 
 Via easy_install install Couchdbkit, Django, Tornado, Markdown, Lettuce and Lxml :
 
-    pip install couchdbkit django tornado markdown lettuce lxml
+    pip install couchdbkit django tornado markdown lettuce lxml pytz
 
 2) Get Newebe project from Github :
 
