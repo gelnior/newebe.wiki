@@ -6,13 +6,13 @@
 
 **Done**
 
-* Micropost sharing app
 * Picture sharing app
+* Translate the French wiki in English
+* Synchronization feature to allow Newebe to not be on all the time.
 * Authentication and owner registration
-* Contact management app
-* Real time posting display
 * Tests with long-distantce Newebe
 * Newebe.org website 
 * Notes management app
-* Synchronization feature to allow Newebe to not be on all the time.
-* Translate the French wiki in English
+* Real time posting display
+* Micropost sharing app
+* Contact management app
