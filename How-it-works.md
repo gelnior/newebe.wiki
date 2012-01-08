@@ -25,6 +25,7 @@ Every application of Newebe has a separate code and can be considered as a modul
 * Profile: handles profile data.
 * Contact: to manage contacts.
 * News: to publish microposts.
+* Pictures: to publish pictures.
 * Notes: to write personal notes.
 * Activities: To display activities from newebe owner and its contacts. Allow to launch synchronization process.
 
