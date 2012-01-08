@@ -31,7 +31,7 @@ Every application of Newebe has a separate code and can be considered as a modul
 
 ## Server
 
-Server is a set of webservices that can be triggered via HTTP requests.
+Server is a set of resources that can be triggered via HTTP requests.
 
 ### Client requests
  
