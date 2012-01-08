@@ -16,6 +16,8 @@
 * **Backbone.js** : MVC-like framework to build more maintanable applications.
 * **Underscore.js** : easier list manipulation and template rendering (backbone.js dependency).
 * **json2.js** : easier JSON handling (backbone.js dependency).
+* **showdonw** : for markdown rendering on client side
+* **fileuploader** : for picture uploading
 
 **Python Libraries**
 
@@ -24,3 +26,5 @@
 * **restkit** : couchdbkit dependency
 * **pycurl** : tornado dependency
 * **markdown** : for markdown rendering on server side
+* **pil** :  for image manipulation
+* **pytz** : needed to have correct time zones
