@@ -1,7 +1,7 @@
 **Softwares**
 
 * **Tornado** : light web framework used to set up REST services of Newebe.
-* **Couchdb** : light Document database (NoSQL). 
+* **Couchdb** : light document database (NoSQL). 
 * **Javascript** : client is in the browser.
 * **Coffee Script** : allow easier javascript development with a lighter syntax.
 * **Stylus** : allow easier CSS development with a lighter syntax.
