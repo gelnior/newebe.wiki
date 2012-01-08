@@ -56,8 +56,8 @@ Database is handled by CouchdDB. It is a document database (NoSQL) that stores d
 
 Couchdbkit a python library, allows to access to DB like with an ORM. 
 
-Newebe uses both Couchd and Couchdbkit in a very simple way, but I could write a lot about Couchdb and Couchdbkit so I prefer to give you the link to their documentation. 
+Newebe uses both Couchd and Couchdbkit in a very simple way. I could write a lot about Couchdb and Couchdbkit, so I prefer to give you the link to their documentation. 
 
-* [[Livre Couchdb|http://guide.couchdb.org/]] 
-* [[Aide Couchdbkit Django|http://couchdbkit.org/docs/django-extension.html]]
+* [[Couchdb Book|http://guide.couchdb.org/]] 
+* [[Couchdbkit Doc|http://couchdbkit.org/docs/]]
 
