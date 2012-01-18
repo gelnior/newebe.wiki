@@ -8,6 +8,12 @@ Newebe owner password is encrypted with SHA-224.
 
 When an user logs in, the given password is converted with SHA-224 then compared to stored one.
 
+### Remarks from Steve Weis
+Don't write your own password checks. Try to use something that's built into a framework like, for example, Django.
+
+Dictionary problem : that you are just hashing a password to store it. If someone gets the local DB, they can quickly try a dictionary of common passwords and see which ones match. Read this:
+http://codahale.com/how-to-safely-store-a-password/
+
 ## Database
  
 Database could be encrypted and setup to be more secure.
