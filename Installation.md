@@ -1,7 +1,6 @@
 ###Dependencies###
 
 * Python > 2.6
-* Django >= 1.2
 * Couchdb >= 0.11.0
 * Coucdbkit >= 0.4.8
 * Tornado >= 2.0.0
