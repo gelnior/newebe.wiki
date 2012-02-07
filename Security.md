@@ -14,6 +14,10 @@ Don't write your own password checks. Try to use something that's built into a f
 Dictionary problem : that you are just hashing a password to store it. If someone gets the local DB, they can quickly try a dictionary of common passwords and see which ones match. Read this:
 http://codahale.com/how-to-safely-store-a-password/
 
+### Secured cookie
+
+Tornado stores a secured cookie to keep the connection alive. This rely on a key set in the settings file. Actually this key is the same for all Newebe, which is bad.
+
 ## Database
  
 Database could be encrypted and setup to be more secure.
