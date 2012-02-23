@@ -21,19 +21,19 @@ Then we will use the node package management tool called npm :
 
 With npm install Coffeescript :
 
-    npm install coffe-script
+    npm install -g coffe-script
 
 Cake, compilation tool :
 
-    npm install cake
+    npm install -g cake
 
 Uglifyjs the javascript minifier :
 
-    npm install uglify-js
+    npm install -g uglify-js
 
 Stylus is the tool used by Newebe to write CSS. Its installation is needed too:
 
-     npm install stylus
+     npm install -g stylus
 
 ###Usage###
 
