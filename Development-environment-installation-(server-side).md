@@ -16,7 +16,8 @@ For Ubuntu 11.4
 
 1) Install following packages :
 
-    python python-setuptools python-pip python-pycurl python-daemon python-imaging couchdb git
+    python python-setuptools python-pip python-pycurl python-daemon python-imaging couchdb git openssl
+
 
 Via easy_install install Couchdbkit, Django, Tornado, Markdown, Lettuce and Lxml :
 
