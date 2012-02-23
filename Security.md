@@ -26,6 +26,10 @@ Database could be encrypted and setup to be more secure.
 
 idea => description : http://www.w3.org/wiki/Foaf%2Bssl
 
+## SSL
+ 
+Newbe is setup to handle only HTTPS request. At installation a certificate and a key are built then they are used to handle encrypted connection.
+
 ## Mailing lists discutions
 
 > What exists now :
