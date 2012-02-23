@@ -65,6 +65,13 @@ NB: The best way to deal with specific configuration is to set this variable in 
     sudo chmod 640 server.key
     sudo chown root:ssl-cert server.key
 
+**step 6 bis** Create your own secret cookie key with following command:
+
+    < /dev/urandom tr -dc A-Za-z0-9_ | head -c50
+
+and in *local_settings.py* put the result as string value of constant COOKIE_KEY
+
+    COOKIE_KEY = "61oETzKXQAGaYdkL5gEmGeJJFuYh7EQnp2XdTP1o/Vo="
 
 **step 7** Start Newebe server.
 
