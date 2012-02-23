@@ -10,11 +10,19 @@
 * PIL >= 1.1.6
 * pytz
 
+
+###Easy way (only Debian/Ubuntu)###
+
+Download and run installation script:
+
+    wget https://raw.github.com/gelnior/newebe/master/deploy/install_deb.sh
+    sh install_deb.sh
+
 ###Procedure###
 
 **step 1** Install following packages (Git, Python & tools and CouchDB):
 
-    apt-get install python python-setuptools python-pip python-pycurl python-daemon python-imaging couchdb git
+    apt-get install python python-setuptools python-pip python-pycurl python-daemon python-imaging couchdb git openssl
 
 Via easy_install install couchdbkit, markdown and tornado:
 
@@ -30,9 +38,18 @@ Via easy_install install couchdbkit, markdown and tornado:
 
 **step 4** Update deployment file (deploy/newebe) by changing NEWEBE_PATH and PIDFILE constants to make it point to your Newebe directory (pid file will be created at first startup).
 
-**step 4 bis** To change database name or port change constants sets in settings.py file : TORNADO_PORT and COUCHDB_DB_NAME. Default port is 8000 and default database name is newebe.
+**step 4 bis** To change database name or port change constants sets in local_settings.py file : TORNADO_PORT and COUCHDB_DB_NAME. Default port is 8000 and default database name is newebe. Time zone is set via the settings file. You must change the TIMEZONE value by your timezone. Here is the list of [[available timezones]].
 
-**step 4 ter** Time zone is set via the settings file. You must change the TIMEZONE value by your timezone. Here is the list of [[available timezones]].
+But the best way to do is to set this variable in a *local_settings.py* file.
+
+*local_settings.py* exemple:
+
+    TORNADO_PORT = 8000
+    COUCHDB_DB_NAME = "newebe"
+    DEBUG = True
+    TIMEZONE = "Europe/Paris"
+    COOKIE_KEY = "61oETzKXQAGaYdkL5gEmGeJJFuYh7EQnp2XdTP1o/Vo="
+
 
 **step 5** Copy file deploy/newebe in the folder /etc/init.d/ then give it execution rights.
 
