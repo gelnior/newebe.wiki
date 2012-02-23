@@ -16,7 +16,7 @@ http://codahale.com/how-to-safely-store-a-password/
 
 ### Secured cookie
 
-Tornado stores a secured cookie to keep the connection alive. This rely on a key set in the settings file. Actually this key is the same for all Newebe, which is bad.
+Tornado stores a secured cookie to keep the connection alive. This rely on a key set in the settings file. 
 
 ## Database
  
