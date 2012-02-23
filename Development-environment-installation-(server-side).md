@@ -16,7 +16,7 @@ For Ubuntu 11.4
 
 1) Install following packages :
 
-    python python-setuptools python-pip python-pycurl python-daemon python-imaging couchdb git openssl
+    apt-get install python python-setuptools python-pip python-pycurl python-daemon python-imaging couchdb git openssl
 
 
 Via easy_install install Couchdbkit, Django, Tornado, Markdown, Lettuce and Lxml :
@@ -31,8 +31,20 @@ Via easy_install install Couchdbkit, Django, Tornado, Markdown, Lettuce and Lxml
 
     python syncdb.py
  
-4) Update settings.py if you need to change port and DB name. For that change the constants : *TORNADO_PORT* et *COUCHDB_DB_NAME*. Default port is 8000 and default DB is *newebe*.
-The last constant to set is *TIMEZONE*, it is mandatory to have correctly displayed times. Here is the list of available timezones.
+**step 4** Set DEBUG constant to True in *settings.py* or *local_settings.py*
+
+**step 4 bis** To change database name or port change, you must modify your *settings.py* file by settings the following constants : TORNADO_PORT and COUCHDB_DB_NAME. Default port is 8000 and default database name is newebe. 
+Time zone is set in the same you. So if you want to set your own time zone, you must change the TIMEZONE constant value by your timezone. Here is the list of [[available timezones]].
+
+NB: The best way to deal with specific configuration is to set this variable in a filed called *local_settings.py* in the same directory as *settings.py*.
+
+*local_settings.py* exemple:
+
+    TORNADO_PORT = 8000
+    COUCHDB_DB_NAME = "newebe"
+    TIMEZONE = "Europe/Paris"
+    DEBUG = True
+    COOKIE_KEY = "61oETzKXQAGaYdkL5gEmGeJJFuYh7EQnp2XdTP1o/Vo="
 
 5) Set *DEBUG* constant as *True* in *settings.py*.
 
