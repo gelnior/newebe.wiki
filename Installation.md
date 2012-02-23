@@ -56,7 +56,16 @@ But the best way to do is to set this variable in a *local_settings.py* file.
     cp deploy/newebe /etc/init.d
     chmod +x /etc/init.d/newebe
 
-**step 6** Start Newebe server.
+
+**step 6** Create certificate for HTTPS and protect it. This will ask some questions, answer as you like:
+
+    sudo openssl genrsa -out ./server.key 1024
+    sudo openssl req -new -x509 -days 3650 -key ./server.key -out ./server.crt
+    sudo chmod 640 server.key
+    sudo chown root:ssl-cert server.key
+
+
+**step 7** Start Newebe server.
 
     /etc/init.d/newebe start
 
