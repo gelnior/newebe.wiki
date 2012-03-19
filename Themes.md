@@ -1,0 +1,1 @@
+Themes can be added by providing a CSS file to Newebe. For that simply put a file named *theme.css* in the directory *static/css/*.
