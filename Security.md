@@ -18,6 +18,10 @@ http://codahale.com/how-to-safely-store-a-password/
 
 Tornado stores a secured cookie to keep the connection alive. This rely on a key set in the settings file. 
 
+## Monkeysphere
+
+http://web.monkeysphere.info/
+
 ## Database
  
 Database could be encrypted and setup to be more secure.
