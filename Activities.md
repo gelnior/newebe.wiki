@@ -4,6 +4,8 @@ Logged activities:
 
 * micropost writing
 * micropost deletion
+* picture publishing
+* picture deletion
 * note creation
 * profile update
 
