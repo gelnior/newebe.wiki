@@ -129,4 +129,9 @@ encrypted, yet.
 * FOAF has certain requirements of the cert, but we should ignore
 these for now, and fix those issues later.
 
+## Other links
+
+http://blog.fiesta.cc/post/13896457582/three-simple-ways-to-improve-the-security-of-your-web?5174e500
+
+http://bytes.com/topic/python/answers/585011-aes256-pycrypto 
 
