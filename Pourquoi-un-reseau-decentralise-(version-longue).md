@@ -22,7 +22,7 @@ Si on regarde la topologie d’un réseau social, on remarque que c’est un gra
 
 [[http://gelnior.files.wordpress.com/2010/05/topologie_reseau_social.png]]
 
-Comparons cette topologie à celle fournie par les outils actuels. Aujourd’hui les réseaux sociaux sont disponibles via des serveurs centralisés. Hors, la topologie d’un réseau social via un serveur centralisé ressemble à une étoile. Ce qui ne correspond pas vraiment à la topologie initiale et implique deux défauts majeurs : d’une part cela constitue un goulot d’étranglement et d’autre part le serveur ne vit que par l’intervention d’un tiers. C’est ce deuxième point qui fait litige : le tiers peut filtrer et collecter toutes les informations transmises, en l’occurence nos données personnelles.
+Comparons cette topologie à celle fournie par les outils actuels. Aujourd’hui les réseaux sociaux sont disponibles via des serveurs centralisés. Or, la topologie d’un réseau social via un serveur centralisé ressemble à une étoile. Ce qui ne correspond pas vraiment à la topologie initiale et implique deux défauts majeurs : d’une part cela constitue un goulot d’étranglement et d’autre part le serveur ne vit que par l’intervention d’un tiers. C’est ce deuxième point qui fait litige : le tiers peut filtrer et collecter toutes les informations transmises, en l’occurence nos données personnelles.
 
 [[http://gelnior.files.wordpress.com/2010/05/topologie_client_serveur.png]]
 
