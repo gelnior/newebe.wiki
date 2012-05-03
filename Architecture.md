@@ -18,7 +18,7 @@ La partie client se base sur un mode MVC un peu biaisé :
 
 ### Organisation des modules
 
-Un module principale permet de gérer le compte utilisateur et d'accéder aux autres application via un menu situé en haut de la page. Lorsqu'on passe d'un onglet à un autre, si le module correspondant n'a pas été chargé, la page le contenant est rappatriée depuis le serveur puis affichée. Si elle est déjà chargée, elle est simplement affichée tandis que la page précédente est masquée.
+Un module principal permet de gérer le compte utilisateur et d'accéder aux autres application via un menu situé en haut de la page. Lorsqu'on passe d'un onglet à un autre, si le module correspondant n'a pas été chargé, la page le contenant est rappatriée depuis le serveur puis affichée. Si elle est déjà chargée, elle est simplement affichée tandis que la page précédente est masquée.
 
 Chaque page d'application est gérée par un module spécifique. Les modules clients sont : 
 
