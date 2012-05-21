@@ -1,11 +1,14 @@
 **TODO**
 
-* Allow to attach a note to a micropost
-* Make an installation script
-* Make a new roadmap
+* improve installation process
+* work on a share button
+* integration with diaspora
+* simple file sharing: authorize contacts to browse a directory of the server which hosts newebe.
 
 **Done**
 
+* Allow to attach a note and picture to a micropost
+* Make an installation script
 * Picture sharing app
 * Translate the French wiki in English
 * Synchronization feature to allow Newebe to not be on all the time.
