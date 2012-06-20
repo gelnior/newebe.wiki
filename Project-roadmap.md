@@ -1,9 +1,11 @@
 **TODO**
 
 * improve installation process
-* work on a share button
+* file sharing application (for creative commons stuff only)
+* contact tagging
+* content indexation
 * integration with diaspora
-* simple file sharing: authorize contacts to browse a directory of the server which hosts newebe.
+* work on a share button
 
 **Done**
 
