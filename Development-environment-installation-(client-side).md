@@ -19,13 +19,9 @@ Then we will use the node package management tool called npm :
 
     curl http://npmjs.org/install.sh | sh
 
-With npm install Coffeescript :
+With npm install Coffeescript and Cake :
 
-    npm install -g coffe-script
-
-Cake, compilation tool :
-
-    npm install -g cake
+    npm install -g coffee-script
 
 Uglifyjs the javascript minifier :
 
