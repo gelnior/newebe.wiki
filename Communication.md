@@ -11,3 +11,7 @@ store error.
 ### Request format
 
 Communications are based on REST principles. It uses HTTP protocol to carry data from one Newebe to one another. All data sent are written in JSON. Objects are sent one by one, each object have a field that tells which type of document it is and one field that contains author key (contact key).
+
+### Contact client
+
+To facilitate contact communication programming a contact client is available. 
