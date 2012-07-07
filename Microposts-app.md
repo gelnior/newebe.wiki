@@ -8,3 +8,6 @@ Features
 * delete a post
 * attach note to a post
 * attach picture to a post.
+* save a post inside a note.
+* render youtube video link in embedded objects
+
