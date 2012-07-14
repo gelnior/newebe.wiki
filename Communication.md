@@ -19,15 +19,15 @@ Example: to share a post a POST request is sent to
 And body looks like :
 
 ```javascript
-    {
-        "doc_type": "MicroPost",
-        "attachments": [ ],
-        "author": "Gelnior",
-        "authorKey": "zazpeeey034340ôpovbnvbnpnkly3609oplk,p6d",
-        "isMine": true,
-        "content": "I like to share.",
-        "date": "2012-07-14T17:17:39Z"
-    }
+{
+    "doc_type": "MicroPost",
+    "attachments": [ ],
+    "author": "Gelnior",
+    "authorKey": "zazpeeey034340ôpovbnvbnpnkly3609oplk,p6d",
+    "isMine": true,
+    "content": "I like to share.",
+    "date": "2012-07-14T17:17:39Z"
+}
 ```
 
 ### Contact client
