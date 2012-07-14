@@ -1,6 +1,6 @@
 ### How it works
 
-* When something to share is posted to a Newebe from the client, it sends an HTTP request to each contact of the newebe.
+* When something to share is posted to a Newebe from the client, newebe server sends an HTTP request to each contact.
 * Every time an action that requires sharing is done, an activity is created.
 * If an error occurs while sharing, request is not resend. The error data are stored inside activity.
 * When an request is received, a corresponding activity is created. This kind of activity does not 
@@ -12,6 +12,25 @@ store error.
 
 Communications are based on REST principles. It uses HTTP protocol to carry data from one Newebe to one another. All data sent are written in JSON. Objects are sent one by one, each object have a field that tells which type of document it is and one field that contains author key (contact key).
 
+Example: to share a post a POST request is sent to 
+
+https://contact.domain.com/microposts/contacts/
+
+And body looks like :
+
+{
+    "doc_type": "MicroPost",
+    "attachments": [ ],
+    "author": "Gelnior",
+    "authorKey": "zazpeeey034340ôpovbnvbnpnkly3609oplk,p6d",
+    "isMine": true,
+    "content": "I like to share.",
+    "date": "2012-07-14T17:17:39Z"
+}
+
 ### Contact client
 
 To facilitate contact communication programming a contact client is available. 
+
+Example :
+
