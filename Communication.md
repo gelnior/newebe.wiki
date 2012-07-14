@@ -34,7 +34,7 @@ To facilitate contact communication programming a contact client is available.
 
 Example :
 
-```
+```python
     from newebe.lib.http_util import ContactClient
 
     user = UserManager.getUser()
@@ -52,4 +52,4 @@ Example :
             client.post(contact, path, doc.toJson(localized=False))
         except HTTPError:
             print("error occured)
-`python
+```
