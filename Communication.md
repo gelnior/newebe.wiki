@@ -18,6 +18,7 @@ Example: to share a post a POST request is sent to
 
 And body looks like :
 
+```javascript
     {
         "doc_type": "MicroPost",
         "attachments": [ ],
@@ -27,6 +28,7 @@ And body looks like :
         "content": "I like to share.",
         "date": "2012-07-14T17:17:39Z"
     }
+```
 
 ### Contact client
 
