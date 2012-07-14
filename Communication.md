@@ -37,21 +37,24 @@ To facilitate contact communication programming a contact client is available.
 Example :
 
 ```python
-    from newebe.lib.http_util import ContactClient
+from newebe.lib.http_util import ContactClient
+from newebe.profile.models import UserManager
+from newebe.contacts.models import ContactManager
+from newebe.news.models import Micropost
 
-    user = UserManager.getUser()
-    micropost = MicroPost(
-        authorKey = user.key,
-        author = user.name,
-        content = data['content'],
-        attachments = []
-    )
+user = UserManager.getUser()
+micropost = MicroPost(
+    authorKey = user.key,
+    author = user.name,
+    content = data['content'],
+    attachments = []
+)
 
-    contacts = ContactManager.getTrustedContacts()
-    client = ContactClient(activity)
-    for contact in contacts:
-        try:
-            client.post(contact, path, doc.toJson(localized=False))
-        except HTTPError:
-            print("error occured")
+contacts = ContactManager.getTrustedContacts()
+client = ContactClient(activity)
+for contact in contacts:
+    try:
+        client.post(contact, path, doc.toJson(localized=False))
+    except HTTPError:
+        print("error occured")
 ```
