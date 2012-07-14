@@ -46,10 +46,10 @@ Example :
     )
 
     contacts = ContactManager.getTrustedContacts()
-    client = ContactClient(self.activity)
+    client = ContactClient(activity)
     for contact in contacts:
         try:
             client.post(contact, path, doc.toJson(localized=False))
         except HTTPError:
-            print("error occured)
+            print("error occured")
 ```
