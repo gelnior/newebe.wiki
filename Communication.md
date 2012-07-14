@@ -34,6 +34,7 @@ To facilitate contact communication programming a contact client is available.
 
 Example :
 
+```python
     from newebe.lib.http_util import ContactClient
 
     user = UserManager.getUser()
