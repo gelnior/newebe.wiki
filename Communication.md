@@ -12,11 +12,11 @@ store error.
 
 Communications are based on REST principles. It uses HTTP protocol to carry data from one Newebe to one another. All data sent are written in JSON. Objects are sent one by one, each object have a field that tells which type of document it is and one field that contains author key (contact key).
 
-Example: to share a post a POST request is sent to 
+Example: to share a micropost with a given contact, a newebe sends an HTTP POST request to 
 
-    https://contact.domain.com/microposts/contacts/
+    https://given-contact.domain.com/microposts/contacts/
 
-And body looks like :
+Request body looks like :
 
 ```javascript
 {
@@ -30,11 +30,13 @@ And body looks like :
 }
 ```
 
-### Contact client
+### Contact client (for newebe developers)
 
 To facilitate contact communication programming a contact client is available. 
 
 Example :
+
+Send a post to every contacts
 
 ```python
 from newebe.lib.http_util import ContactClient
