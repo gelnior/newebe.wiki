@@ -21,10 +21,10 @@
 
 **Python Libraries**
 
-* **daemon** : to run Newebe as a daemon
 * **couchdbkit** : Couchdb "ORM"
 * **restkit** : couchdbkit dependency
 * **pycurl** : tornado dependency
 * **markdown** : for markdown rendering on server side
 * **pil** :  for image manipulation
 * **pytz** : needed to have correct time zones
+* **whoosh** : indexation library
