@@ -6,7 +6,10 @@ User can :
 * See each contact request state
 * Display pending requests
 * Display waiting for approbation requests
-* Resend a contact request.
+* Resend a contact request
+* Tag a contact
+* Display posts or pictures that corresponds to a tag
+* Send posts or pictures to only contact tagged with a given tag
 
 Contact states are :
 
