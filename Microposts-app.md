@@ -10,5 +10,5 @@ Features
 * attach picture to a post.
 * save a post inside a note.
 * render youtube video link in embedded objects
-* making search in all posts
+* making searches in all posts
 
