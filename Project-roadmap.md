@@ -1,14 +1,23 @@
 **TODO**
 
+*0.6.0*
 * improve installation process
 * file sharing application (for creative commons stuff only)
-* contact tagging
-* content indexation
-* integration with diaspora
-* work on a share button
+
+*0.7.0*
+* Full rewrite of UI based on better dev frameworks: Brunch and Zurb Fundation
+
+*0.8.0*
+* Defining a protocol or reuse an existing one
+
+*0.9.0*
+* improve contact authentication
+
 
 **Done**
 
+* contact tagging
+* content indexation
 * Allow to attach a note and picture to a micropost
 * Make an installation script
 * Picture sharing app
