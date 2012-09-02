@@ -3,6 +3,7 @@
 *0.6.0*
 * improve installation process
 * file sharing application (for creative commons stuff only)
+* debian package
 
 *0.7.0*
 * Full rewrite of UI based on better dev frameworks: Brunch and Zurb Fundation
