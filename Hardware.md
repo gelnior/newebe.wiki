@@ -2,7 +2,7 @@ The better way to use newebe is to set it up on a server. This will allow real-c
 
 * [[Raspberry Pi|http://www.raspberrypi.org/]]
 * [[GuruPlug|http://www.globalscaletechnologies.com/t-guruplugdetails.aspx]]
-* [[Sheevaplug|http://en.wikipedia.org/wiki/SheevaPlugg]]
+* [[Sheevaplug|http://en.wikipedia.org/wiki/SheevaPlug]]
 * [[Dreamplug|http://www.globalscaletechnologies.com/t-dreamplugdetails.aspx]]
 * [[Fit-PC|http://www.fit-pc.com/web/]]
 * [[EEE Box|http://event.asus.com/eeepc/microsites/eeebox/en/index.html]]
