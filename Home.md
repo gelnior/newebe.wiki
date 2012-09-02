@@ -18,15 +18,6 @@ Newebe = new web + newbe
 
 ###[[Project Roadmap]]###
 
-### Installation ###
-
-[[Installation]]
-
-[[Development environment installation (server side)]]
-
-[[Development environment installation (client side)]]
-
-
 ### Specifications ###
 
 [[Contacts]]
