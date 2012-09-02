@@ -17,7 +17,6 @@
 * improve contact authentication
 * improve overall security
 
-
 **Done**
 
 * contact tagging
