@@ -16,7 +16,7 @@ No tabulation, only spaces
 
 Python: **Lettuce** 
 
-Coffeescript: **Jasmine**
+Coffeescript: **Mocha**
 
 ### Docs Frameworks
 
