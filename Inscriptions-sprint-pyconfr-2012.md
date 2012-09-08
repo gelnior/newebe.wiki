@@ -5,9 +5,9 @@ Page d'inscription au sprint Newebe de la PyConFR 2012.
 - Indexation
 - Partage de fichiers
 - Package Debian
-- Toutes les bonnes idées qui passeront ce jour là
-- audit de code
+- Toutes les bonnes idées qui passeront par là
+- Audit de code
 
 
-Inscrits ### 
+### Inscrits (éditez la page pour vous rajouter)
 - Frank, auteur du projet
