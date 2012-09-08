@@ -17,6 +17,10 @@
 * improve contact authentication
 * improve overall security
 
+*1.0.0*
+* Bug hunting
+* Loading tests and optimization
+
 **Done**
 
 * contact tagging
