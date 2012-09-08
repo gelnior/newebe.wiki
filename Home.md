@@ -1,6 +1,7 @@
-# [[Inscriptions Sprint PyConFR 2012]]
 
 # Feel free to share
+
+# [[Inscriptions Sprint PyConFR 2012]]
 
 [[French wiki]] (older infos)
 
