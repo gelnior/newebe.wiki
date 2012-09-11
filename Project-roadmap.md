@@ -12,6 +12,7 @@
 * Defining a protocol or reuse an existing one
 * Looking at what could be improved about interoperability and existing protocols
 * Make profile page more evolved (blogging ?)
+* data aggregator: Facebook, Twitter, Status.net
 
 *0.9.0*
 * improve contact authentication
