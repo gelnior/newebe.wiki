@@ -11,3 +11,4 @@ Page d'inscription au sprint Newebe de la PyConFR 2012.
 
 ### Inscrits (éditez la page pour vous rajouter)
 - Frank, auteur du projet
+- Julien Miotte
