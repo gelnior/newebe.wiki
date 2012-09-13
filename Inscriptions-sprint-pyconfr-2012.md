@@ -14,7 +14,11 @@ Page d'inscription au sprint Newebe de la PyConFR 2012.
 - Julien Miotte, mike-perdide sur Github
 
 
- 
+## Démarrage
+
+    wget https://github.com/gelnior/newebe/blob/development/deploy/install_deb_dev.sh
+    sh install_deb_dev.sh 
+
 ## Workflow
 
 - Chacun fork le projet sur Github 
