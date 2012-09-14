@@ -55,3 +55,11 @@ Page d'inscription au sprint Newebe de la PyConFR 2012.
 - Quand on partage avec ses autres contacts, Newebe génère une requête par contact et transmet directement les informations.
 - Les échanges se font au format JSON, on envoie directement le document qu'on veut partager.
 - Un utilitaire, ContactClient permet de faire ça sans trop réfléchir. 
+
+## Les thèmes du sprint
+
+- La gestion des listes de contacts
+- L'indexation
+- Le partage de fichiers
+- Le packaging (Debian, pip)
+- La qualité du code (PEP8, tests, couverture ?)
