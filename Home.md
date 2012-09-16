@@ -1,8 +1,5 @@
 # Feel free to share
 
-# [[Inscriptions Sprint PyConFR 2012]]
-
-[[French wiki]] (older infos)
 
 
 ## Newebe is a distributed social network.
@@ -21,7 +18,7 @@ Newebe = new web + newbe
 
 ###[[Project Roadmap]]###
 
-### Contributeurs
+### Contributors
 
 * gelnior, Frank
 * mike-perdide, Julien
@@ -58,3 +55,5 @@ Newebe = new web + newbe
 [[API documentation]]
 
 [[Other]]
+
+[[French wiki]] (older infos)
