@@ -1,4 +1,3 @@
-
 # Feel free to share
 
 # [[Inscriptions Sprint PyConFR 2012]]
@@ -21,6 +20,12 @@ Newebe = new web + newbe
 ![Distributed vs Centralized](http://gelnior.files.wordpress.com/2010/12/network.gif)
 
 ###[[Project Roadmap]]###
+
+### Contributeurs
+
+* gelnior, Frank
+* mike-perdide, Julien
+* tonthon, Gaston
 
 ### Specifications ###
 
