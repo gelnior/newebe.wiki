@@ -26,3 +26,7 @@ ou
         OAuth (authentification)
 
     Diaspora ne supporte pas encore totalement OStatus car OStatus ne permet pas d'avoir des publications privées.
+
+### Links
+
+https://docs.google.com/document/pub?id=1NWZ9xhsQvUL24IDa4erYcEZwkoNH6m13fizn8_og0gY
