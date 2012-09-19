@@ -2,7 +2,6 @@
 
 *0.6.0*
 * improve installation process
-* file sharing application (for creative commons stuff only)
 * debian package
 
 *0.7.0*
@@ -24,6 +23,7 @@
 
 **Done**
 
+* file sharing application (for creative commons stuff only)
 * contact tagging
 * content indexation
 * Allow to attach a note and picture to a micropost
