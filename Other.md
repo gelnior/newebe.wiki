@@ -27,6 +27,20 @@ ou
 
     Diaspora ne supporte pas encore totalement OStatus car OStatus ne permet pas d'avoir des publications privées.
 
+### Linux FR 0.5.0
+    Je vois qu’il a un gestionnaire de contact, mais je ne vois pas d’option d’import/export. Pareil pour les autres données en fait.
+
+Comment j’importe/exporte mes contacts de evolution vers newebe ?
+
+    Pas du tout, chaque instance est représentée par son URL, si l'instance ne connait pas son URL, elle ne peut plus communiquer.
+
+Et dans ton navigateur, il y a une barre url non ? En plus là https://localhost:8000/, si j’envoie ça à un quelqu’un, il va pas aller très loin.
+
+    Quand on crée une nouvelle note, on est obligé de supprimer le texte par défaut manuellement.
+
+Je met le focus (clique sur) le champs de saisie de la note, le texte par défaut « saisissez votre note » (ou quelque chose comme ça) reste et je doit le supprimer avec des suppr/del. Quelque chose de plus ergonomique ferait directement disparaître ce texte quand j’y met le focus en me laissant saisir ma note.
+
+
 ### Links
 
 https://docs.google.com/document/pub?id=1NWZ9xhsQvUL24IDa4erYcEZwkoNH6m13fizn8_og0gY
