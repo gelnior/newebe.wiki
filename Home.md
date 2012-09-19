@@ -36,6 +36,8 @@ Newebe = new web + newbe
 
 [[Pictures app]]
 
+[[Commons app]]
+
 [[Themes]]
 
 ### Developers ###
