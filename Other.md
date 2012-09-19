@@ -40,6 +40,16 @@ Et dans ton navigateur, il y a une barre url non ? En plus là https://localhost
 
 Je met le focus (clique sur) le champs de saisie de la note, le texte par défaut « saisissez votre note » (ou quelque chose comme ça) reste et je doit le supprimer avec des suppr/del. Quelque chose de plus ergonomique ferait directement disparaître ce texte quand j’y met le focus en me laissant saisir ma note.
 
+#### autre post
+
+    Est-ce que newebe nécessite de laisser tourner un serveur 24h/24?
+    Est-il possible de gérer plusieurs cercles d'amis?
+    Peut-on envoyer un message ou une photo à seulement une ou quelques personnes ponctuellement?
+    Est-il prévu d'intégrer un système de chat?
+    Peut-on avoir une zone "publique" afin d'utiliser newebe comme un blog?
+
+
+
 
 ### Links
 
