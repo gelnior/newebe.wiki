@@ -18,11 +18,7 @@ Newebe = new web + newbe
 
 ###[[Project Roadmap]]###
 
-### Contributors
-
-* gelnior, Frank
-* mike-perdide, Julien
-* tonthon, Gaston
+###[[Config file]]###
 
 ### Specifications ###
 
@@ -59,3 +55,10 @@ Newebe = new web + newbe
 [[Other]]
 
 [[French wiki]] (older infos)
+
+
+### Code Contributors
+
+* gelnior, Frank
+* mike-perdide, Julien
+* tonthon, Gaston
