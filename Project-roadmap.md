@@ -1,7 +1,6 @@
 **TODO**
 
 *0.6.0*
-* improve installation process
 * debian package
 
 *0.7.0*
@@ -23,6 +22,7 @@
 
 **Done**
 
+* improve installation process (setup.py, yaml config file)
 * file sharing application (for creative commons stuff only)
 * contact tagging
 * content indexation
