@@ -1,11 +1,10 @@
-
 ### Default configuration values
 
     main:
         port: 8000
         debug: False
         timezone: "Europe/Paris"
-        indexpath: "/home/newebe/newebe/indexes"
+        path: "/home/newebe/newebe/indexes"
     security:
         cookie_key: "61oETzKXQAGaYdkL5gEmGeJJFuYh7EQnp2XdTP1o/Vo="
         certificate: "/home/newebe/newebe/certs/server.crt"
@@ -24,7 +23,7 @@
         port: it is the port on which newebe run
         debug: set to True to enable debug mode
         timezone: Timezone used to display dates
-        indexpath: path where to store indexes
+        path: path where newebe stuff lives (certificates, indexes and config file)
     security:
         cookie_key: key used to encrypt your cookie
         certificate: path to your SSH certificate
