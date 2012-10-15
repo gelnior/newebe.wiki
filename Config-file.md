@@ -4,7 +4,7 @@
         port: 8000
         debug: False
         timezone: "Europe/Paris"
-        path: "/home/newebe/newebe/indexes"
+        path: "/home/newebe/newebe/"
     security:
         cookie_key: "61oETzKXQAGaYdkL5gEmGeJJFuYh7EQnp2XdTP1o/Vo="
         certificate: "/home/newebe/newebe/certs/server.crt"
