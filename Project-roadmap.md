@@ -7,6 +7,7 @@
 * Full rewrite of UI based on better dev frameworks: Brunch and Zurb Fundation
 
 *0.8.0*
+* Study transport other protocols (telehash, zeromq, ...)
 * Defining a protocol or reuse an existing one
 * Looking at what could be improved about interoperability and existing protocols
 * Make profile page more evolved (blogging ?)
