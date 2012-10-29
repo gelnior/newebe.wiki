@@ -8,7 +8,7 @@
 
 *0.8.0*
 * Study other transport protocols (telehash, zeromq, ...)
-* Defining a protocol or reuse an existing one
+* Defining a communication protocol or reuse an existing one
 * Looking at what could be improved about interoperability and existing protocols
 * Make profile page more evolved (blogging ?)
 * data aggregator: Facebook, Twitter, Status.net
