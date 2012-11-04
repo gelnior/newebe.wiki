@@ -12,6 +12,7 @@
 * Looking at what could be improved about interoperability and existing protocols
 * Make profile page more evolved (blogging ?)
 * data aggregator: Facebook, Twitter, Status.net
+* real-time chat ? presence indicator ?
 
 *0.9.0*
 * improve contact authentication
