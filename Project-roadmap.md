@@ -11,7 +11,7 @@
 * Defining a communication protocol or reuse an existing one
 * Looking at what could be improved about interoperability and existing protocols
 * Make profile page more evolved (blogging ?)
-* data aggregator: Facebook, Twitter, Status.net
+* data aggregator: Facebook, Twitter, Status.net ?
 * real-time chat ? presence indicator ?
 
 *0.9.0*
