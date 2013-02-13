@@ -1,10 +1,11 @@
-**TODO**
-
-*0.6.0*
-* debian package
-
-*0.7.0*
-* Full rewrite of UI based on better dev frameworks: Brunch and Zurb Fundation
+*July 2013 : 0.7.0*
+* Full rewrite of UI based on better dev frameworks: Brunch and KNACSS
+* January : new profile
+* February : new contacts page
+* March : new microposts page
+* April : new pictures and files pages
+* May : new notes page
+* June: : cleaning and small improvements
 
 *0.8.0*
 * Study other transport protocols (telehash, zeromq, ...)
