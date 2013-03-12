@@ -16,7 +16,7 @@
 * **Backbone.js** : MVC-like framework to build more maintanable applications.
 * **Underscore.js** : easier list manipulation and template rendering (backbone.js dependency).
 * **json2.js** : easier JSON handling (backbone.js dependency).
-* **showdonw** : for markdown rendering on client side
+* **showdown** : for markdown rendering on client side
 * **fileuploader** : for picture uploading
 
 **Python Libraries**
