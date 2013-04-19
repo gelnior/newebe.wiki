@@ -1,7 +1,7 @@
 *July 2013 : 0.7.0*
 * Full rewrite of UI based on better dev frameworks: Brunch and KNACSS
-* January : new profile
-* February : new contacts page
+* January : new profile (done)
+* February : new contacts page (done)
 * April : new microposts page
 * April : new notes page
 * May : new pictures and files pages
