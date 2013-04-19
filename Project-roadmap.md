@@ -2,9 +2,9 @@
 * Full rewrite of UI based on better dev frameworks: Brunch and KNACSS
 * January : new profile
 * February : new contacts page
-* March : new microposts page
-* April : new pictures and files pages
-* May : new notes page
+* April : new microposts page
+* April : new notes page
+* May : new pictures and files pages
 * June: : cleaning and small improvements
 
 *0.8.0*
