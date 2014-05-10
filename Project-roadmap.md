@@ -1,19 +1,14 @@
-*July 2013 : 0.7.0*
+*0.7.0*
 * Full rewrite of UI based on better dev frameworks: Brunch and KNACSS
-* January : new profile (done)
-* February : new contacts page (done)
-* April : new microposts page
-* April : new notes page
-* May : new pictures and files pages
-* June: : cleaning and small improvements
+* Dockerfile
+* Ansible Recipe
 
 *0.8.0*
 * Study other transport protocols (telehash, zeromq, ...)
 * Defining a communication protocol or reuse an existing one
 * Looking at what could be improved about interoperability and existing protocols
-* Make profile page more evolved (blogging ?)
-* direct messaging ?
-* real-time chat ? presence indicator ?
+* R&D could CouchDB be replaced by a built-in database ? (zerodb, levelDB, sqlite...)
+* Port to Cozy?
 
 *0.9.0*
 * improve contact authentication
@@ -22,6 +17,11 @@
 *1.0.0*
 * Bug hunting
 * Loading tests and optimization
+
+Future
+* Make profile page more evolved (blogging ?)
+* direct messaging ?
+* real-time chat ? presence indicator ?
 
 **Done**
 
