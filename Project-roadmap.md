@@ -1,7 +1,4 @@
-*0.7.0*
-* Full rewrite of UI based on better dev frameworks: Brunch and KNACSS
-* Dockerfile
-* Ansible Recipe
+
 
 *0.8.0*
 * Study other transport protocols (telehash, zeromq, ...)
@@ -24,6 +21,13 @@ Future
 * real-time chat ? presence indicator ?
 
 **Done**
+
+*0.7.0*
+* Full rewrite of UI based on better dev frameworks: Brunch and KNACSS
+* Dockerfile
+* Ansible Recipe
+
+*previous versions*
 
 * improve installation process (setup.py, yaml config file)
 * file sharing application (for creative commons stuff only)
